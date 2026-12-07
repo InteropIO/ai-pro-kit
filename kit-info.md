@@ -8,14 +8,9 @@ The intended outcome is an agent that can help produce an application or platfor
 
 ## Purpose and status of this document
 
-This document records the product understanding that will guide the development of the public skill. It describes the intended kit, the skill's responsibilities, its supporting resources, and the decisions that remain open. It does not claim that the proposed offerings or workflows have already been implemented or released.
+This document is the definitive explanation of the Interop AI Pro Kit and the public skill developed in this repository. It defines the kit's purpose, the skill's responsibilities, its supporting resources, and the intended workflows that guide implementation.
 
-It is based on two sources:
-
-- [Original concept](./concept.md): the internal proposal, including the initial personas, resource architecture, and skill design principles.
-- [Public presentation script](./presentation-script.md): the public explanation, updated 17 October 2026, including the agreed terminology and subsequent product decisions.
-
-The presentation explicitly takes precedence over the original concept. This document follows that precedence, retains compatible background detail, and identifies proposals whose implementation is still undecided. The current direction for this repository is a public skill that ties the kit together; building that skill follows review of this document.
+It describes the product direction and planned capabilities. Implementation decisions that remain open are identified throughout and collected at the end of the document.
 
 ## The problem the kit addresses
 
@@ -83,7 +78,7 @@ The governance responsibility maintains the shared contract. Its work includes:
 - Validating applications against those definitions and rules.
 - Maintaining the shared repository as the organization's environment evolves.
 
-The original concept called this role the Interop Compliance Officer. The public framing is **interop governance**, describing a responsibility without requiring a particular job title. In this context, compliance means conformance with interoperability definitions and conventions.
+**Interop governance** describes a responsibility without requiring a particular job title. In this context, compliance means conformance with interoperability definitions and conventions.
 
 ## What the kit and the public skill are
 
@@ -105,7 +100,7 @@ Publishing the skill does not make the Hub's restricted content or an organizati
 
 These modules cooperate within a task. Governance informs engineering from the beginning. AI Integration contributes when AI functionality is part of the requested outcome. An application-building task can therefore use all three without requiring the user to treat them as unrelated activities.
 
-The original concept proposed three separate skills, with packaging to be decided through agent-performance testing. The later presentation establishes one kit with three modules, and this repository is intended to provide its public skill. The internal file layout, supporting skills if any, and reuse of the existing AI Dev Kit remain implementation decisions.
+This repository provides the public skill for one kit with three cooperating modules. The internal file layout, supporting skills if any, and the mechanics of reusing the existing AI Dev Kit remain implementation decisions, informed by evaluation of agent performance.
 
 ## The resources the skill connects
 
@@ -124,24 +119,24 @@ The skill's instructions help the agent find and apply the relevant material wit
 
 The skill should teach efficient documentation discovery and use, including how to find the product and API guidance needed for the current task.
 
-Supported CLI tools, scripts, and templates provide consistent ways to perform the operations they support. The original concept anticipates starting points across offerings such as io.Connect Desktop, io.Connect Browser, io.Manager, and io.Bridge. The presentation also allows teams to extend the official starting points with their own templates.
+Supported CLI tools, scripts, and templates provide consistent ways to perform the operations they support. Planned starting points span offerings such as io.Connect Desktop, io.Connect Browser, io.Manager, and io.Bridge. Teams can extend the official starting points with their own templates.
 
-The sources do not define a complete tool inventory or guarantee a particular command or template for every product. Those details must be established when implementing the skill.
+The complete tool inventory and the commands and templates available for each product must be established when implementing the skill.
 
 ### Interop Experience Hub
 
 The Interop Experience Hub is a planned interop.io offering that brings together lessons from more than fifteen years of interoperability in production.
 
-Its source material includes issue histories, implementation methodologies, internal documentation and guides, maturity models, and support discussions. The original concept specifically mentions Jira records and Microsoft Teams support discussions. This material is to be collected and distilled into practical guidance.
+Its knowledge is distilled from Jira issue histories, implementation methodologies, internal documentation and guides, maturity models, and support discussions, including Microsoft Teams support channels.
 
-The public presentation establishes that:
+The Hub follows these principles:
 
 - The guidance is available to authorized people and their AI agents.
 - Material is anonymized, with proprietary customer information excluded.
 - The Hub adds practical implementation and troubleshooting experience alongside authoritative product documentation.
 - The Pro Kit makes relevant experience available in the context of the task.
 
-The concept describes the knowledge base as privately managed. The sources do not specify its access protocol, authentication, deployment, or commercial arrangements.
+The knowledge base is privately managed. Its access protocol, authentication, deployment, and commercial arrangements remain to be defined.
 
 ### Interop Governance Repository
 
@@ -151,15 +146,15 @@ The Interop Governance Repository is a planned product that gives each organizat
 
 A data type definition can include a name, schema, description, required identifiers, examples, and relevant metadata.
 
-A rule can describe expected behavior, its applicable context, and relevant metadata. Examples include when to publish context, which exchange pattern to use, and how to expose an action. The original concept also identifies rule categories covering methods, context and channels, interoperability and FDC3 intents, preferences, application definitions, acceptable interoperability behavior, and other organization-specific conventions.
+A rule can describe expected behavior, its applicable context, and relevant metadata. Examples include when to publish context, which exchange pattern to use, and how to expose an action. Rule categories cover methods, context and channels, interoperability and FDC3 intents, preferences, application definitions, acceptable interoperability behavior, and other organization-specific conventions.
 
 These categories describe the intended breadth of the repository. They do not yet define its final schema or imply that every organization must use every category.
 
 #### Setup and administration
 
-The public presentation commits to the direction of providing packages for creating a repository, suggested defaults that an organization can adapt, and an administration UI for maintaining its contents.
+The product will provide packages for creating a repository, suggested defaults that an organization can adapt, and an administration UI for maintaining its contents.
 
-The original technical proposal describes:
+The planned architecture includes:
 
 - A frontend library providing interfaces for managing the knowledge.
 - A configurable backend library providing a server, storage, and APIs.
@@ -167,7 +162,7 @@ The original technical proposal describes:
 - Programmatic access for retrieving, updating, and managing its contents.
 - Publication of the repository packages to npm.
 
-These are architectural proposals retained as background. Package boundaries, deployment and storage models, API contracts, and CLI commands remain to be defined.
+Package boundaries, deployment and storage models, API contracts, and CLI commands remain to be defined.
 
 #### The kit's two roles
 
@@ -181,14 +176,14 @@ The same instrument definition should therefore inform both implementation and v
 
 The module's scope also includes the choices that shape the organization's platform behavior and experience. This connects governance to platform configuration and UI customization work.
 
-The sources explicitly describe the repository as storing data types and rules. They do not establish that it stores every platform configuration or customization artifact. How broader customization choices are represented and discovered remains an implementation decision.
+The repository stores data types and rules. How broader customization choices and their associated configuration or artifacts are represented and discovered remains an implementation decision.
 
 ## Engineering and the practical development loop
 
 Engineering must carry knowledge through to observable behavior in the target environment. The intended workflow is:
 
 1. **Understand the task and environment.** Identify the application or platform being worked on, its intended workflow, relevant organization definitions, and the information still needed from the user or available resources.
-2. **Find the platform.** Discover the target io.Connect environment. For experimentation, a supported development-only environment can also be used. The original concept includes helping start a simple environment for this purpose.
+2. **Find the platform.** Discover the target io.Connect environment. For experimentation, the agent can also help start and use a simple, supported development-only environment.
 3. **Build or modify the application.** Use appropriate documentation, tools, templates, Hub guidance, and repository definitions together.
 4. **Install or register the application.** Supply its application definition, URL, and the configuration required for the platform to recognize and launch it.
 5. **Launch it inside io.Connect.** Run it in the environment where it is intended to participate in the workflow.
@@ -201,9 +196,9 @@ The skill must distinguish an observed result from an unverified expectation. Ge
 
 ## AI Integration
 
-AI Integration builds on the existing **io.Intelligence AI Dev Kit**. The concept identifies its documentation guidance, template materializer script, and official templates as foundations to reuse.
+AI Integration builds on the existing **io.Intelligence AI Dev Kit**, reusing its documentation guidance, template materializer script, and official templates.
 
-The public presentation describes the following areas:
+It covers the following areas:
 
 | Capability | Intended use |
 | --- | --- |
@@ -217,11 +212,11 @@ For example, an assistant can use the context of the instrument the user is alre
 
 Two agent roles are involved: the development agent using the Pro Kit, and the AI experience being built into the resulting product. The skill needs to guide the former in implementing capabilities for the latter.
 
-The original concept favors CLI tools and deterministic scripts for the development agent's operations and discourages introducing MCP servers as an alternative tool-access approach. The later presentation explicitly includes MCP integration in the product being built. Read together, these establish a preference for supported CLI/script workflows during development while including MCP Web and MCP HTTP as AI Integration capabilities. The original statement should not be carried forward as a blanket exclusion of MCP functionality.
+For the development agent's operations, the skill favors supported CLI tools and deterministic scripts. AI Integration covers MCP Web and MCP HTTP as capabilities for connecting application functionality to the AI experiences being built.
 
 ## Principles for the public skill
 
-The sources establish the following design principles and expected behaviors:
+The public skill follows these design principles and expected behaviors:
 
 1. **Keep official documentation authoritative.** Teach the agent how to locate and use it efficiently. Avoid duplicating detailed reference material inside the skill.
 2. **Carry opinionated workflow guidance.** Help the agent identify missing context and gather the information needed to steer development and maintenance correctly.
@@ -236,7 +231,7 @@ These principles define the skill's responsibilities. They do not yet specify it
 
 ## Example: an instrument research application
 
-The presentation uses the request: “Build an instrument research app for our platform.” It illustrates the cooperation between the modules and resources:
+Consider the request: “Build an instrument research app for our platform.” The modules and resources cooperate as follows:
 
 1. The agent establishes the target environment and intended workflow. It retrieves the approved instrument type and context-exchange rules from the organization's Governance Repository, and consults relevant Experience Hub guidance.
 2. Engineering uses a suitable template and the appropriate io.Connect APIs to build the application. The organization definitions and practical guidance inform implementation choices.
@@ -244,11 +239,11 @@ The presentation uses the request: “Build an instrument research app for our p
 4. The agent registers the application, launches it inside the platform, and inspects its behavior alongside an existing application.
 5. It runs validation checks against the repository's rules, uses the results to address issues, and verifies the affected behavior again.
 
-The same maintained knowledge guides implementation and checking. This is an illustrative target workflow from the presentation, rather than a record of a completed live demonstration.
+The same maintained knowledge guides implementation and checking throughout this workflow.
 
 ## Distribution and maintenance
 
-The original distribution proposal is to make the skill available through major AI agent providers, including OpenAI, Anthropic, and Google, using their appropriate marketplaces or distribution channels. It also proposes distribution through Vercel's `npx skills` tooling for AI coding agents. These are intended channels, not a statement of current publication or compatibility.
+The distribution plan is to make the skill available through major AI agent providers, including OpenAI, Anthropic, and Google, using their appropriate marketplaces or distribution channels, and through Vercel's `npx skills` tooling for AI coding agents. Publication and compatibility with each channel remain part of the release work.
 
 The supporting resources have separate maintenance responsibilities:
 
@@ -260,25 +255,9 @@ The supporting resources have separate maintenance responsibilities:
 
 The kit's usefulness depends on those connections staying aligned as products, tools, and organization definitions evolve.
 
-## Terminology and evolution from the original concept
-
-| Original concept | Current framing | Consequence for the skill |
-| --- | --- | --- |
-| Interop Compliance and Conventions | Governance & customization | Include shared rules and organization-specific choices in the understanding of a coherent environment. |
-| Platform Engineer / Platform Builder | Platform team | Cover ownership and the full platform lifecycle. |
-| Application Developer | Application builders | Support business applications that participate in the organization's environment. |
-| Interop Compliance Officer | Interop governance | Describe a responsibility that can overlap with other roles. |
-| Interop Compliance Repository (ICR) | Interop Governance Repository | Use the current product name for the organization's maintained types and rules. |
-| Interop Experience Center | Interop Experience Hub | Use the current name and the public description of authorized access to anonymized, distilled experience. |
-| Three candidate skills | One kit with three cooperating modules | Present a coherent public entry point and keep internal packaging open to implementation and evaluation. |
-| Three engineering resources | Four engineering resources | Include the Governance Repository directly alongside documentation, tools/templates, and the Hub. |
-| CLI-first guidance excluding MCP server knowledge | CLI/script development workflows plus explicit product MCP capabilities | Preserve supported execution guidance while covering MCP integration in AI experiences. |
-
-Current terminology should be used in the public skill. Historical names are retained here to explain the source material.
-
 ## Decisions still needed before implementation
 
-The product direction is clear, but the sources leave important mechanics open:
+The following implementation decisions remain open:
 
 - **Skill structure and initial scope:** module layout, reuse of the existing AI Dev Kit, initial supported tasks, platforms, product versions, and agent hosts.
 - **Resource discovery and access:** documentation entry points, Hub access, repository discovery, connection configuration, authentication, and authorization.
@@ -289,4 +268,4 @@ The product direction is clear, but the sources leave important mechanics open:
 - **Unavailable resources:** how the agent proceeds when the Hub, a Governance Repository, or a runnable platform is unavailable, and which claims it can substantiate in that situation.
 - **Distribution and evaluation:** installation and update paths, release channels, and representative tasks for assessing agent performance and module cooperation.
 
-These are implementation decisions, not additional capabilities promised by the source material. They should be resolved against the intended outcomes described here when work on the skill begins.
+These decisions should be resolved against the product direction and intended outcomes defined in this document.
