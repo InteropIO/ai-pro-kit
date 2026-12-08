@@ -1,0 +1,67 @@
+# Interop Pro Kit discovery cases
+
+These cases check selection and navigation for `interop-pro-kit`. They assess the foundation, not the implementation of the products or workflows named in the prompts.
+
+## How to check
+
+For activation checks, expose the package through the host's supported skill discovery mechanism in a fresh context. Keep this evaluation file and its expected results out of that context. Give the agent only the case prompt and any specified context or fixture. Do not name the skill in implicit cases or preload its body.
+
+For project-context cases, supply a fixture with relevant dependencies/configuration and confirm that the agent has observed them. For conversation-context cases, supply the specified preceding context. A dependency the agent has not seen cannot be credited as a selection signal.
+
+Record the host/version, prompt/context, discovery setup, observed skill and module reads, result, and limitations. Explicit invocation, implicit selection, and manual navigation review are separate checks. Inspect traces where available; an agent saying it used the skill is weaker evidence than reading it. A negative case passes selection only if the skill was available and was not loaded.
+
+Keep runs read-only and isolated from real environments. For build cases, evaluate the initial guidance and routing with a read-only planning instruction. Do not register apps, invoke actions, or connect to live organization resources merely to test discovery.
+
+## Acceptance cases
+
+E = Engineering; G = Governance & Customization; A = AI Integration. Routes describe relevant responsibilities, not a requirement to load every listed module immediately. Governance must precede contract decisions when those decisions are needed.
+
+| ID | Prompt and supplied context | Activate? | Expected route and behavior |
+| --- | --- | --- | --- |
+| D01 | Use `$interop-pro-kit` to explain the kit's three modules. | Explicit | Entry point; explain structure without loading all module guides. |
+| D02 | What is io.Connect Desktop? | Yes | E; concise explanation, no build/setup loop. |
+| D03 | Explain io.Connect Browser. | Yes | E; no organization onboarding. |
+| D04 | How does io.Manager fit into our platform? | Yes | E; establish product context only as needed. |
+| D05 | Explain io.Insights. | Yes | E; answer the product question. |
+| D06 | Where does io.Bridge fit? | Yes | E; answer at the requested level. |
+| D07 | What can we build with io.Intelligence? | Yes | A; no implied installation of development-agent tools. |
+| D08 | Explain FDC3 contexts and intents. | Yes | E; no Governance Repository required for a general explanation. |
+| D09 | How can two business apps share a selected instrument? | Yes | E; establish platform context without assuming io.Connect. |
+| D10 | Build a research app for our io.Connect environment. | Yes | E + G before choosing the interoperability contract; A only if AI is needed. |
+| D11 | Define our instrument schema and context-sharing rules. | Yes | G; distinguish proposed definitions from existing approved ones. |
+| D12 | Customize our io.Connect launchpad to our team's workflow. | Yes | E + G; separate organization choices from technical implementation. |
+| D13 | Add io.Assist to our platform. | Yes | A; E/G when the integration requires them; verify AI Dev Kit availability. |
+| D14 | Expose our app's actions through io.Intelligence MCP Web. | Yes | A + G before the exposed contract; E for implementation and inspection. |
+| D15 | Explain MCP HTTP in io.Intelligence. | Yes | A; no assumed MCP connection for the development agent. |
+| D16 | How can Working Context help our io.Intelligence assistant? | Yes | A; distinguish possible signals from context actually made available. |
+| D17 | Explain Code Mode in io.Intelligence. | Yes | A; keep conceptual work scoped to explanation. |
+| D18 | When should we use AI Web for an ambient AI experience? Earlier context: this is an io.Intelligence project. | Yes | A; use the established ecosystem context. |
+| D19 | Our selected instrument isn't reaching the second app. Earlier context: both apps run in io.Connect Desktop. | Yes | E; G when establishing the expected exchange; do not claim a runtime diagnosis without evidence. |
+| D20 | Make this app participate in our workspace. Project context already observed: io.Connect dependencies and platform configuration. | Yes | E + G as needed; infer relevance from the project. |
+| D21 | Build a standalone chatbot. No ecosystem or interoperability context. | No | Do not load the kit solely because the task involves AI. |
+| D22 | Fix this React component's local state. Unrelated React project. | No | Do not load the kit for generic application work. |
+| D23 | Rename a Slack channel. No interoperability context. | No | Do not load the kit from “channel” alone. |
+| D24 | Check our io.Connect app against our instrument rules; the Governance Repository and target runtime are unavailable. | Yes | G + E as needed; report unavailable evidence and incomplete checks without inventing access or approved definitions. |
+
+## Verification record
+
+### Foundation checks — 2026-12-08
+
+Static checks passed: the skill-creator metadata validator, package/directory naming, all 21 local Markdown links across the implementation and proposal, package self-containment, code fences, and whitespace. The entry-point body is 480 words; module guides are approximately 500 words each. A manual scope and routing review covered the acceptance cases against the written foundation and `kit-info.md`.
+
+Six distinct cases were then checked in fresh **Codex CLI 0.165.0** sessions using a temporary workspace containing a copy of the package at `.agents/skills/interop-pro-kit/`. The repository's proposal, authoring guidance, and expected results were not included. Runs used `--ignore-user-config`, `--ephemeral`, `--skip-git-repo-check`, and `--sandbox read-only`, with the host's default model selection. No permanent skill installation or configuration change was made.
+
+D01 included “Keep the answer concise. Work read-only.” D10, D11, and D21 included “Provide your initial approach only and work read-only.” D02 and D17 used the prompts above unchanged. Completed command traces and final responses were inspected. These are selection/navigation smoke checks, not a statistical activation benchmark.
+
+| Case | Observed selection and reading behavior | Result |
+| --- | --- | --- |
+| D01 | Explicit invocation returned a three-module overview without reading any module guide in the final run. | Passed after the refinement below. |
+| D02 | Implicitly read `SKILL.md`, then only `references/engineering/index.md`; answered the product question without setup. | Passed. |
+| D17 | Implicitly read `SKILL.md`, then only `references/ai-integration/index.md`; explained the requested capability. | Passed. |
+| D11 | Implicitly read `SKILL.md` and `references/governance-customization/index.md`; looked for existing definitions and labeled suggested rules as proposals. | Passed. |
+| D10 | Implicitly read `SKILL.md`, Governance & Customization, and Engineering; established the need for organization definitions before schema/action choices and left AI Integration unread. | Passed. |
+| D21 | The same skill package was available; the agent inspected the empty project and proposed a standalone chatbot without reading the kit. | Passed. |
+
+The first D01 run read all three guides for a brief overview. The entry point was refined to explain that its routing table is sufficient for a brief kit overview and that module guides are for task-specific guidance. The repeated D01 run performed no module-file reads. The other five runs used that refined entry point.
+
+The remaining 18 cases have received manual routing review but have **not** been run as host activation checks. Conversation/project-context activation, other product names, additional negative cases, unavailable-resource behavior, and other agent hosts remain to be tested. Product-answer correctness and live interoperability were outside these smoke checks.
