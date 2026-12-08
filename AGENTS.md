@@ -11,6 +11,15 @@ Use [kit-info.md](kit-info.md) as the product reference when changing scope or r
 - Split growing material by independently useful tasks. Keep capability tables local and searchable; avoid both giant catalogs and fragmented files that always need to be read together.
 - Add scripts, assets, and further indexes only when a concrete capability needs them. Link only existing resources and verify external commands and sources before presenting them as usable.
 
+## Preserve index-driven documentation discovery
+
+- For io.Connect, maintain only the four approved product and JavaScript-reference index URLs, each once in its Browser or Desktop guide. Keep the shared retrieval procedure in Engineering.
+- Prepare agents with product distinctions and task-oriented search vocabulary. Discover current titles, sections, namespaces, versions, and page destinations from the live indexes and selected Markdown documents.
+- Preserve mandatory fresh documentation for every product answer, decision, and action, including simple questions. Training data, prior conversation, cached copies, and the skill's orientation cannot substitute for current retrieval. Evaluate both requests and answer grounding; an unread citation or index-only lookup is insufficient. Unavailable evidence must yield a specific gap, not an answer from memory.
+- Do not add page-specific documentation URLs, URL/anchor construction patterns, copied index inventories, schemas, API examples, or maintained compatibility/status tables to the installable package, including examples and supporting resources. Official documentation owns product behavior.
+- Preserve Markdown-only, task-specific retrieval: no HTML documentation or site search, web search for these docs, recursive crawl, or persistent URL catalog. A failed destination calls for one index refresh and a bounded lookup, not guessed paths or another platform's API.
+- Evaluate adaptation to renamed/moved documentation with isolated fixtures outside the package. Ordinary page moves should require no skill edit; change guidance when product distinctions or observed discovery behavior require it.
+
 ## Preserve meaning and evidence
 
 Apply organization definitions before interoperability decisions and during validation. Keep product support, production experience, and organization conventions distinct. Label planned capabilities and unavailable connections honestly.

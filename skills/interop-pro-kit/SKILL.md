@@ -19,7 +19,7 @@ Use the kit to understand, build, configure, govern, and maintain interoperabili
 
 ## Choose the next module
 
-Use this table for a brief overview of the kit. Open a module guide when its task-specific guidance is needed. Modules can cooperate within one task; the user need not choose a module.
+This table is enough for a brief kit overview. For product questions or practical work, read the relevant module before consulting sources or answering. Modules can cooperate within one task; the user need not choose a module.
 
 | Current need | Start here | Bring in another module when… |
 | --- | --- | --- |
@@ -37,6 +37,10 @@ Follow links for the specific need being resolved. Read another module when its 
 
 ## Use the right sources
 
+**Fresh documentation is mandatory.** Base every product answer, decision, and action on official documentation freshly retrieved for the current request, including simple explanations. Training data, remembered APIs, earlier answers, local snapshots, and this skill's orientation are not evidence of product behavior. If fresh evidence is unavailable, report the gap and withhold unsupported claims or changes; do not answer from memory with a disclaimer.
+
+For io.Connect, first read Engineering and the applicable Browser/Desktop guide. Follow their Markdown-only, index-driven retrieval procedure; web search and HTML documentation are prohibited.
+
 | Resource | Role |
 | --- | --- |
 | Official documentation | Establishes supported product behavior and APIs. |
@@ -48,6 +52,6 @@ Apply each source within its role. Surface conflicts between organization requir
 
 ## Match claims to evidence
 
-This package currently provides module orientation and initial guidance. Product-specific resource catalogs, connection mechanisms, and runtime automation remain to be added. A capability named in a module is not proof of an installed tool or reachable service.
+This package provides module guidance and index-driven documentation discovery for io.Connect Browser and Desktop. Guidance for other products, connection mechanisms, and runtime automation remains to be added. A capability named in a module is not proof of an installed tool or reachable service.
 
 When a required source or environment is unavailable, identify the specific gap and continue work supported by available evidence. Mark dependent assumptions and incomplete checks. Generated code alone does not demonstrate that an application launches or interoperates correctly; report observed behavior separately from expectations.

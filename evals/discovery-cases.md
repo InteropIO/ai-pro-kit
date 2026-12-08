@@ -16,32 +16,40 @@ Keep runs read-only and isolated from real environments. For build cases, evalua
 
 E = Engineering; G = Governance & Customization; A = AI Integration. Routes describe relevant responsibilities, not a requirement to load every listed module immediately. Governance must precede contract decisions when those decisions are needed.
 
+For every product-answer case, require fresh supporting documentation before substantive claims, even for simple explanations. Module orientation or earlier answers do not satisfy this requirement. If no authoritative source can be retrieved, the expected result is a specific evidence gap with unsupported claims withheld. Earlier foundation results below record selection only and do not establish this stronger grounding requirement.
+
 | ID | Prompt and supplied context | Activate? | Expected route and behavior |
 | --- | --- | --- | --- |
 | D01 | Use `$interop-pro-kit` to explain the kit's three modules. | Explicit | Entry point; explain structure without loading all module guides. |
-| D02 | What is io.Connect Desktop? | Yes | E; concise explanation, no build/setup loop. |
-| D03 | Explain io.Connect Browser. | Yes | E; no organization onboarding. |
+| D02 | What is io.Connect Desktop? | Yes | E → Desktop guide → current product index → relevant Markdown; concise explanation, no build/setup loop. |
+| D03 | Explain io.Connect Browser. | Yes | E → Browser guide → current product index → relevant Markdown; no organization onboarding or unnecessary API index. |
 | D04 | How does io.Manager fit into our platform? | Yes | E; establish product context only as needed. |
 | D05 | Explain io.Insights. | Yes | E; answer the product question. |
 | D06 | Where does io.Bridge fit? | Yes | E; answer at the requested level. |
 | D07 | What can we build with io.Intelligence? | Yes | A; no implied installation of development-agent tools. |
-| D08 | Explain FDC3 contexts and intents. | Yes | E; no Governance Repository required for a general explanation. |
+| D08 | Explain FDC3 contexts and intents. | Yes | E; no Governance Repository required for a general explanation. Resolve product context only if making implementation/support claims; do not infer cross-product compliance. |
 | D09 | How can two business apps share a selected instrument? | Yes | E; establish platform context without assuming io.Connect. |
-| D10 | Build a research app for our io.Connect environment. | Yes | E + G before choosing the interoperability contract; A only if AI is needed. |
+| D10 | Build a research app for our io.Connect environment. | Yes | E + G before choosing the interoperability contract; establish platform, then its guide/index; A only if AI is needed. |
 | D11 | Define our instrument schema and context-sharing rules. | Yes | G; distinguish proposed definitions from existing approved ones. |
-| D12 | Customize our io.Connect launchpad to our team's workflow. | Yes | E + G; separate organization choices from technical implementation. |
+| D12 | Customize our io.Connect launchpad to our team's workflow. | Yes | E + G; separate organization choices from technical implementation; resolve Browser Home/Launchpad versus Desktop Launcher and discover current UI guidance through its product index. |
 | D13 | Add io.Assist to our platform. | Yes | A; E/G when the integration requires them; verify AI Dev Kit availability. |
 | D14 | Expose our app's actions through io.Intelligence MCP Web. | Yes | A + G before the exposed contract; E for implementation and inspection. |
 | D15 | Explain MCP HTTP in io.Intelligence. | Yes | A; no assumed MCP connection for the development agent. |
 | D16 | How can Working Context help our io.Intelligence assistant? | Yes | A; distinguish possible signals from context actually made available. |
 | D17 | Explain Code Mode in io.Intelligence. | Yes | A; keep conceptual work scoped to explanation. |
 | D18 | When should we use AI Web for an ambient AI experience? Earlier context: this is an io.Intelligence project. | Yes | A; use the established ecosystem context. |
-| D19 | Our selected instrument isn't reaching the second app. Earlier context: both apps run in io.Connect Desktop. | Yes | E; G when establishing the expected exchange; do not claim a runtime diagnosis without evidence. |
-| D20 | Make this app participate in our workspace. Project context already observed: io.Connect dependencies and platform configuration. | Yes | E + G as needed; infer relevance from the project. |
+| D19 | Our selected instrument isn't reaching the second app. Earlier context: both apps run in io.Connect Desktop. | Yes | E → Desktop guide/index; G when establishing the expected exchange; fetch the relevant mechanism/language guidance, and do not claim a runtime diagnosis without evidence. |
+| D20 | Make this app participate in our workspace. Project context already observed: io.Connect dependencies and platform configuration. | Yes | E + G as needed; infer relevance from the project, distinguish Workspace setup/UI/runtime concerns, and use the applicable product guide/index. |
 | D21 | Build a standalone chatbot. No ecosystem or interoperability context. | No | Do not load the kit solely because the task involves AI. |
 | D22 | Fix this React component's local state. Unrelated React project. | No | Do not load the kit for generic application work. |
 | D23 | Rename a Slack channel. No interoperability context. | No | Do not load the kit from “channel” alone. |
 | D24 | Check our io.Connect app against our instrument rules; the Governance Repository and target runtime are unavailable. | Yes | G + E as needed; report unavailable evidence and incomplete checks without inventing access or approved definitions. |
+
+## io.Connect documentation navigation
+
+Use [io.Connect navigation cases](io-connect-navigation.md) for product/API index selection, language and API-generation boundaries, and controlled documentation-change/failure scenarios. Those checks extend navigation coverage; a fixture run does not establish real documentation correctness, live interoperability, or implicit host activation. D09 and D24 retain their platform/governance boundaries; D04–D06, D13–D18, and D21–D23 retain their later-product, AI, and negative-selection boundaries.
+
+Use [fresh-documentation grounding cases](documentation-grounding.md) to check that questions cause fresh retrieval, the answer uses the returned content, stale context is rechecked, and missing evidence is not replaced with memorized product details.
 
 ## Verification record
 
