@@ -10,13 +10,17 @@ Start at [skills/interop-pro-kit/SKILL.md](skills/interop-pro-kit/SKILL.md). The
 | --- | --- |
 | [Engineering](skills/interop-pro-kit/references/engineering/index.md) | Product/API guidance and the application/platform development, inspection, and maintenance loop. |
 | [Governance & Customization](skills/interop-pro-kit/references/governance-customization/index.md) | Organization definitions, interoperability rules, customization choices, repository administration, and conformance. |
-| [AI Integration](skills/interop-pro-kit/references/ai-integration/index.md) | io.Intelligence capabilities and reuse of the existing AI Dev Kit. |
+| [AI Integration](skills/interop-pro-kit/references/ai-integration/index.md) | io.Intelligence documentation, integration/diagnostic workflows, guide assistance, and official template materialization. |
 
-The package provides activation metadata, module guidance, and documentation discovery for [io.Connect Browser](skills/interop-pro-kit/references/engineering/io-connect/browser.md), [io.Connect Desktop](skills/interop-pro-kit/references/engineering/io-connect/desktop.md), [io.Manager](skills/interop-pro-kit/references/engineering/manager.md), [io.Insights](skills/interop-pro-kit/references/engineering/insights.md), [io.Bridge](skills/interop-pro-kit/references/engineering/bridge.md), and [Application Adapters](skills/interop-pro-kit/references/engineering/adapters.md). Engineering prepares agents to choose a current index, then retrieve task-relevant Markdown and any further reference index advertised there. Only eight stable entry-point URLs are maintained in the skill; page destinations and product details stay in the official documentation.
+The package provides activation metadata, module guidance, and documentation discovery for [io.Connect Browser](skills/interop-pro-kit/references/engineering/io-connect/browser.md), [io.Connect Desktop](skills/interop-pro-kit/references/engineering/io-connect/desktop.md), [io.Manager](skills/interop-pro-kit/references/engineering/manager.md), [io.Insights](skills/interop-pro-kit/references/engineering/insights.md), [io.Bridge](skills/interop-pro-kit/references/engineering/bridge.md), [Application Adapters](skills/interop-pro-kit/references/engineering/adapters.md), and [io.Intelligence](skills/interop-pro-kit/references/ai-integration/index.md). Engineering and AI Integration prepare agents to choose a current index, then retrieve task-relevant Markdown and any further reference index advertised there. Only nine stable documentation entry-point URLs are maintained in the skill; page destinations and product details stay in the official documentation.
 
 Every product answer, decision, and action requires freshly retrieved official documentation. Training data, stale conversation, and local copies cannot substitute for it; missing evidence must be reported without inventing the dependent answer or change.
 
-Tool integrations, connection mechanisms, and runtime automation remain subsequent work. Installation and distribution across agent hosts have not yet been established.
+AI Integration incorporates the capabilities of the deprecated `foundations/io-intelligence` skill. Its task guides preserve frontend/backend integration, MCP, Working Context, Code Mode, MCP Apps, sampling/elicitation, tutorial assistance, and diagnosis. The [bundled materializer](skills/interop-pro-kit/scripts/materialize-template.mjs) retains the official pinned template catalog and provenance format. The historical foundation is retained for migration review and is not part of the installable package; users need only `interop-pro-kit`.
+
+The catalog pins all five application presets and the supporting sandbox-proxy template to the verified official `V1.1.0` release. The proxy is infrastructure, not an assistant application.
+
+Broader tool integrations, platform connection mechanisms, and runtime automation remain subsequent work. Installation and distribution across agent hosts have not yet been established.
 
 ## Repository guidance
 
@@ -25,3 +29,5 @@ Tool integrations, connection mechanisms, and runtime automation remain subseque
 - [Step 2 proposal](temps/step-2-proposal.md): approved io.Connect documentation-discovery approach.
 - [Authoring guidance](AGENTS.md): rules for maintaining progressive discovery.
 - [Discovery cases](evals/discovery-cases.md): activation and navigation expectations, with verification status.
+
+See [AI Integration migration and evaluations](evals/ai-integration.md) for capability coverage, source review, and verification limits.
