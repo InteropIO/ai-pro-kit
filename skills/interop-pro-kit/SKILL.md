@@ -2,8 +2,9 @@
 name: interop-pro-kit
 description: >-
   Use for application interoperability, FDC3, interop.io, io.Connect Desktop,
-  io.Connect Browser, io.Manager, io.Insights, io.Intelligence, io.Bridge, and
-  apps that participate in the io.Connect ecosystem. Activate for questions,
+  io.Connect Browser, io.Manager, io.Insights, io.Intelligence, io.Bridge,
+  io.Connect Application Adapters, and apps that participate in the io.Connect
+  ecosystem. Activate for questions,
   explanations, research, architecture, development, configuration,
   customization, governance, troubleshooting, validation, and maintenance.
   Also use for cross-application context sharing, channels, intents, and
@@ -39,7 +40,7 @@ Follow links for the specific need being resolved. Read another module when its 
 
 **Fresh documentation is mandatory.** Base every product answer, decision, and action on official documentation freshly retrieved for the current request, including simple explanations. Training data, remembered APIs, earlier answers, local snapshots, and this skill's orientation are not evidence of product behavior. If fresh evidence is unavailable, report the gap and withhold unsupported claims or changes; do not answer from memory with a disclaimer.
 
-For io.Connect, first read Engineering and the applicable Browser/Desktop guide. Follow their Markdown-only, index-driven retrieval procedure; web search and HTML documentation are prohibited.
+For products covered by Engineering, first read that module and the applicable product guide. Follow their Markdown-only, index-driven retrieval procedure; web search and HTML documentation are prohibited.
 
 | Resource | Role |
 | --- | --- |
@@ -52,6 +53,6 @@ Apply each source within its role. Surface conflicts between organization requir
 
 ## Match claims to evidence
 
-This package provides module guidance and index-driven documentation discovery for io.Connect Browser and Desktop. Guidance for other products, connection mechanisms, and runtime automation remains to be added. A capability named in a module is not proof of an installed tool or reachable service.
+This package provides documentation discovery for io.Connect Browser/Desktop, io.Manager, io.Insights, io.Bridge, and Application Adapters. Connection mechanisms and runtime automation remain to be added. A capability named in a module is not proof of an installed tool or reachable service.
 
 When a required source or environment is unavailable, identify the specific gap and continue work supported by available evidence. Mark dependent assumptions and incomplete checks. Generated code alone does not demonstrate that an application launches or interoperates correctly; report observed behavior separately from expectations.

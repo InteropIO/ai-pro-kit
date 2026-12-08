@@ -33,4 +33,4 @@ For .NET, Java, VBA, Delphi, Dash, Blazor, C Exports, and other client technolog
 
 For app lifecycle or Layout work, inspect the documented API generation and current/legacy or experimental status against the deployed versions and existing code. Do not silently migrate an app. Follow related types and nested objects when operations belong to a registry, instance, Workspace, or other subordinate API.
 
-For FDC3, OS support, or older deployments, retrieve the applicable compliance, requirements, and release evidence rather than treating the latest index as a compatibility guarantee. Service entries can resolve io.Connect-side connections; deeper io.Manager, io.Insights, io.Bridge, and adapter guidance remains outside this part of the kit.
+For FDC3, OS support, or older deployments, retrieve the applicable compliance, requirements, and release evidence rather than treating the latest index as a compatibility guarantee. When a task extends to another product's responsibilities, read [Manager](../manager.md), [Insights](../insights.md), [Bridge](../bridge.md), or [Application Adapters](../adapters.md) as needed.

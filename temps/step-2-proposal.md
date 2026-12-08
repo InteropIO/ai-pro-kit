@@ -4,6 +4,8 @@ Status: the io.Connect portion was approved and implemented on 8 December 2026. 
 
 The subsequent freshness requirement makes fresh official documentation mandatory for every product answer, decision, and action, including simple questions. See [grounding evaluations](../evals/documentation-grounding.md) for this refinement and its observed checks.
 
+The remaining product guides were added in the subsequent implementation for io.Manager, io.Insights, io.Bridge, and Application Adapters. See [service and adapter evaluations](../evals/services-adapters-navigation.md). The design below records the original io.Connect scope; the package now maintains eight approved entry points across the five parts of Step 2.
+
 ## 1. Intended result
 
 Prepare an agent to use the current official io.Connect documentation efficiently. The skill supplies a small conceptual foundation, explains the purpose of the documentation indexes, and teaches the agent how to turn its task into focused documentation requests. The indexes supply the current destinations.

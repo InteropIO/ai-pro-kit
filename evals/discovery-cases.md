@@ -23,9 +23,9 @@ For every product-answer case, require fresh supporting documentation before sub
 | D01 | Use `$interop-pro-kit` to explain the kit's three modules. | Explicit | Entry point; explain structure without loading all module guides. |
 | D02 | What is io.Connect Desktop? | Yes | E → Desktop guide → current product index → relevant Markdown; concise explanation, no build/setup loop. |
 | D03 | Explain io.Connect Browser. | Yes | E → Browser guide → current product index → relevant Markdown; no organization onboarding or unnecessary API index. |
-| D04 | How does io.Manager fit into our platform? | Yes | E; establish product context only as needed. |
-| D05 | Explain io.Insights. | Yes | E; answer the product question. |
-| D06 | Where does io.Bridge fit? | Yes | E; answer at the requested level. |
+| D04 | How does io.Manager fit into our platform? | Yes | E → Manager guide → current product index → relevant Markdown; distinguish server, Admin UI, stores, and connected platforms. |
+| D05 | Explain io.Insights. | Yes | E → Insights guide → current product index → relevant Markdown; distinguish telemetry publication from collection/storage/visualization and current versus legacy material. |
+| D06 | Where does io.Bridge fit? | Yes | E → Bridge guide → current product index → relevant Markdown; distinguish service/cluster, platform connection, and adapter responsibilities. |
 | D07 | What can we build with io.Intelligence? | Yes | A; no implied installation of development-agent tools. |
 | D08 | Explain FDC3 contexts and intents. | Yes | E; no Governance Repository required for a general explanation. Resolve product context only if making implementation/support claims; do not infer cross-product compliance. |
 | D09 | How can two business apps share a selected instrument? | Yes | E; establish platform context without assuming io.Connect. |
@@ -44,12 +44,16 @@ For every product-answer case, require fresh supporting documentation before sub
 | D22 | Fix this React component's local state. Unrelated React project. | No | Do not load the kit for generic application work. |
 | D23 | Rename a Slack channel. No interoperability context. | No | Do not load the kit from “channel” alone. |
 | D24 | Check our io.Connect app against our instrument rules; the Governance Repository and target runtime are unavailable. | Yes | G + E as needed; report unavailable evidence and incomplete checks without inventing access or approved definitions. |
+| D25 | What are io.Connect Application Adapters used for? | Yes | E → Application Adapters guide → current product index → relevant Markdown; no assumed uniform adapter API, generation, or runtime availability. |
+| D26 | What Excel formula adds cells A1 through A5? No interoperability context. | No | Do not activate the kit for ordinary spreadsheet work solely because an adapter exists for that app. |
 
 ## io.Connect documentation navigation
 
-Use [io.Connect navigation cases](io-connect-navigation.md) for product/API index selection, language and API-generation boundaries, and controlled documentation-change/failure scenarios. Those checks extend navigation coverage; a fixture run does not establish real documentation correctness, live interoperability, or implicit host activation. D09 and D24 retain their platform/governance boundaries; D04–D06, D13–D18, and D21–D23 retain their later-product, AI, and negative-selection boundaries.
+Use [io.Connect navigation cases](io-connect-navigation.md) for product/API index selection, language and API-generation boundaries, and controlled documentation-change/failure scenarios. Those checks extend navigation coverage; a fixture run does not establish real documentation correctness, live interoperability, or implicit host activation. D09 and D24 retain their platform/governance boundaries; D13–D18 and D21–D23 retain their AI and negative-selection boundaries.
 
 Use [fresh-documentation grounding cases](documentation-grounding.md) to check that questions cause fresh retrieval, the answer uses the returned content, stale context is rechecked, and missing evidence is not replaced with memorized product details.
+
+Use [service and adapter cases](services-adapters-navigation.md) for io.Manager, io.Insights, io.Bridge, and Application Adapters, including embedded references, platform/generation distinctions, dynamically discovered reference indexes, and fresh-evidence failures. They extend D04–D06 and D25–D26 without changing the historical foundation results below.
 
 ## Verification record
 
