@@ -17,6 +17,6 @@ The package currently provides activation metadata, navigation, and initial modu
 ## Repository guidance
 
 - [Kit information](kit-info.md): definitive product direction and planned capabilities.
-- [Step 1 proposal](step-1-proposal.md): approved foundation and implementation scope.
+- [Step 1 proposal](temps/step-1-proposal.md): approved foundation and implementation scope.
 - [Authoring guidance](AGENTS.md): rules for maintaining progressive discovery.
 - [Discovery cases](evals/discovery-cases.md): activation and navigation expectations, with verification status.
