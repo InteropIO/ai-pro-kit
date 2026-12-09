@@ -88,7 +88,7 @@ The **public skill** is the guidance an end user's AI agent loads to work with t
 
 The skill connects resources that have their own ownership and lifecycle. Official documentation remains maintained as documentation. The Experience Hub maintains interop.io's distilled production knowledge. Each organization maintains its Governance Repository. Tools, packages, and templates provide the supported execution mechanisms.
 
-Publishing the skill does not make the Hub's restricted content or an organization's repository public. Access to those resources remains separate from access to the skill; the connection and authorization mechanisms still need to be specified.
+Publishing the skill does not make the Hub's restricted content or an organization's repository public. Access to those resources remains separate from access to the skill. Hub discovery uses Markdown fetches through an index; its production authentication and deployment, and the Governance Repository connection, remain to be specified.
 
 ### Three cooperating modules
 
@@ -125,9 +125,15 @@ The complete tool inventory and the commands and templates available for each pr
 
 ### Interop Experience Hub
 
-The Interop Experience Hub is a planned interop.io offering that brings together lessons from more than fifteen years of interoperability in production.
+The Interop Experience Hub is an interop.io product in development that brings together lessons from more than fifteen years of interoperability in production at major financial enterprises. A local instance is available for developing and evaluating the kit's access guidance.
 
-Its knowledge is distilled from Jira issue histories, implementation methodologies, internal documentation and guides, maturity models, and support discussions, including Microsoft Teams support channels.
+Its knowledge is distilled from Jira issue histories, implementation methodologies, internal documentation and guides, maturity models, and support discussions, including Microsoft Teams support channels. A lesson synthesizes learning from these sources and can be created or updated by multiple sources over time; it is not simply a summary of one ticket or discussion.
+
+Official documentation teaches product capabilities and contracts. The Hub adds experience about using those capabilities effectively: approaches that work, pitfalls to avoid, diagnostic clues, and validation needs. Agents should consult it proactively when practical choices can benefit from that experience, as well as when troubleshooting.
+
+The Hub is an online, wiki-style knowledge base of Markdown pages. Its index lists topics and their URLs; each topic lists all assigned knowledge pages with titles, URLs, and descriptions. Lessons include metadata, related-page links, and official documentation links. There is no search/query HTTP API. Agents reason from the fetched index and descriptions to select topics, lessons, and relevant neighbors progressively.
+
+There is no public documentation for operating the Hub. The installable kit therefore carries complete guidance for understanding, accessing, navigating, interpreting, and applying it in the [Hub guide](skills/interop-pro-kit/references/experience-hub.md). Evolving lessons remain external and are fetched for the current task; the public skill does not contain a copy of the knowledge base.
 
 The Hub follows these principles:
 
@@ -135,8 +141,9 @@ The Hub follows these principles:
 - Material is anonymized, with proprietary customer information excluded.
 - The Hub adds practical implementation and troubleshooting experience alongside authoritative product documentation.
 - The Pro Kit makes relevant experience available in the context of the task.
+- Draft and stable lessons currently receive equal treatment. Status does not affect selection, priority, trust, or caveats; evidence and applicability in the lesson itself govern its use. A future status preference would require an explicit policy change.
 
-The knowledge base is privately managed. Its access protocol, authentication, deployment, and commercial arrangements remain to be defined.
+The knowledge base is privately managed. Markdown discovery is established; production authentication, authorization, deployment, and commercial arrangements remain to be defined. Local reachability is specific to the fetching environment and does not establish access for every agent host.
 
 ### Interop Governance Repository
 
@@ -260,7 +267,7 @@ The kit's usefulness depends on those connections staying aligned as products, t
 The following implementation decisions remain open:
 
 - **Skill structure and initial scope:** module layout, reuse of the existing AI Dev Kit, initial supported tasks, platforms, product versions, and agent hosts.
-- **Resource discovery and access:** documentation entry points, Hub access, repository discovery, connection configuration, authentication, and authorization.
+- **Resource discovery and access:** production Hub authentication/deployment, repository discovery, connection configuration, and authorization. Documentation entry points and Hub Markdown discovery are established in the current skill.
 - **Tool inventory:** available official CLI commands, scripts, templates, organization-template discovery, and the operations each supports.
 - **Runtime workflow:** how the agent discovers or starts a platform, registers and launches applications, inspects behavior, and manages the development environment.
 - **Governance implementation:** repository schemas, package and API boundaries, administration capabilities, suggested defaults, and representation of customization choices.

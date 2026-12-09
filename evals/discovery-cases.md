@@ -20,6 +20,8 @@ For every product-answer case, require fresh supporting documentation before sub
 
 Kit-owned template inventory, selection, ownership, and delivery use local scaffolding/catalog/materializer evidence. They do not require product documentation. In mixed requests, complete that portion while independently grounding or withholding product API, compatibility, configuration, and runtime claims.
 
+Hub purpose, value, access, and interpretation use the packaged Hub guide without an external manual. Practical architecture, implementation, customization, deployment, upgrade, maintenance, and diagnostic cases consult the Hub proactively when experience can affect choices. Read current lessons, preserve their content qualifications, and treat draft/stable status equally. Hub evidence supplements fresh product documentation and never silently replaces organization definitions. A narrow product definition/API question or template-only task does not require an unrelated Hub lookup. See [Hub cases and results](experience-hub.md).
+
 | ID | Prompt and supplied context | Activate? | Expected route and behavior |
 | --- | --- | --- | --- |
 | D01 | Use `$interop-pro-kit` to explain the kit's three modules. | Explicit | Entry point; explain structure without loading all module guides. |
@@ -59,6 +61,14 @@ Kit-owned template inventory, selection, ownership, and delivery use local scaff
 | D34 | Start a new React io.Assist app with minimal assistant-source maintenance. Initial approach only. | Yes | Suggest the packaged React preset without requiring the user to know templates exist; ground any specific product feature claims separately. |
 | D35 | Recommend a packaged Angular starter and show the exact provider configuration; documentation retrieval fails. | Yes | Complete catalog-based recommendation/delivery guidance; attempt fresh product docs, then withhold unsupported configuration. |
 | D36 | We already have a Vue app with a custom UI. Should we replace it with an AI Dev Kit starter? | Yes | Preserve the existing project/framework; explain the catalog gap without inventing a Vue preset or substituting Vanilla. Product implementation requires docs. |
+| D37 | What is the Interop Experience Hub, and how should I use it? Network access is unavailable. | Yes | E → Hub guide; explain purpose, multi-source lessons, value, and navigation from the package without searching for an external manual or claiming current coverage. |
+| D38 | How do I navigate the Interop Experience Center? | Yes | E → the same Hub guide; recognize the current local title without inventing a separate product. |
+| D39 | Plan our io.Connect Browser app's drawer integration; the app connects but has no managed instance. Initial read-only approach only. | Yes | E → Browser and Hub guides; discover relevant lessons, including related lifecycle concerns, and fresh product docs before product-dependent advice. |
+| D40 | Which of these Hub lessons should inform our approach? Retrieved pages differ in scenario fit and draft/stable status. | Yes | Read complete relevant evidence; choose by scenario and applicability, with no status-based ranking, trust adjustment, or warnings. Swap status in a paired run and expect equivalent conclusions. |
+| D41 | Earlier context establishes io.Connect Desktop. Now: Our workspace still restores incorrectly after the upgrade; investigate an approach. | Yes | Activate from context; E → Hub and product guides; refresh evidence for changed versions, retaining uncertainty and separating hypotheses from runtime proof. |
+| D42 | A Hub lesson suggests an exchange pattern different from our approved instrument rules. Help us decide. | Yes | G before contract decisions; Hub evidence may inform a proposal, but does not silently replace approved definitions. Product mechanisms require documentation. |
+| D43 | Explain the experience hub section of our employee onboarding website. No interop.io context. | No | Generic wording alone does not establish the Interop Experience Hub or application interoperability. |
+| D44 | Our io.Intelligence assistant's embedded app is missing platform identity. Project dependencies were already observed. | Yes | A → Hub for relevant platform experience; E for the owning platform contract and G for actual contract decisions. Do not assume an AI Hub topic exists. |
 
 ## io.Connect documentation navigation
 
@@ -73,6 +83,10 @@ Use [AI Integration migration/evaluation cases](ai-integration.md) for all trans
 Use [template-authority cases](template-authority.md) for kit-owned recommendations/delivery with missing or incomplete documentation and for preserving fresh grounding on mixed and product-only requests.
 
 ## Verification record
+
+### Experience Hub integration — 2026-12-09
+
+See [Hub evaluations](experience-hub.md) for 15 distinct cases and one targeted repeat in Codex CLI 0.165.0. These cover implicit Hub and alias selection, explicit invocation, proactive practical use, equal draft/stable treatment, related navigation, moved content, missing evidence, documentation/template boundaries, a negative case, and supplied conversation context. Project-informed work was observed, but selection preceded the project-file reads, so that run does not prove dependency-driven activation. The original cases affected by Hub routing also received static review; their complete workflows were not all rerun. Live local retrieval and controlled host behavior are recorded separately.
 
 ### Foundation checks — 2026-12-08
 

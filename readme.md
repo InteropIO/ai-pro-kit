@@ -16,6 +16,8 @@ The package provides activation metadata, module guidance, and documentation dis
 
 Every product answer, decision, and action requires freshly retrieved official documentation. Training data, stale conversation, and local copies cannot substitute for it; missing evidence must be reported without inventing the dependent answer or change.
 
+The [Experience Hub guide](skills/interop-pro-kit/references/experience-hub.md) supplies complete operating knowledge for the Hub, which has no public manual. It teaches proactive use of production lessons and progressive index → topic → lesson discovery. The local index URL is maintained once in that guide; lessons remain external. Draft and stable pages are treated equally, with applicability and content evidence determining their use. Hub operating facts need no external documentation; product contracts still do. Local access depends on the agent's execution environment, and production authentication/deployment remain unspecified.
+
 The kit owns its template offering: [scaffolding guidance](skills/interop-pro-kit/references/ai-integration/scaffolding.md), the catalog, and the materializer define available presets, recommendations, ownership, and delivery. These facts and unchanged-source materialization do not require documentation access. Product API, compatibility, configuration, and runtime claims still do.
 
 AI Integration incorporates the capabilities of the deprecated `foundations/io-intelligence` skill. Its task guides preserve frontend/backend integration, MCP, Working Context, Code Mode, MCP Apps, sampling/elicitation, tutorial assistance, and diagnosis. The [bundled materializer](skills/interop-pro-kit/scripts/materialize-template.mjs) retains the official pinned template catalog and provenance format. The historical foundation is retained for migration review and is not part of the installable package; users need only `interop-pro-kit`.
@@ -29,7 +31,8 @@ Broader tool integrations, platform connection mechanisms, and runtime automatio
 - [Kit information](kit-info.md): definitive product direction and planned capabilities.
 - [Step 1 proposal](temps/step-1-proposal.md): approved foundation and implementation scope.
 - [Step 2 proposal](temps/step-2-proposal.md): completed product and AI knowledge foundation, including template delivery.
+- [Step 3 proposal](temps/step-3-proposal.md): completed Experience Hub integration and equal treatment of draft/stable lessons.
 - [Authoring guidance](AGENTS.md): rules for maintaining progressive discovery.
 - [Discovery cases](evals/discovery-cases.md): activation and navigation expectations, with verification status.
 
-See [AI Integration migration and evaluations](evals/ai-integration.md) for capability coverage, source review, and verification limits.
+See [AI Integration migration and evaluations](evals/ai-integration.md) and [Experience Hub evaluations](evals/experience-hub.md) for capability coverage, source review, and verification limits.

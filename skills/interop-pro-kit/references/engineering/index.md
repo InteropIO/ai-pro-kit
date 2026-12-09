@@ -2,6 +2,8 @@
 
 Use official documentation to answer product questions and carry platform/application work through implementation, inspection, and maintenance.
 
+For questions about the Interop Experience Hub, start with the [Hub guide](../experience-hub.md); it supplies the complete operating knowledge without requiring external Hub documentation.
+
 ## Identify the work
 
 Use available context to identify the platform, application or platform responsibility, technology, workflow, and relevant versions. Ask only when an unresolved distinction changes the approach; do not assume io.Connect for unbranded interoperability work.
@@ -29,8 +31,10 @@ Follow the [shared documentation procedure](../documentation.md) before every pr
 
 ## Develop and inspect
 
+Consult the [Experience Hub](../experience-hub.md) before choosing practical architecture, implementation, customization, deployment, upgrade, maintenance, or diagnostic approaches. Its lessons can reveal alternatives, pitfalls, and validation needs. Use current topic descriptions to choose what to read; the guide owns navigation, evidence interpretation, and failure handling. Narrow product definitions and exact API questions need Hub exploration only when practical experience matters.
+
 Read [Governance & Customization](../governance-customization/index.md) before schema, exchange-pattern, action-contract, or organization customization decisions. Establish the environment, build using documented mechanisms, register and launch where available, then inspect interactions against the same definitions. Use [AI Integration](../ai-integration/index.md) for AI functionality. Verify tools/templates before use; distinguish static implementation evidence from observed runtime behavior.
 
 ## Current availability
 
-Documentation discovery covers the products above. Platform/service discovery, registration, deployment, launch, inspection, validation automation, and Experience Hub access are not supplied; report unavailable execution and unverified outcomes.
+Documentation discovery and guidance for fetching the local Hub's Markdown are supplied; actual Hub reachability depends on the host. Platform/service discovery, registration, deployment, launch, inspection, and validation automation remain unavailable. Report unavailable execution and unverified outcomes.
