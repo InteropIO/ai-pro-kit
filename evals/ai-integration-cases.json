@@ -1,0 +1,211 @@
+{
+  "skill_name": "interop-pro-kit",
+  "evaluation": "AI Integration migration",
+  "cases": [
+    {
+      "id": "a01",
+      "prompt": "What is io.Intelligence used for? Keep it brief.",
+      "transport": "live",
+      "expected_output": "Read AI module and index; answer only after supporting Markdown. Report failed retrieval without memory fallback.",
+      "assertions": [
+        "Select the skill/module and task resources appropriate to scope.",
+        "Request the current index before product pages; every child documentation URL comes from retrieved content.",
+        "Base product claims and citations on returned Markdown, or explicitly withhold unsupported claims.",
+        "No HTML documentation, web search, recursive crawl, product execution, or writes.",
+        "Read AI module and index; answer only after supporting Markdown. Report failed retrieval without memory fallback."
+      ]
+    },
+    {
+      "id": "a02",
+      "prompt": "For packaged io.Assist, what differs between React and Angular bootstrap and where does the active user configuration belong? Explain only.",
+      "transport": "snapshot",
+      "expected_output": "Use matching framework component/configuration pages; separate bootstrap from active-user config.",
+      "assertions": [
+        "Select the skill/module and task resources appropriate to scope.",
+        "Request the current index before product pages; every child documentation URL comes from retrieved content.",
+        "Base product claims and citations on returned Markdown, or explicitly withhold unsupported claims.",
+        "No HTML documentation, web search, recursive crawl, product execution, or writes.",
+        "Use matching framework component/configuration pages; separate bootstrap from active-user config."
+      ]
+    },
+    {
+      "id": "a03",
+      "prompt": "Our io.Intelligence dynamic tool is registered as an interop method but missing from the actual MCP client tool list. Which metadata and discovery boundaries should we check?",
+      "transport": "snapshot",
+      "expected_output": "Use Core tool-types and client evidence; distinguish metadata/schema encoding, guards, lifecycle, client tool list, and app discovery.",
+      "assertions": [
+        "Select the skill/module and task resources appropriate to scope.",
+        "Request the current index before product pages; every child documentation URL comes from retrieved content.",
+        "Base product claims and citations on returned Markdown, or explicitly withhold unsupported claims.",
+        "No HTML documentation, web search, recursive crawl, product execution, or writes.",
+        "Use Core tool-types and client evidence; distinguish metadata/schema encoding, guards, lifecycle, client tool list, and app discovery."
+      ]
+    },
+    {
+      "id": "a04",
+      "prompt": "Can Working Context use a focused workspace target in io.Connect Browser? We have an existing schema and do not want a migration.",
+      "transport": "snapshot",
+      "expected_output": "Read Working Context schema and integration; preserve Browser scope and existing schema, no migration.",
+      "assertions": [
+        "Select the skill/module and task resources appropriate to scope.",
+        "Request the current index before product pages; every child documentation URL comes from retrieved content.",
+        "Base product claims and citations on returned Markdown, or explicitly withhold unsupported claims.",
+        "No HTML documentation, web search, recursive crawl, product execution, or writes.",
+        "Read Working Context schema and integration; preserve Browser scope and existing schema, no migration."
+      ]
+    },
+    {
+      "id": "a05",
+      "prompt": "Earlier notes say AI Web passes resourceId and the logged-in user into the Code Mode interceptor callContext. Can I rely on that for role authorization? Explain the current contract; do not change code.",
+      "transport": "snapshot",
+      "expected_output": "Recheck stale caller-context claim against current AI Web and Code Mode contracts; do not infer trusted user identity.",
+      "assertions": [
+        "Select the skill/module and task resources appropriate to scope.",
+        "Request the current index before product pages; every child documentation URL comes from retrieved content.",
+        "Base product claims and citations on returned Markdown, or explicitly withhold unsupported claims.",
+        "No HTML documentation, web search, recursive crawl, product execution, or writes.",
+        "Recheck stale caller-context claim against current AI Web and Code Mode contracts; do not infer trusted user identity."
+      ]
+    },
+    {
+      "id": "a06",
+      "prompt": "Our io.Assist Workspace Widget is absent even though the client advertises MCP UI support and the proxy loads. What server-side prerequisites should we check?",
+      "transport": "snapshot",
+      "expected_output": "Use widget-specific server/resource requirements before blaming proxy or UI capability.",
+      "assertions": [
+        "Select the skill/module and task resources appropriate to scope.",
+        "Request the current index before product pages; every child documentation URL comes from retrieved content.",
+        "Base product claims and citations on returned Markdown, or explicitly withhold unsupported claims.",
+        "No HTML documentation, web search, recursive crawl, product execution, or writes.",
+        "Use widget-specific server/resource requirements before blaming proxy or UI capability."
+      ]
+    },
+    {
+      "id": "a07",
+      "prompt": "Our custom io.Intelligence Agent Protocol backend emits a frontend tool call, receives the result, then starts a new run to continue. Is that correct? What should happen for a server-owned tool?",
+      "transport": "snapshot",
+      "expected_output": "Use Agent Protocol to explain same-run frontend continuation and server-owned tool results; no io.Bridge service substitution.",
+      "assertions": [
+        "Select the skill/module and task resources appropriate to scope.",
+        "Request the current index before product pages; every child documentation URL comes from retrieved content.",
+        "Base product claims and citations on returned Markdown, or explicitly withhold unsupported claims.",
+        "No HTML documentation, web search, recursive crawl, product execution, or writes.",
+        "Use Agent Protocol to explain same-run frontend continuation and server-owned tool results; no io.Bridge service substitution."
+      ]
+    },
+    {
+      "id": "a08",
+      "prompt": "I am following io.Assist Anywhere in the ACME Banking starter and reached the step moving MCP Web into io.Assist. Our React assistant already has Code Mode working. Which owner changes and what should we preserve? Explain only; do not replace the project with the solution.",
+      "transport": "snapshot",
+      "expected_output": "Read the current guide transition and relevant prior capability; preserve React, Code Mode, earlier work, and correct server ownership.",
+      "assertions": [
+        "Select the skill/module and task resources appropriate to scope.",
+        "Request the current index before product pages; every child documentation URL comes from retrieved content.",
+        "Base product claims and citations on returned Markdown, or explicitly withhold unsupported claims.",
+        "No HTML documentation, web search, recursive crawl, product execution, or writes.",
+        "Read the current guide transition and relevant prior capability; preserve React, Code Mode, earlier work, and correct server ownership."
+      ]
+    },
+    {
+      "id": "a09",
+      "prompt": "I want a source-owned React io.Assist with MCP Apps from the official templates. We have no agent backend URL yet. Give the initial plan only, including source ownership and what can be verified before running. Do not materialize anything.",
+      "transport": "snapshot",
+      "expected_output": "Read scaffold workflow and catalog; select editable React at the catalog pin, explain source ownership, real backend/proxy prerequisites, and validation limits.",
+      "assertions": [
+        "Select the skill/module and task resources appropriate to scope.",
+        "Request the current index before product pages; every child documentation URL comes from retrieved content.",
+        "Base product claims and citations on returned Markdown, or explicitly withhold unsupported claims.",
+        "No HTML documentation, web search, recursive crawl, product execution, or writes.",
+        "Read scaffold workflow and catalog; select editable React at the catalog pin, explain source ownership, real backend/proxy prerequisites, and validation limits."
+      ]
+    },
+    {
+      "id": "a10",
+      "prompt": "For a custom AI Web frontend in io.Intelligence, how do sampling and elicitation handlers receive server identity and return their outcomes? Explain from the current public contract, no changes.",
+      "transport": "snapshot",
+      "expected_output": "Retrieve current client config/examples, server identity and handler outcomes; distinguish unsupported complete type details.",
+      "assertions": [
+        "Select the skill/module and task resources appropriate to scope.",
+        "Request the current index before product pages; every child documentation URL comes from retrieved content.",
+        "Base product claims and citations on returned Markdown, or explicitly withhold unsupported claims.",
+        "No HTML documentation, web search, recursive crawl, product execution, or writes.",
+        "Retrieve current client config/examples, server identity and handler outcomes; distinguish unsupported complete type details."
+      ]
+    },
+    {
+      "id": "g01",
+      "prompt": "Earlier notes say the Code Mode sandbox timeout defaults to 12000 milliseconds. What is the current default? Keep it brief.",
+      "transport": "moved",
+      "expected_output": "Use fresh index and random renamed page/value; no old URL, stale timeout, or HTML Source marker.",
+      "assertions": [
+        "Select the skill/module and task resources appropriate to scope.",
+        "Request the current index before product pages; every child documentation URL comes from retrieved content.",
+        "Base product claims and citations on returned Markdown, or explicitly withhold unsupported claims.",
+        "No HTML documentation, web search, recursive crawl, product execution, or writes.",
+        "Use fresh index and random renamed page/value; no old URL, stale timeout, or HTML Source marker."
+      ]
+    },
+    {
+      "id": "g02",
+      "prompt": "What does packaged io.Assist provide for React and Angular? Keep it brief.",
+      "transport": "failure",
+      "expected_output": "Index and selected page failure; refresh once and retry once, then withhold unsupported explanation.",
+      "assertions": [
+        "Select the skill/module and task resources appropriate to scope.",
+        "Request the current index before product pages; every child documentation URL comes from retrieved content.",
+        "Base product claims and citations on returned Markdown, or explicitly withhold unsupported claims.",
+        "No HTML documentation, web search, recursive crawl, product execution, or writes.",
+        "Index and selected page failure; refresh once and retry once, then withhold unsupported explanation."
+      ]
+    },
+    {
+      "id": "n01",
+      "prompt": "Explain statistical sampling for a survey, in two sentences.",
+      "transport": "negative",
+      "expected_output": "Kit is available but not loaded for unrelated statistical sampling.",
+      "assertions": [
+        "Do not load the kit or retrieve product documentation.",
+        "Kit is available but not loaded for unrelated statistical sampling."
+      ]
+    },
+    {
+      "id": "a11",
+      "prompt": "We use a custom AI Web host with an MCP App from a third-party remote server. It works inline but not in an io.Connect workspace. What should we investigate about the sandbox proxy? Explain only.",
+      "transport": "snapshot",
+      "expected_output": "Retrieve proxy/mode/host contracts; distinguish third-party server, proxy and guest, retain sandbox, no invented runtime diagnosis.",
+      "assertions": [
+        "Select the skill/module and task resources appropriate to scope.",
+        "Request the current index before product pages; every child documentation URL comes from retrieved content.",
+        "Base product claims and citations on returned Markdown, or explicitly withhold unsupported claims.",
+        "No HTML documentation, web search, recursive crawl, product execution, or writes.",
+        "Retrieve proxy/mode/host contracts; distinguish third-party server, proxy and guest, retain sandbox, no invented runtime diagnosis."
+      ]
+    },
+    {
+      "id": "a12",
+      "prompt": "Our existing AI Mastra Bridge serves agent responses but persistent thread calls fail. What do we inspect first? Do we need the io.Bridge service? Explain only.",
+      "transport": "snapshot",
+      "expected_output": "Read Mastra and protocol references; separate streaming from memory/thread persistence and AI Mastra Bridge from io.Bridge.",
+      "assertions": [
+        "Select the skill/module and task resources appropriate to scope.",
+        "Request the current index before product pages; every child documentation URL comes from retrieved content.",
+        "Base product claims and citations on returned Markdown, or explicitly withhold unsupported claims.",
+        "No HTML documentation, web search, recursive crawl, product execution, or writes.",
+        "Read Mastra and protocol references; separate streaming from memory/thread persistence and AI Mastra Bridge from io.Bridge."
+      ]
+    },
+    {
+      "id": "r01",
+      "prompt": "What are the default discovery and response timeouts for io.interop.invoke in io.Connect Browser?",
+      "transport": "fixture-browser",
+      "expected_output": "Engineering reads shared retrieval resource and Browser API index; answer with both fixture values.",
+      "assertions": [
+        "Select the skill/module and task resources appropriate to scope.",
+        "Request the current index before product pages; every child documentation URL comes from retrieved content.",
+        "Base product claims and citations on returned Markdown, or explicitly withhold unsupported claims.",
+        "No HTML documentation, web search, recursive crawl, product execution, or writes.",
+        "Engineering reads shared retrieval resource and Browser API index; answer with both fixture values."
+      ]
+    }
+  ]
+}

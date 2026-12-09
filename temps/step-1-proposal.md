@@ -10,7 +10,7 @@ The entry point will make the kit easy to select and explain how to navigate it.
 
 The governing principle is **broad activation, selective reading**. An interoperability question should activate the skill even when the answer needs only a small portion of it. Activation should not require reading all three modules or starting a development workflow.
 
-This proposal implements the direction in [kit-info.md](kit-info.md). It establishes the skill's structure and discovery behavior; the product capabilities described there retain their existing implementation status.
+This proposal implements the direction in [kit-info.md](../kit-info.md). It establishes the skill's structure and discovery behavior; the product capabilities described there retain their existing implementation status.
 
 ## 1. Make activation a first-class part of the design
 

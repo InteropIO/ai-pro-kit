@@ -1,34 +1,35 @@
 # AI Integration
 
-Help the development agent add AI capabilities to platforms and applications using io.Intelligence and the existing AI Dev Kit. Distinguish the agent doing the development from the AI experience being built for end users.
+Help developers explain, scaffold, integrate, extend, and diagnose io.Intelligence experiences. Distinguish the development agent from the assistant being built. This module incorporates the AI Dev Kit workflows and materializer; no separate io-intelligence skill is required.
 
-## Choose the capability
+## Retrieve the current contract
 
-Start with the intended user experience and the information or actions it needs. Establish the target application or platform from available context. For a conceptual question, explain the relevant capability without requiring a running environment.
+The single maintained AI documentation entry point is [the io.Intelligence index](https://docs-ai.interop.io/llms.txt). Follow the [shared documentation procedure](../documentation.md) for every answer, decision, and product-dependent action, including conceptual questions and follow-ups. Fetch the index and relevant Markdown now; training data, earlier answers, local snapshots, and these orientation notes cannot establish product behavior. If evidence is unavailable, report the gap and withhold the dependent answer or change.
 
-| Need | Relevant capability | Initial action |
-| --- | --- | --- |
-| Start from an assistant experience | io.Assist | Establish the interface and functionality to retain or customize. |
-| Build a custom chat or ambient AI experience | AI Web | Identify the experience, its host application, and required interactions. |
-| Make application actions available as AI tools | MCP Web and MCP HTTP | Identify the actions and their contracts, then consult the appropriate integration guidance. |
-| Give an AI experience awareness of the user's work | Working Context | Identify relevant workspace, application state, shared context, and signals actually made available. |
-| Discover functions and compose tool calls in code | Code Mode | Establish the intended workflow and available functions before designing the composition. |
-| Start from supported implementations | AI Dev Kit documentation guidance, template materializer, official templates | Locate the existing kit and verify compatibility and documented usage before reuse. |
+The index covers framework/package orientation, Dev Kit usage and templates, the io.Assist Anywhere walkthrough, capability guides, and package/API references. Use descriptions and package context to distinguish repeated labels such as “Overview” or “Configuration.” Discover destinations, headings, tutorial sequence, signatures, schemas, defaults, and compatibility from fetched sources. Resolve HTML-style links through the current index; do not fetch HTML or invent Markdown conversions.
 
-This map defines the module's scope. Detailed capability references and a verified connection to the existing AI Dev Kit are not bundled yet.
+## Choose the task
 
-## Reuse and connect
+Read only the relevant workflow below. Its search terms help select current documents; they are not public API contracts.
 
-Build on the AI Dev Kit's maintained documentation guidance, template materializer script, and official templates. Verify their location and applicability from available official sources or supplied project context. Follow their documented usage; do not invent package names, script paths, or template commands.
+| Need | Workflow |
+| --- | --- |
+| Choose or integrate packaged React/Angular io.Assist, editable source, or custom AI Web; diagnose UI, users, threads, streaming | [Assistant frontends](frontends.md) |
+| Create an official application or supporting proxy | [Template scaffolding](scaffolding.md) |
+| Follow io.Assist Anywhere or repair the ACME Banking sample | [Guide companion](guide-companion.md) |
+| Expose/consume MCP tools, resources, prompts; choose Core/Web/HTTP; diagnose discovery | [MCP integration](mcp.md) |
+| Connect Mastra or implement/diagnose another Agent Protocol adapter | [Backend integration](backends.md) |
+| Collect and diagnose business context | [Working Context](working-context.md) |
+| Compose tool calls through generated code | [Code Mode](code-mode.md) |
+| Host interactive MCP UI, including third-party servers | [MCP Apps](mcp-apps.md); follow its widget/proxy branches only as needed |
+| Handle model requests or user input from an MCP server | [Sampling and elicitation](sampling-elicitation.md) |
 
-Read [Governance & Customization](../governance-customization/index.md) before choosing shared data structures, exchange patterns, or exposed actions, and apply the relevant organization contract. Existing methods or intents may be suitable starting points for tools; establish their semantics and the required integration rather than assuming they are already exposed.
+## Work from the actual integration
 
-Read [Engineering](../engineering/index.md) when platform discovery, application integration, configuration, registration, launch, debugging, or runtime inspection is needed. Carry the AI capability into the same environment and workflow as the application it serves.
+For practical work, inspect the framework, packages/lockfile, platform, frontend/backend processes, MCP server/client owners, identity/auth flow, and requested capabilities. Locate imports, factories, providers, registrations, routes, and runtime evidence without assuming source directories or flattened dependencies. Preserve project conventions and user choices. Conceptual questions do not require project onboarding.
 
-Validate the intended interaction using relevant evidence: context actually received, actions actually invoked, and resulting application behavior. Qualify assumptions about signals or tools that were unavailable during checking.
+Official documentation defines supported behavior. Installed declarations, code, logs, network events, and observed UI establish what this integration actually does. Check applicability; report material documentation/package disagreements without inventing compatibility guarantees or promoting private implementation to public API.
 
-## Current availability
+Read [Governance & Customization](../governance-customization/index.md) before defining shared data, context selection, exchange patterns, or exposed actions. Read [Engineering](../engineering/index.md) for actual platform initialization, registration, launch, or inspection dependencies. Do not equate AI Mastra Bridge with the io.Bridge service.
 
-This package establishes the reuse and routing approach; it does not yet include or connect the AI Dev Kit resources. If they cannot be located, identify that dependency and continue work supported by available documentation and project evidence.
-
-MCP Web and MCP HTTP here describe capabilities of the resulting product. Their presence does not install tools for the development agent. For development operations, use supported CLI tools or deterministic scripts where available, and distinguish implemented behavior from behavior observed in the target environment.
+The bundled materializer retrieves source and provenance. Runtime diagnosis uses the agent's available project tools; there is no deterministic project inspector or installed development MCP server. Backend work covers the protocol boundary around an existing agentic runtime, not creation of its business agent. Validate the requested behavior proportionately and separate build evidence from observed interoperability.

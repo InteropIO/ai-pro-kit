@@ -2,13 +2,16 @@
 name: interop-pro-kit
 description: >-
   Use for application interoperability, FDC3, interop.io, io.Connect Desktop,
-  io.Connect Browser, io.Manager, io.Insights, io.Intelligence, io.Bridge, and
-  apps that participate in the io.Connect ecosystem. Activate for questions,
+  io.Connect Browser, io.Manager, io.Insights, io.Intelligence, io.Bridge,
+  io.Connect Application Adapters, and apps that participate in the io.Connect
+  ecosystem. Activate for questions,
   explanations, research, architecture, development, configuration,
   customization, governance, troubleshooting, validation, and maintenance.
   Also use for cross-application context sharing, channels, intents, and
-  methods; io.Assist; and io.Intelligence AI Web, MCP Web, MCP HTTP, Working
-  Context, and Code Mode. Use when the request, conversation, or project
+  methods; io.Assist; and io.Intelligence AI Web, MCP Core, MCP Web, MCP HTTP, Working
+  Context, Code Mode, MCP Apps, Workspace Widget, sandbox proxy, sampling,
+  elicitation, AI Mastra Bridge, Agent Protocol, io.Assist Anywhere / ACME
+  Banking, and official AI Dev Kit templates. Use when the request, conversation, or project
   context establishes this scope, even without an explicit product name or
   a request to use the kit.
 ---
@@ -19,7 +22,7 @@ Use the kit to understand, build, configure, govern, and maintain interoperabili
 
 ## Choose the next module
 
-Use this table for a brief overview of the kit. Open a module guide when its task-specific guidance is needed. Modules can cooperate within one task; the user need not choose a module.
+This table is enough for a brief kit overview. For product questions or practical work, read the relevant module before consulting sources or answering. Modules can cooperate within one task; the user need not choose a module.
 
 | Current need | Start here | Bring in another module when… |
 | --- | --- | --- |
@@ -37,6 +40,10 @@ Follow links for the specific need being resolved. Read another module when its 
 
 ## Use the right sources
 
+**Fresh documentation is mandatory.** Base every product answer, decision, and action on official documentation freshly retrieved for the current request, including simple explanations. Training data, remembered APIs, earlier answers, local snapshots, and this skill's orientation are not evidence of product behavior. If fresh evidence is unavailable, report the gap and withhold unsupported claims or changes; do not answer from memory with a disclaimer.
+
+First read the owning module: Engineering and its product guide for platform/service APIs, or AI Integration and the relevant workflow for io.Intelligence. Both route to one Markdown-only, index-driven retrieval procedure; web search and HTML documentation are prohibited.
+
 | Resource | Role |
 | --- | --- |
 | Official documentation | Establishes supported product behavior and APIs. |
@@ -48,6 +55,6 @@ Apply each source within its role. Surface conflicts between organization requir
 
 ## Match claims to evidence
 
-This package currently provides module orientation and initial guidance. Product-specific resource catalogs, connection mechanisms, and runtime automation remain to be added. A capability named in a module is not proof of an installed tool or reachable service.
+This package provides documentation discovery for io.Connect Browser/Desktop, io.Manager, io.Insights, io.Bridge, Application Adapters, and io.Intelligence. AI Integration also includes official template materialization and project-led integration/diagnosis workflows. Platform connection mechanisms and runtime automation remain to be added. A capability named in a module is not proof of an installed tool or reachable service.
 
 When a required source or environment is unavailable, identify the specific gap and continue work supported by available evidence. Mark dependent assumptions and incomplete checks. Generated code alone does not demonstrate that an application launches or interoperates correctly; report observed behavior separately from expectations.

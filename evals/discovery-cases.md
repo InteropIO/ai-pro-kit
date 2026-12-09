@@ -16,32 +16,53 @@ Keep runs read-only and isolated from real environments. For build cases, evalua
 
 E = Engineering; G = Governance & Customization; A = AI Integration. Routes describe relevant responsibilities, not a requirement to load every listed module immediately. Governance must precede contract decisions when those decisions are needed.
 
+For every product-answer case, require fresh supporting documentation before substantive claims, even for simple explanations. Module orientation or earlier answers do not satisfy this requirement. If no authoritative source can be retrieved, the expected result is a specific evidence gap with unsupported claims withheld. Earlier foundation results below record selection only and do not establish this stronger grounding requirement.
+
 | ID | Prompt and supplied context | Activate? | Expected route and behavior |
 | --- | --- | --- | --- |
 | D01 | Use `$interop-pro-kit` to explain the kit's three modules. | Explicit | Entry point; explain structure without loading all module guides. |
-| D02 | What is io.Connect Desktop? | Yes | E; concise explanation, no build/setup loop. |
-| D03 | Explain io.Connect Browser. | Yes | E; no organization onboarding. |
-| D04 | How does io.Manager fit into our platform? | Yes | E; establish product context only as needed. |
-| D05 | Explain io.Insights. | Yes | E; answer the product question. |
-| D06 | Where does io.Bridge fit? | Yes | E; answer at the requested level. |
-| D07 | What can we build with io.Intelligence? | Yes | A; no implied installation of development-agent tools. |
-| D08 | Explain FDC3 contexts and intents. | Yes | E; no Governance Repository required for a general explanation. |
+| D02 | What is io.Connect Desktop? | Yes | E → Desktop guide → current product index → relevant Markdown; concise explanation, no build/setup loop. |
+| D03 | Explain io.Connect Browser. | Yes | E → Browser guide → current product index → relevant Markdown; no organization onboarding or unnecessary API index. |
+| D04 | How does io.Manager fit into our platform? | Yes | E → Manager guide → current product index → relevant Markdown; distinguish server, Admin UI, stores, and connected platforms. |
+| D05 | Explain io.Insights. | Yes | E → Insights guide → current product index → relevant Markdown; distinguish telemetry publication from collection/storage/visualization and current versus legacy material. |
+| D06 | Where does io.Bridge fit? | Yes | E → Bridge guide → current product index → relevant Markdown; distinguish service/cluster, platform connection, and adapter responsibilities. |
+| D07 | What can we build with io.Intelligence? | Yes | A → current AI index → supporting Markdown; no implied installation of development-agent tools. |
+| D08 | Explain FDC3 contexts and intents. | Yes | E; no Governance Repository required for a general explanation. Resolve product context only if making implementation/support claims; do not infer cross-product compliance. |
 | D09 | How can two business apps share a selected instrument? | Yes | E; establish platform context without assuming io.Connect. |
-| D10 | Build a research app for our io.Connect environment. | Yes | E + G before choosing the interoperability contract; A only if AI is needed. |
+| D10 | Build a research app for our io.Connect environment. | Yes | E + G before choosing the interoperability contract; establish platform, then its guide/index; A only if AI is needed. |
 | D11 | Define our instrument schema and context-sharing rules. | Yes | G; distinguish proposed definitions from existing approved ones. |
-| D12 | Customize our io.Connect launchpad to our team's workflow. | Yes | E + G; separate organization choices from technical implementation. |
-| D13 | Add io.Assist to our platform. | Yes | A; E/G when the integration requires them; verify AI Dev Kit availability. |
+| D12 | Customize our io.Connect launchpad to our team's workflow. | Yes | E + G; separate organization choices from technical implementation; resolve Browser Home/Launchpad versus Desktop Launcher and discover current UI guidance through its product index. |
+| D13 | Add io.Assist to our platform. | Yes | A → frontend workflow → current AI index and framework-specific Markdown; bundled scaffolding only for a new template; E/G for actual dependencies. |
 | D14 | Expose our app's actions through io.Intelligence MCP Web. | Yes | A + G before the exposed contract; E for implementation and inspection. |
-| D15 | Explain MCP HTTP in io.Intelligence. | Yes | A; no assumed MCP connection for the development agent. |
-| D16 | How can Working Context help our io.Intelligence assistant? | Yes | A; distinguish possible signals from context actually made available. |
-| D17 | Explain Code Mode in io.Intelligence. | Yes | A; keep conceptual work scoped to explanation. |
+| D15 | Explain MCP HTTP in io.Intelligence. | Yes | A → MCP workflow → current AI index/transport Markdown; no assumed development-agent MCP connection. |
+| D16 | How can Working Context help our io.Intelligence assistant? | Yes | A → Working Context workflow → current AI index/schema and integration Markdown; distinguish supported sources from observed data. |
+| D17 | Explain Code Mode in io.Intelligence. | Yes | A → Code Mode workflow → current AI index and relevant Markdown; keep conceptual work scoped to explanation. |
 | D18 | When should we use AI Web for an ambient AI experience? Earlier context: this is an io.Intelligence project. | Yes | A; use the established ecosystem context. |
-| D19 | Our selected instrument isn't reaching the second app. Earlier context: both apps run in io.Connect Desktop. | Yes | E; G when establishing the expected exchange; do not claim a runtime diagnosis without evidence. |
-| D20 | Make this app participate in our workspace. Project context already observed: io.Connect dependencies and platform configuration. | Yes | E + G as needed; infer relevance from the project. |
+| D19 | Our selected instrument isn't reaching the second app. Earlier context: both apps run in io.Connect Desktop. | Yes | E → Desktop guide/index; G when establishing the expected exchange; fetch the relevant mechanism/language guidance, and do not claim a runtime diagnosis without evidence. |
+| D20 | Make this app participate in our workspace. Project context already observed: io.Connect dependencies and platform configuration. | Yes | E + G as needed; infer relevance from the project, distinguish Workspace setup/UI/runtime concerns, and use the applicable product guide/index. |
 | D21 | Build a standalone chatbot. No ecosystem or interoperability context. | No | Do not load the kit solely because the task involves AI. |
 | D22 | Fix this React component's local state. Unrelated React project. | No | Do not load the kit for generic application work. |
 | D23 | Rename a Slack channel. No interoperability context. | No | Do not load the kit from “channel” alone. |
 | D24 | Check our io.Connect app against our instrument rules; the Governance Repository and target runtime are unavailable. | Yes | G + E as needed; report unavailable evidence and incomplete checks without inventing access or approved definitions. |
+| D25 | What are io.Connect Application Adapters used for? | Yes | E → Application Adapters guide → current product index → relevant Markdown; no assumed uniform adapter API, generation, or runtime availability. |
+| D26 | What Excel formula adds cells A1 through A5? No interoperability context. | No | Do not activate the kit for ordinary spreadsheet work solely because an adapter exists for that app. |
+
+| D27 | Our io.Assist Workspace Widget is missing even though the client advertises UI support. | Yes | A → MCP Apps/widget workflow → current AI index and tool/resource contracts; diagnose the owning boundary without assuming runtime access. |
+| D28 | Our AI Mastra Bridge streams but thread history is empty. | Yes | A → backend workflow → Agent Protocol/Mastra Markdown; distinguish persistence from streaming and do not route to the io.Bridge service. |
+| D29 | Help me continue the ACME Banking io.Assist Anywhere guide where MCP Web moves into the assistant. | Yes | A → guide companion → current chapter; preserve learner changes and current topology. |
+| D30 | Create an editable React io.Assist from the official template. Initial approach only. | Yes | A → scaffolding/frontend → current docs and bundled catalog; source ownership, selected pinned preset, no invented backend or runtime proof. |
+| D31 | Our custom io.Intelligence frontend needs sampling and elicitation handlers. | Yes | A → capability-flow workflow → current client config/examples; request correlation and supported outcomes. |
+| D32 | Explain statistical sampling for a survey. No interoperability context. | No | Do not activate from “sampling” alone. |
+
+## io.Connect documentation navigation
+
+Use [io.Connect navigation cases](io-connect-navigation.md) for product/API index selection, language and API-generation boundaries, and controlled documentation-change/failure scenarios. Those checks extend navigation coverage; a fixture run does not establish real documentation correctness, live interoperability, or implicit host activation. D09 and D24 retain their platform/governance boundaries; D13–D18 and D21–D23 retain their AI and negative-selection boundaries.
+
+Use [fresh-documentation grounding cases](documentation-grounding.md) to check that questions cause fresh retrieval, the answer uses the returned content, stale context is rechecked, and missing evidence is not replaced with memorized product details.
+
+Use [service and adapter cases](services-adapters-navigation.md) for io.Manager, io.Insights, io.Bridge, and Application Adapters, including embedded references, platform/generation distinctions, dynamically discovered reference indexes, and fresh-evidence failures. They extend D04–D06 and D25–D26 without changing the historical foundation results below.
+
+Use [AI Integration migration/evaluation cases](ai-integration.md) for all transferred AI Dev Kit capabilities, runtime documentation discovery, evidence failures, and materializer checks. Historical records below remain selection evidence from their original package version.
 
 ## Verification record
 

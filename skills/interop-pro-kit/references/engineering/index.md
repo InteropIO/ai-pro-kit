@@ -1,38 +1,36 @@
 # Engineering
 
-Help the agent understand product behavior and carry platform and application work through implementation, execution, inspection, and maintenance. Start with the portion relevant to the request.
+Use official documentation to answer product questions and carry platform/application work through implementation, inspection, and maintenance.
 
 ## Identify the work
 
-For a product or API question, establish the product and version when the answer depends on them, then consult the relevant official documentation. For implementation or troubleshooting, use the existing project and conversation to identify the target platform, application technology, intended workflow, and observed problem. Ask only for context that changes the approach.
+Use available context to identify the platform, application or platform responsibility, technology, workflow, and relevant versions. Ask only when an unresolved distinction changes the approach; do not assume io.Connect for unbranded interoperability work.
 
-An application interoperability request may not name a platform. Establish that context before selecting product-specific APIs or tooling.
+Read the guide for the responsibility being investigated before retrieving documentation:
 
-## Capability map
+| Product or responsibility | Guide |
+| --- | --- |
+| io.Connect Browser platform/apps | [Browser](io-connect/browser.md) |
+| io.Connect Desktop platform/apps | [Desktop](io-connect/desktop.md) |
+| io.Manager provisioning, stores, administration, client/REST APIs | [Manager](manager.md) |
+| io.Insights telemetry and instrumentation | [Insights](insights.md) |
+| io.Bridge service and cross-machine connections | [Bridge](bridge.md) |
+| Third-party application integration through io.Connect adapters | [Application Adapters](adapters.md) |
 
-These areas define this module's scope. Detailed resource catalogs and executable workflows are not bundled yet.
+Route by the feature's owner, not its host alone: Manager client APIs belong under Manager and platform/app telemetry under Insights, even when exposed through an io.Connect app. Read host-platform or other guides only for actual dependencies or comparisons. Keep conceptual questions scoped to explanation.
 
-| Need | Relevant area | Initial action |
-| --- | --- | --- |
-| Understand products and APIs | io.Connect Desktop, io.Connect Browser, io.Manager, io.Bridge, io.Insights, services, and adapters | Find authoritative guidance for the relevant product, version, and operation. |
-| Integrate applications | FDC3, context, channels, methods, intents, application definitions | Establish the exchange contract and expected interactions before choosing the API. |
-| Build or customize a platform | Platform and Gateway configuration, services, plugins, interceptors, workspaces, home, launchpad, groups, modals, notifications, intent resolver | Identify the intended behavior, extension point, and organization requirements. |
-| Scaffold or reuse an implementation | Official and organization templates, supported CLIs and scripts | Verify the source, compatibility, and documented operation before use. |
-| Investigate behavior | Registration, launch, context delivery, action invocation, application response | Reproduce the affected workflow and gather observations from the target environment. |
-| Operate and evolve the platform | Deployment, upgrades, maintenance | Identify current and target versions, configuration, and affected workflows. |
+## Recognize the concepts
+
+Shared Contexts concern shared state; Channels concern user-selected groups sharing data; Interop concerns callable methods and streams; Intents concern resolving an action to a handler. Distinguish app definitions from instances, windows from Workspaces, saved Layouts from live context, and preferences from shared workflow data. Use these clues to find documentation, not as implementation contracts.
+
+## Discover authoritative documentation
+
+Follow the [shared documentation procedure](../documentation.md) before every product answer, decision, or action. Start with the index in the relevant product guide, then retrieve the required Markdown. This procedure also serves AI Integration; freshness, URL provenance, bounded failure recovery, and Markdown-only access have one maintained home.
 
 ## Develop and inspect
 
-For implementation work, use the relevant parts of this loop:
-
-1. Establish the environment and intended interaction. Read [Governance & Customization](../governance-customization/index.md) before choosing schemas, exchange patterns, or exposed actions, and when organization customization choices shape the work.
-2. Discover the target platform or a supported development-only environment using mechanisms actually available in the project or product tooling.
-3. Build or modify with authoritative documentation, verified tools/templates, applicable organization definitions, and relevant Experience Hub guidance when accessible.
-4. Register the application with its definition, URL, and required configuration, then launch it inside the target environment using supported mechanisms.
-5. Inspect the affected interactions with other applications. Compare observations with the agreed contract, address problems, and repeat affected checks.
-
-Use [AI Integration](../ai-integration/index.md) when the task includes io.Intelligence capabilities or an AI experience. Keep conceptual questions scoped to explanation rather than executing this loop.
+Read [Governance & Customization](../governance-customization/index.md) before schema, exchange-pattern, action-contract, or organization customization decisions. Establish the environment, build using documented mechanisms, register and launch where available, then inspect interactions against the same definitions. Use [AI Integration](../ai-integration/index.md) for AI functionality. Verify tools/templates before use; distinguish static implementation evidence from observed runtime behavior.
 
 ## Current availability
 
-This guide establishes the development approach. The package does not yet supply platform discovery, registration, launch, inspection, or validation automation, or an Experience Hub connection. Verify external mechanisms before relying on them; do not invent commands or access. If execution is unavailable, report the implementation evidence and the runtime behavior still unverified.
+Documentation discovery covers the products above. Platform/service discovery, registration, deployment, launch, inspection, validation automation, and Experience Hub access are not supplied; report unavailable execution and unverified outcomes.
