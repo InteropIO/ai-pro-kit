@@ -2,6 +2,8 @@
 
 This record covers the transfer from `foundations/io-intelligence` into the self-contained `interop-pro-kit` package. The foundation is retained as deprecated migration input; consumers do not read or install it. Use [the case definitions](ai-integration-cases.json) with [discovery cases](discovery-cases.md) and [documentation-grounding criteria](documentation-grounding.md).
 
+The subsequent [template-authority review](template-authority.md) clarifies that kit-owned inventory, selection, ownership, and delivery come from the local guidance/catalog/materializer. Product behavior and APIs still require fresh documentation. The results below describe the original migration; the linked record covers the focused correction and its evaluations.
+
 ## Capability transfer
 
 All foundation files were reviewed. Detailed schemas, routes, defaults, examples, compatibility statements, chapter inventories, and page URLs were converted into retrieval questions and diagnostic search vocabulary. Current official Markdown remains authoritative. This is capability coverage, not a claim that every possible integration was executed.

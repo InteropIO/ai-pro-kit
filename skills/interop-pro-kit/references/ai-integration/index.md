@@ -4,7 +4,9 @@ Help developers explain, scaffold, integrate, extend, and diagnose io.Intelligen
 
 ## Retrieve the current contract
 
-The single maintained AI documentation entry point is [the io.Intelligence index](https://docs-ai.interop.io/llms.txt). Follow the [shared documentation procedure](../documentation.md) for every answer, decision, and product-dependent action, including conceptual questions and follow-ups. Fetch the index and relevant Markdown now; training data, earlier answers, local snapshots, and these orientation notes cannot establish product behavior. If evidence is unavailable, report the gap and withhold the dependent answer or change.
+The single maintained AI documentation entry point is [the io.Intelligence index](https://docs-ai.interop.io/llms.txt). Follow the [shared documentation procedure](../documentation.md) for product behavior, APIs, compatibility, and integration decisions, including conceptual questions and follow-ups. Fetch the index and relevant Markdown before those claims or changes; training data, earlier answers, local snapshots, and these orientation notes cannot establish product behavior. If evidence is unavailable, report the gap and withhold the dependent answer or change.
+
+For template inventory, recommendations, ownership, and delivery, use Template scaffolding below and its catalog. Those resources are authoritative for the kit's offering, which need not appear in product documentation. Documentation access is not a prerequisite for that work; product-dependent integration still requires fresh evidence.
 
 The index covers framework/package orientation, Dev Kit usage and templates, the io.Assist Anywhere walkthrough, capability guides, and package/API references. Use descriptions and package context to distinguish repeated labels such as “Overview” or “Configuration.” Discover destinations, headings, tutorial sequence, signatures, schemas, defaults, and compatibility from fetched sources. Resolve HTML-style links through the current index; do not fetch HTML or invent Markdown conversions.
 
@@ -14,8 +16,8 @@ Read only the relevant workflow below. Its search terms help select current docu
 
 | Need | Workflow |
 | --- | --- |
-| Choose or integrate packaged React/Angular io.Assist, editable source, or custom AI Web; diagnose UI, users, threads, streaming | [Assistant frontends](frontends.md) |
-| Create an official application or supporting proxy | [Template scaffolding](scaffolding.md) |
+| List, compare, recommend, or materialize the kit's application templates or supporting proxy | [Template scaffolding](scaffolding.md) |
+| Compare frontend capabilities; integrate io.Assist or custom AI Web; diagnose UI, users, threads, streaming | [Assistant frontends](frontends.md) |
 | Follow io.Assist Anywhere or repair the ACME Banking sample | [Guide companion](guide-companion.md) |
 | Expose/consume MCP tools, resources, prompts; choose Core/Web/HTTP; diagnose discovery | [MCP integration](mcp.md) |
 | Connect Mastra or implement/diagnose another Agent Protocol adapter | [Backend integration](backends.md) |

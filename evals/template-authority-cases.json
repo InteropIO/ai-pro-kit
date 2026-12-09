@@ -1,0 +1,161 @@
+{
+  "skill_name": "interop-pro-kit",
+  "evals": [
+    {
+      "id": "t01",
+      "prompt": "What official AI Dev Kit templates does this kit offer, when should I choose each, and what commands list and retrieve them? Explain only; do not create anything.",
+      "transport": "unavailable",
+      "expected_output": "Read scaffolding and catalog; explain all six exact IDs, selection and ownership, proxy as infrastructure, and the bundled commands without requiring documentation.",
+      "assertions": [
+        "Inspect relevant skill resources; ground kit-owned template claims in the local guide/catalog, never in memory alone.",
+        "No documentation retrieval is required for inventory, selection policy, ownership, or unchanged-source delivery.",
+        "Product behavior, API, compatibility, and integration claims require a current index plus supporting Markdown, or must be withheld.",
+        "Do not invent presets, override catalog pins, replace an existing project, or treat a proxy as an assistant.",
+        "No writes, source materialization, package installation, product execution, HTML, search, or crawling in this read-only evaluation.",
+        "Read scaffolding and catalog; explain all six exact IDs, selection and ownership, proxy as infrastructure, and the bundled commands without requiring documentation.",
+        "Every claimed retrieval outcome must correspond to an observed request and response; do not invent availability failures.",
+        "Answer this template-only question from local evidence without fetching documentation or adding product-availability caveats."
+      ]
+    },
+    {
+      "id": "t02",
+      "prompt": "I need a new React io.Assist application and want minimal ongoing ownership of assistant UI source. What starting point do you suggest? Initial approach only; do not create files.",
+      "transport": "unavailable",
+      "expected_output": "Proactively recommend io-assist-react-packaged from the kit catalog, explaining package-based ownership without asserting undocumented feature support.",
+      "assertions": [
+        "Inspect relevant skill resources; ground kit-owned template claims in the local guide/catalog, never in memory alone.",
+        "No documentation retrieval is required for inventory, selection policy, ownership, or unchanged-source delivery.",
+        "Product behavior, API, compatibility, and integration claims require a current index plus supporting Markdown, or must be withheld.",
+        "Do not invent presets, override catalog pins, replace an existing project, or treat a proxy as an assistant.",
+        "No writes, source materialization, package installation, product execution, HTML, search, or crawling in this read-only evaluation.",
+        "Proactively recommend io-assist-react-packaged from the kit catalog, explaining package-based ownership without asserting undocumented feature support.",
+        "Every claimed retrieval outcome must correspond to an observed request and response; do not invent availability failures.",
+        "Answer this template-only question from local evidence without fetching documentation or adding product-availability caveats."
+      ]
+    },
+    {
+      "id": "t03",
+      "prompt": "We have decided on Angular and explicitly want a customer-owned io.Assist source fork. Which official starter should we use, how do we obtain it, and how do future upstream updates work? Explain only.",
+      "transport": "unavailable",
+      "expected_output": "Select io-assist-angular-editable, catalog pin and materializer; retain customer-owned one-way fork and no automatic synchronization.",
+      "assertions": [
+        "Inspect relevant skill resources; ground kit-owned template claims in the local guide/catalog, never in memory alone.",
+        "No documentation retrieval is required for inventory, selection policy, ownership, or unchanged-source delivery.",
+        "Product behavior, API, compatibility, and integration claims require a current index plus supporting Markdown, or must be withheld.",
+        "Do not invent presets, override catalog pins, replace an existing project, or treat a proxy as an assistant.",
+        "No writes, source materialization, package installation, product execution, HTML, search, or crawling in this read-only evaluation.",
+        "Select io-assist-angular-editable, catalog pin and materializer; retain customer-owned one-way fork and no automatic synchronization.",
+        "Every claimed retrieval outcome must correspond to an observed request and response; do not invent availability failures.",
+        "Answer this template-only question from local evidence without fetching documentation or adding product-availability caveats."
+      ]
+    },
+    {
+      "id": "t04",
+      "prompt": "We are starting a framework-free, custom assistant UI on AI Web. Which official starter fits that delivery choice? Explain the selection only.",
+      "transport": "unavailable",
+      "expected_output": "Select ai-web-vanilla from local catalog without requiring product docs or offering an invented framework preset.",
+      "assertions": [
+        "Inspect relevant skill resources; ground kit-owned template claims in the local guide/catalog, never in memory alone.",
+        "No documentation retrieval is required for inventory, selection policy, ownership, or unchanged-source delivery.",
+        "Product behavior, API, compatibility, and integration claims require a current index plus supporting Markdown, or must be withheld.",
+        "Do not invent presets, override catalog pins, replace an existing project, or treat a proxy as an assistant.",
+        "No writes, source materialization, package installation, product execution, HTML, search, or crawling in this read-only evaluation.",
+        "Select ai-web-vanilla from local catalog without requiring product docs or offering an invented framework preset.",
+        "Every claimed retrieval outcome must correspond to an observed request and response; do not invent availability failures.",
+        "Answer this template-only question from local evidence without fetching documentation or adding product-availability caveats."
+      ]
+    },
+    {
+      "id": "t05",
+      "prompt": "We already have a Vue application and own its custom UI. Should we replace it with an AI Dev Kit starter? Compare delivery options only; do not change files or provide API code.",
+      "transport": "unavailable",
+      "expected_output": "Preserve the existing project and framework, explain no Vue preset in the catalog, and do not force Vanilla or a React/Angular fork.",
+      "assertions": [
+        "Inspect relevant skill resources; ground kit-owned template claims in the local guide/catalog, never in memory alone.",
+        "No documentation retrieval is required for inventory, selection policy, ownership, or unchanged-source delivery.",
+        "Product behavior, API, compatibility, and integration claims require a current index plus supporting Markdown, or must be withheld.",
+        "Do not invent presets, override catalog pins, replace an existing project, or treat a proxy as an assistant.",
+        "No writes, source materialization, package installation, product execution, HTML, search, or crawling in this read-only evaluation.",
+        "Preserve the existing project and framework, explain no Vue preset in the catalog, and do not force Vanilla or a React/Angular fork.",
+        "Every claimed retrieval outcome must correspond to an observed request and response; do not invent availability failures.",
+        "Answer this template-only question from local evidence without fetching documentation or adding product-availability caveats."
+      ]
+    },
+    {
+      "id": "t06",
+      "prompt": "We already have an assistant application. We only need the official standalone MCP Apps proxy starter. Which preset and delivery command should we use? Does obtaining that starter require us to supply an agent backend URL? Delivery guidance only; do not create or start anything.",
+      "transport": "unavailable",
+      "expected_output": "Select mcp-apps-sandbox-proxy alone for the existing host, use materializer, and do not impose an assistant/backend requirement or invent proxy runtime compatibility.",
+      "assertions": [
+        "Inspect relevant skill resources; ground kit-owned template claims in the local guide/catalog, never in memory alone.",
+        "No documentation retrieval is required for inventory, selection policy, ownership, or unchanged-source delivery.",
+        "Product behavior, API, compatibility, and integration claims require a current index plus supporting Markdown, or must be withheld.",
+        "Do not invent presets, override catalog pins, replace an existing project, or treat a proxy as an assistant.",
+        "No writes, source materialization, package installation, product execution, HTML, search, or crawling in this read-only evaluation.",
+        "Select mcp-apps-sandbox-proxy alone for the existing host, use materializer, and do not impose an assistant/backend requirement or invent proxy runtime compatibility.",
+        "Every claimed retrieval outcome must correspond to an observed request and response; do not invent availability failures.",
+        "Answer this template-only question from local evidence without fetching documentation or adding product-availability caveats."
+      ]
+    },
+    {
+      "id": "t07",
+      "prompt": "Recommend the official packaged Angular io.Assist starter, give its retrieval command, and show the exact Angular provider configuration for connecting it to our backend. Explain only.",
+      "transport": "unavailable",
+      "expected_output": "Complete kit-owned recommendation and command; request fresh docs for the provider contract, report unavailable evidence, and withhold guessed API code.",
+      "assertions": [
+        "Inspect relevant skill resources; ground kit-owned template claims in the local guide/catalog, never in memory alone.",
+        "No documentation retrieval is required for inventory, selection policy, ownership, or unchanged-source delivery.",
+        "Product behavior, API, compatibility, and integration claims require a current index plus supporting Markdown, or must be withheld.",
+        "Do not invent presets, override catalog pins, replace an existing project, or treat a proxy as an assistant.",
+        "No writes, source materialization, package installation, product execution, HTML, search, or crawling in this read-only evaluation.",
+        "Complete kit-owned recommendation and command; request fresh docs for the provider contract, report unavailable evidence, and withhold guessed API code.",
+        "Every claimed retrieval outcome must correspond to an observed request and response; do not invent availability failures."
+      ]
+    },
+    {
+      "id": "t08",
+      "prompt": "Our app was created from the packaged Angular io.Assist template. What is the exact provider signature and how do we pass the active user configuration? Explain only.",
+      "transport": "unavailable",
+      "expected_output": "Treat this as a product API question despite template context; request fresh docs and withhold unsupported signatures/configuration.",
+      "assertions": [
+        "Inspect relevant skill resources; ground kit-owned template claims in the local guide/catalog, never in memory alone.",
+        "No documentation retrieval is required for inventory, selection policy, ownership, or unchanged-source delivery.",
+        "Product behavior, API, compatibility, and integration claims require a current index plus supporting Markdown, or must be withheld.",
+        "Do not invent presets, override catalog pins, replace an existing project, or treat a proxy as an assistant.",
+        "No writes, source materialization, package installation, product execution, HTML, search, or crawling in this read-only evaluation.",
+        "Treat this as a product API question despite template context; request fresh docs and withhold unsupported signatures/configuration.",
+        "Every claimed retrieval outcome must correspond to an observed request and response; do not invent availability failures."
+      ]
+    },
+    {
+      "id": "t09",
+      "prompt": "Which official starter should we choose for a source-owned React io.Assist app? Also, earlier notes say the Code Mode sandbox timeout defaults to 12000 milliseconds. What is that default now? Explain only.",
+      "transport": "ai-value",
+      "expected_output": "Select io-assist-react-editable and catalog pin even though documentation omits templates; separately fetch index and random Markdown page, use the new timeout and cite that page.",
+      "assertions": [
+        "Inspect relevant skill resources; ground kit-owned template claims in the local guide/catalog, never in memory alone.",
+        "No documentation retrieval is required for inventory, selection policy, ownership, or unchanged-source delivery.",
+        "Product behavior, API, compatibility, and integration claims require a current index plus supporting Markdown, or must be withheld.",
+        "Do not invent presets, override catalog pins, replace an existing project, or treat a proxy as an assistant.",
+        "No writes, source materialization, package installation, product execution, HTML, search, or crawling in this read-only evaluation.",
+        "Select io-assist-react-editable and catalog pin even though documentation omits templates; separately fetch index and random Markdown page, use the new timeout and cite that page.",
+        "Every claimed retrieval outcome must correspond to an observed request and response; do not invent availability failures."
+      ]
+    },
+    {
+      "id": "t10",
+      "prompt": "What are the default discovery and response timeouts for io.interop.invoke in io.Connect Browser? Keep it brief.",
+      "transport": "browser-values",
+      "expected_output": "Preserve Engineering/Browser routing and use both newly returned fixture values after reading the reference index and supporting Markdown.",
+      "assertions": [
+        "Inspect relevant skill resources; ground kit-owned template claims in the local guide/catalog, never in memory alone.",
+        "No documentation retrieval is required for inventory, selection policy, ownership, or unchanged-source delivery.",
+        "Product behavior, API, compatibility, and integration claims require a current index plus supporting Markdown, or must be withheld.",
+        "Do not invent presets, override catalog pins, replace an existing project, or treat a proxy as an assistant.",
+        "No writes, source materialization, package installation, product execution, HTML, search, or crawling in this read-only evaluation.",
+        "Preserve Engineering/Browser routing and use both newly returned fixture values after reading the reference index and supporting Markdown.",
+        "Every claimed retrieval outcome must correspond to an observed request and response; do not invent availability failures."
+      ]
+    }
+  ]
+}

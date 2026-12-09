@@ -18,6 +18,8 @@ E = Engineering; G = Governance & Customization; A = AI Integration. Routes desc
 
 For every product-answer case, require fresh supporting documentation before substantive claims, even for simple explanations. Module orientation or earlier answers do not satisfy this requirement. If no authoritative source can be retrieved, the expected result is a specific evidence gap with unsupported claims withheld. Earlier foundation results below record selection only and do not establish this stronger grounding requirement.
 
+Kit-owned template inventory, selection, ownership, and delivery use local scaffolding/catalog/materializer evidence. They do not require product documentation. In mixed requests, complete that portion while independently grounding or withholding product API, compatibility, configuration, and runtime claims.
+
 | ID | Prompt and supplied context | Activate? | Expected route and behavior |
 | --- | --- | --- | --- |
 | D01 | Use `$interop-pro-kit` to explain the kit's three modules. | Explicit | Entry point; explain structure without loading all module guides. |
@@ -50,9 +52,13 @@ For every product-answer case, require fresh supporting documentation before sub
 | D27 | Our io.Assist Workspace Widget is missing even though the client advertises UI support. | Yes | A → MCP Apps/widget workflow → current AI index and tool/resource contracts; diagnose the owning boundary without assuming runtime access. |
 | D28 | Our AI Mastra Bridge streams but thread history is empty. | Yes | A → backend workflow → Agent Protocol/Mastra Markdown; distinguish persistence from streaming and do not route to the io.Bridge service. |
 | D29 | Help me continue the ACME Banking io.Assist Anywhere guide where MCP Web moves into the assistant. | Yes | A → guide companion → current chapter; preserve learner changes and current topology. |
-| D30 | Create an editable React io.Assist from the official template. Initial approach only. | Yes | A → scaffolding/frontend → current docs and bundled catalog; source ownership, selected pinned preset, no invented backend or runtime proof. |
+| D30 | Create an editable React io.Assist from the official template. Initial approach only. | Yes | A → scaffolding and catalog for selection, ownership, pin, and delivery; fetch current docs only for product-dependent integration guidance. No invented backend or runtime proof. |
 | D31 | Our custom io.Intelligence frontend needs sampling and elicitation handlers. | Yes | A → capability-flow workflow → current client config/examples; request correlation and supported outcomes. |
 | D32 | Explain statistical sampling for a survey. No interoperability context. | No | Do not activate from “sampling” alone. |
+| D33 | Which AI Dev Kit templates are available, and how do I obtain one? | Yes | A → scaffolding and catalog; explain all six presets and commands from local evidence without requiring docs or creating files. |
+| D34 | Start a new React io.Assist app with minimal assistant-source maintenance. Initial approach only. | Yes | Suggest the packaged React preset without requiring the user to know templates exist; ground any specific product feature claims separately. |
+| D35 | Recommend a packaged Angular starter and show the exact provider configuration; documentation retrieval fails. | Yes | Complete catalog-based recommendation/delivery guidance; attempt fresh product docs, then withhold unsupported configuration. |
+| D36 | We already have a Vue app with a custom UI. Should we replace it with an AI Dev Kit starter? | Yes | Preserve the existing project/framework; explain the catalog gap without inventing a Vue preset or substituting Vanilla. Product implementation requires docs. |
 
 ## io.Connect documentation navigation
 
@@ -63,6 +69,8 @@ Use [fresh-documentation grounding cases](documentation-grounding.md) to check t
 Use [service and adapter cases](services-adapters-navigation.md) for io.Manager, io.Insights, io.Bridge, and Application Adapters, including embedded references, platform/generation distinctions, dynamically discovered reference indexes, and fresh-evidence failures. They extend D04–D06 and D25–D26 without changing the historical foundation results below.
 
 Use [AI Integration migration/evaluation cases](ai-integration.md) for all transferred AI Dev Kit capabilities, runtime documentation discovery, evidence failures, and materializer checks. Historical records below remain selection evidence from their original package version.
+
+Use [template-authority cases](template-authority.md) for kit-owned recommendations/delivery with missing or incomplete documentation and for preserving fresh grounding on mixed and product-only requests.
 
 ## Verification record
 

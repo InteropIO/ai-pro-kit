@@ -40,13 +40,14 @@ Follow links for the specific need being resolved. Read another module when its 
 
 ## Use the right sources
 
-**Fresh documentation is mandatory.** Base every product answer, decision, and action on official documentation freshly retrieved for the current request, including simple explanations. Training data, remembered APIs, earlier answers, local snapshots, and this skill's orientation are not evidence of product behavior. If fresh evidence is unavailable, report the gap and withhold unsupported claims or changes; do not answer from memory with a disclaimer.
+**Fresh documentation is mandatory for product behavior.** Base product claims, API choices, and product-dependent changes on official documentation freshly retrieved for the current request, including simple explanations. Training data, remembered APIs, earlier answers, local snapshots, and this skill's orientation are not evidence of product behavior. If fresh evidence is unavailable, report the gap and withhold unsupported claims or changes; do not answer from memory with a disclaimer.
 
-First read the owning module: Engineering and its product guide for platform/service APIs, or AI Integration and the relevant workflow for io.Intelligence. Both route to one Markdown-only, index-driven retrieval procedure; web search and HTML documentation are prohibited.
+First read the owning module: Engineering and its product guide for platform/service APIs, or AI Integration and the relevant workflow for io.Intelligence. For product documentation, both route to one Markdown-only, index-driven retrieval procedure; web search and HTML documentation are prohibited.
 
 | Resource | Role |
 | --- | --- |
 | Official documentation | Establishes supported product behavior and APIs. |
+| Kit-owned template guidance, catalog, and materializer | Define available presets, selection, ownership, and delivery. AI Integration routes to these resources; these facts do not require documentation retrieval. |
 | Official tools and templates | Supply supported execution mechanisms and starting points. |
 | Interop Experience Hub | Contributes production implementation and troubleshooting experience when accessible. |
 | Organization's Governance Repository | Supplies the maintained interoperability contract when available. |

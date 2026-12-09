@@ -14,6 +14,8 @@ A subsequent requirement made fresh documentation mandatory for **every product 
 
 Organization definitions guide interoperability decisions and validation. Production experience and observations from installed code retain their separate evidentiary roles; neither establishes a supported product contract in place of official documentation.
 
+The subsequent template review clarified a narrow source boundary: the kit's scaffolding guide, catalog, and materializer are authoritative for offered presets, intended use, selection, ownership, and delivery. Agents can explain, recommend, or materialize an unchanged preset without documentation access. The selected pinned source establishes delivered-file details; product APIs, compatibility, configuration contracts, and runtime behavior still require fresh official documentation. Mixed requests complete the kit-owned portion independently. See [template-authority evaluations](../evals/template-authority.md).
+
 ## Completed product coverage
 
 | Maintained guide | Preparation supplied to the agent |

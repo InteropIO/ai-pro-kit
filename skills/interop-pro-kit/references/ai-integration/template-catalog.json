@@ -49,7 +49,7 @@
     },
     "mcp-apps-sandbox-proxy": {
       "displayName": "MCP Apps Sandbox Proxy",
-      "description": "Standalone sandbox proxy page required by any MCP Apps host (AI Web, io.Assist). Materialize alongside an app template, not instead of one.",
+      "description": "Standalone sandbox proxy page for an MCP Apps host. Materialize alongside an app template or for an existing host, not instead of an assistant application.",
       "framework": "vanilla-js",
       "mode": "infrastructure",
       "path": "templates/mcp-apps-sandbox-proxy",

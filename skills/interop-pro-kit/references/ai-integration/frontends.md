@@ -1,12 +1,12 @@
 # Assistant frontends
 
-Use for frontend selection, integration, customization, or diagnosis. Begin with the AI Integration index and shared retrieval procedure already linked by the module.
+Use for frontend integration, customization, or diagnosis. For available starters and their selection policy, use [template scaffolding](scaffolding.md). For product capabilities and implementation contracts, follow the module's documentation procedure.
 
 ## Choose an ownership model
 
-Search the current framework introduction, io.Assist capabilities, AI Web overview, and template guidance to compare packaged io.Assist, an editable source-owned assistant, and a custom AI Web UI. Preserve the project's React/Angular choice. Prefer the least ownership needed for the requested change; establish whether documented configuration, prompts, styling, or surrounding layout suffice before proposing a fork.
+Preserve the project's framework and ownership choice. Before asserting that a requested change requires a fork or a custom UI, use the current framework introduction, io.Assist capabilities, and AI Web guidance to establish whether documented configuration, prompts, styling, or surrounding layout suffice. Template selection policy does not prove a particular feature or extension point is supported.
 
-For a fork, explain ongoing source ownership and the absence of automatic upstream synchronization. For new source, use [scaffolding](scaffolding.md). For an existing application, integrate within its conventions; do not replace it with a starter. Inspect an editable application's provenance and affected components before changing it, retaining the public contracts it consumes.
+For an existing application, integrate within its conventions; do not replace it with a starter. Inspect an editable application's provenance and affected components before changing it, retaining the public contracts it consumes and the source-ownership boundary described in scaffolding.
 
 ## Find the relevant contracts
 

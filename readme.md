@@ -16,6 +16,8 @@ The package provides activation metadata, module guidance, and documentation dis
 
 Every product answer, decision, and action requires freshly retrieved official documentation. Training data, stale conversation, and local copies cannot substitute for it; missing evidence must be reported without inventing the dependent answer or change.
 
+The kit owns its template offering: [scaffolding guidance](skills/interop-pro-kit/references/ai-integration/scaffolding.md), the catalog, and the materializer define available presets, recommendations, ownership, and delivery. These facts and unchanged-source materialization do not require documentation access. Product API, compatibility, configuration, and runtime claims still do.
+
 AI Integration incorporates the capabilities of the deprecated `foundations/io-intelligence` skill. Its task guides preserve frontend/backend integration, MCP, Working Context, Code Mode, MCP Apps, sampling/elicitation, tutorial assistance, and diagnosis. The [bundled materializer](skills/interop-pro-kit/scripts/materialize-template.mjs) retains the official pinned template catalog and provenance format. The historical foundation is retained for migration review and is not part of the installable package; users need only `interop-pro-kit`.
 
 The catalog pins all five application presets and the supporting sandbox-proxy template to the verified official `V1.1.0` release. The proxy is infrastructure, not an assistant application.
@@ -26,7 +28,7 @@ Broader tool integrations, platform connection mechanisms, and runtime automatio
 
 - [Kit information](kit-info.md): definitive product direction and planned capabilities.
 - [Step 1 proposal](temps/step-1-proposal.md): approved foundation and implementation scope.
-- [Step 2 proposal](temps/step-2-proposal.md): approved io.Connect documentation-discovery approach.
+- [Step 2 proposal](temps/step-2-proposal.md): completed product and AI knowledge foundation, including template delivery.
 - [Authoring guidance](AGENTS.md): rules for maintaining progressive discovery.
 - [Discovery cases](evals/discovery-cases.md): activation and navigation expectations, with verification status.
 
