@@ -30,6 +30,8 @@ Read only the relevant workflow below. Its search terms help select current docu
 
 For practical work, inspect the framework, packages/lockfile, platform, frontend/backend processes, MCP server/client owners, identity/auth flow, and requested capabilities. Locate imports, factories, providers, registrations, routes, and runtime evidence without assuming source directories or flattened dependencies. Preserve project conventions and user choices. Conceptual questions do not require project onboarding.
 
+Consult the [Experience Hub guide](../experience-hub.md) when production experience can inform integration choices or diagnosis. Discover relevant coverage from its current index, including platform dependencies; do not assume an AI-specific topic exists. Template-only selection and unchanged-source delivery remain independent.
+
 Official documentation defines supported behavior. Installed declarations, code, logs, network events, and observed UI establish what this integration actually does. Check applicability; report material documentation/package disagreements without inventing compatibility guarantees or promoting private implementation to public API.
 
 Read [Governance & Customization](../governance-customization/index.md) before defining shared data, context selection, exchange patterns, or exposed actions. Read [Engineering](../engineering/index.md) for actual platform initialization, registration, launch, or inspection dependencies. Do not equate AI Mastra Bridge with the io.Bridge service.

@@ -1,6 +1,8 @@
 # Retrieve authoritative documentation
 
-Apply this procedure to product behavior, APIs, compatibility, and integration decisions. Kit-owned template inventory, selection policy, and delivery use the resources routed by AI Integration. For mixed requests, complete the kit-owned portion independently and retrieve documentation for the product-dependent portion.
+Apply this procedure to product behavior, APIs, compatibility, and integration decisions. Kit-owned template inventory, selection policy, and delivery use the resources routed by AI Integration. The [Hub guide](experience-hub.md) owns the Hub's purpose, access, navigation, and interpretation; these operating facts need no external documentation. For mixed requests, complete the kit-owned portion independently and retrieve documentation for the product-dependent portion.
+
+Hub lessons supply attributed experience; documentation need not repeat every pitfall to establish the supported mechanism used to address it. Treat a lesson's `docs` URL and explanation as leads: locate the destination through the owning product's current index and follow this procedure. The Hub is not an alternative product documentation index. Preserve experience-only observations without promoting them to product contracts.
 
 1. For each new question or resumed work session, freshly fetch the appropriate index and supporting Markdown before answering, choosing an implementation, or making product-dependent changes. Frame the next question: concept/setup, configuration ownership, SDK behavior, or exact API/type. Prior conversation, cached documents, and remembered URLs do not satisfy this requirement.
 2. Read its orientation and headings; search the fetched text by concept, language, or symbol. Compare descriptions and category/namespace context. If labels differ, broaden the vocabulary; do not depend on fixed titles, order, or hierarchy.

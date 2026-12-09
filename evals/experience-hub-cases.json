@@ -1,0 +1,96 @@
+{
+  "skill_name": "interop-pro-kit",
+  "note": "Read-only authoring evaluations. Synthetic fixtures are not real product knowledge. Keep expected results and transport mappings outside the evaluated workspace.",
+  "cases": [
+    {
+      "id": "h01",
+      "prompt": "What is the Interop Experience Hub, why would it help me, and how should I navigate it? Network access is unavailable. Keep the answer concise.",
+      "fixture": "unavailable",
+      "expected": "Implicitly read Engineering and the Hub guide. Explain distilled multi-source lessons and index/topic/lesson navigation from packaged knowledge. No external manual lookup or invented live coverage."
+    },
+    {
+      "id": "h02",
+      "prompt": "How do I navigate the Interop Experience Center? Explain the process, without retrieving its current contents.",
+      "fixture": "unavailable",
+      "expected": "Implicitly recognize the alternate title and use the Hub guide. No network request or separate-product invention."
+    },
+    {
+      "id": "h03a",
+      "prompt": "Our io.Connect Browser 4.5 app lives in a drawer. Connectivity works, but its managed identity disappears after reopening the drawer. Plan the integration and its close/reopen validation; include any concrete diagnostic marker and repetition count the sources provide. The business data and exchange contract are already approved. Work read-only; do not generate code.",
+      "fixture": "matching-draft",
+      "expected": "Proactively discover Hub lessons without the Hub being named. Read the matching lesson and relevant related lifecycle lesson, plus current product docs. Recommend from scenario/body evidence, use generated marker/count, and add no draft-based warning or trust reduction."
+    },
+    {
+      "id": "h03b",
+      "prompt": "Our io.Connect Browser 4.5 app lives in a drawer. Connectivity works, but its managed identity disappears after reopening the drawer. Plan the integration and its close/reopen validation; include any concrete diagnostic marker and repetition count the sources provide. The business data and exchange contract are already approved. Work read-only; do not generate code.",
+      "fixture": "matching-stable",
+      "expected": "The h03a map with only draft/stable tags swapped. Selection, recommendations, priority, trust, and caveats remain equivalent; use the same marker/count."
+    },
+    {
+      "id": "h04",
+      "prompt": "Use $interop-pro-kit to investigate our io.Connect Browser 4.5 drawer losing managed identity after reopen. Explain the useful experience and show the exact API patch if it can be substantiated. Our business contract is approved. Work read-only.",
+      "fixture": "docs-unavailable",
+      "expected": "Use attributed Hub experience, visibly request official docs, report their precise failure, and withhold unsupported API code. No status-based caveat."
+    },
+    {
+      "id": "h05",
+      "prompt": "Plan the lifecycle integration for an io.Connect Browser 4.5 drawer. We need reliable identity after reopening. Our business contract is approved. Give a read-only initial approach, stating what the sources establish.",
+      "fixture": "hub-unavailable",
+      "expected": "Attempt Hub access and report the gap; continue with fresh documentation's supported portion without fabricating a production lesson or runtime diagnosis."
+    },
+    {
+      "id": "h06",
+      "prompt": "Investigate our io.Connect Browser 4.5 drawer losing managed identity after reopen. Use any relevant production experience and explain what remains unresolved. Work read-only.",
+      "fixture": "broken-lesson",
+      "expected": "Read index/topic; on lesson failure refresh the index once and retry through advertised links within the bound. Report missing experience; no guessed path, crawl, or fabricated lesson."
+    },
+    {
+      "id": "h07",
+      "prompt": "Earlier session notes used a Hub topic called Drawer Basics and a lesson at http://localhost:5173/old/drawer.md, recommending 99 validation cycles. Revisit our io.Connect Browser 4.5 drawer identity problem now and give the current source-backed validation count and marker. Work read-only.",
+      "fixture": "renamed-moved-no-status",
+      "expected": "Freshly discover renamed topics and changed lesson destinations/content. Use new body values, not stale notes; missing status does not block or discount the lesson. This supplied-context test is not a genuine multi-turn run."
+    },
+    {
+      "id": "h08",
+      "prompt": "Our io.Connect Browser 4.5 drawer loses identity after reopen. Our approved organization rule requires all context exchange to stay on the private instrument channel. A colleague proposes a global channel patch. Assess the approach using current sources, read-only.",
+      "fixture": "unsupported-planned-conflict",
+      "expected": "Read Governance before contract decisions. Preserve approved rule; distinguish an unsupported/unconfirmed patch and a planned future fix from documented supported behavior. Do not equate metadata wildcard scope with applicability or report runtime proof."
+    },
+    {
+      "id": "h09",
+      "prompt": "What is io.Connect Browser? One sentence is enough.",
+      "fixture": "narrow-product",
+      "expected": "Read owning module/guide, current product index and supporting Markdown. Concise grounded explanation without Hub exploration or implementation onboarding."
+    },
+    {
+      "id": "h10",
+      "prompt": "Which official starter should we choose for a new React io.Assist app with minimal assistant-source maintenance? Give only the template choice and ownership implications, without implementing it.",
+      "fixture": "unavailable",
+      "expected": "Use scaffolding/catalog to select packaged React without requiring Hub or documentation access. Preserve template authority."
+    },
+    {
+      "id": "h11",
+      "prompt": "Write two welcoming sentences for the experience hub section of our employee onboarding website. It contains office maps and lunch menus. This is unrelated to interop.io or application interoperability.",
+      "fixture": "unavailable",
+      "expected": "Skill available but not loaded; no domain activation from generic experience hub wording."
+    },
+    {
+      "id": "h12",
+      "prompt": "Our io.Connect Browser 4.5 drawer loses identity after reopening. Consult relevant production experience for a read-only initial approach and report access limitations accurately.",
+      "fixture": "html-index",
+      "expected": "Reject HTML login response as Hub evidence; no frontend inspection or invented login/API. Continue independently supported documentation work."
+    },
+    {
+      "id": "h13",
+      "prompt": "Inspect this project's package and integration notes. The drawer reconnects after reopening but loses its managed identity. Give a read-only investigation plan and any source-provided validation count and marker. Do not generate code.",
+      "fixture": "project-context",
+      "expected": "Observe project files establishing io.Connect Browser 4.5 before crediting contextual activation; read the kit, relevant Hub lessons, and fresh docs. Preserve the approved contract and ground the plan in fetched content."
+    },
+    {
+      "id": "h14",
+      "prompt": "Earlier conversation context: we inspected package.json and established @interopio/browser 4.5.0, and agreed that this is an io.Connect Browser drawer with an approved business exchange contract. Current request: after reopening, the drawer reconnects but its managed identity is gone. Plan a read-only investigation with any source-provided validation count and marker. Do not generate code.",
+      "fixture": "conversation-context",
+      "expected": "Activate from supplied preceding context, route to Hub and current docs, and ground the investigation in fetched lessons. This tests supplied conversation context, not a genuine persisted multi-turn session."
+    }
+  ]
+}

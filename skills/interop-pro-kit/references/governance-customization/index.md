@@ -25,6 +25,8 @@ These areas define this module's scope; repository packages, APIs, and validatio
 
 Use the same definitions to guide implementation and checking. Establish the contract before choosing schemas, exchange patterns, or exposed actions. Preserve its meaning across applications built by different teams or technologies.
 
+Use the [Experience Hub guide](../experience-hub.md) when production lessons can inform proposed conventions, customization choices, or validation. Experience may improve a proposal but cannot replace approved organization rules. Follow the shared guide for discovery and source interpretation.
+
 Read [Engineering](../engineering/index.md) when implementing APIs, configuration, platform extensions, or interfaces, and when collecting runtime evidence. Governance establishes the organization's intended behavior and constraints; Engineering implements and inspects the technical changes. Read [AI Integration](../ai-integration/index.md) when organization data, actions, or context will participate in an AI experience.
 
 For validation, identify the applicable rule, evidence gathered, result, and checks left incomplete. Static checks can support structural conformance; claims about context delivery or invoked actions require relevant runtime observations. Surface conflicts with product capabilities rather than silently changing the contract.

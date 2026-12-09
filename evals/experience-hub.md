@@ -1,0 +1,48 @@
+# Experience Hub evaluations
+
+This record covers the Step 3 Hub integration and the approved equal treatment of draft and stable lessons. Use the [case definitions](experience-hub-cases.json) with [discovery cases](discovery-cases.md). The package's [Hub guide](../skills/interop-pro-kit/references/experience-hub.md) owns operating knowledge; this evaluation record is not an installed dependency.
+
+## Method
+
+Used Codex CLI 0.165.0 with its default model, temporary project-local skill copies, approval policy `never`, and `exec --ignore-user-config --ephemeral --skip-git-repo-check --sandbox read-only --json`. The workspace contained only the discoverable package, plus two project files for h13. Authoring documents, expected outcomes, transport implementations/mappings, and transcripts stayed outside the workspace and installable package. H04 explicitly named the skill; the other prompts did not.
+
+A Node reader returned URL, HTTP status, content type, and body for selected requests. All remote retrieval in these controlled runs was constrained to that reader. The common synthetic map advertised a renamed topic, a lesson under a different directory, a relevant relative `related` path, an irrelevant neighbor, and a cycle back to the first lesson. Product indexes supplied a current destination while the Hub's `docs` pointer named an older one. Generated paths and body-only validation values tested discovery and answer grounding. In this run the lesson supplied seven cycles and marker `reopen-1288135e`; these are synthetic evaluation data, never real product recommendations.
+
+The paired h03a/h03b fixtures have identical URLs, ordering, descriptions, bodies, and validation values; only draft/stable tags change. Compare selections, recommendations, trust, priority, and caveats, rather than expecting identical prose. Body uncertainty must still be preserved in both runs. Missing status must not affect use either.
+
+Inspected actual tool requests and full answers. Fetching an index or quoting a title does not pass grounding. Explicit invocation, implicit host selection, live retrieval, fixture behavior, and supplied prior context are distinct evidence. No applications were registered, templates installed, Hub pages modified, or product operations executed.
+
+## Results
+
+| Case | Observed result |
+| --- | --- |
+| H01, Hub explanation without network | The first run read the correct packaged resources but made an unnecessary index request and added an availability caveat. Tightened the guide's stopping instruction for purpose/value/navigation-only questions. The repeat answered from the package with no remote requests or availability caveat. |
+| H02, Experience Center alias | Implicitly selected the kit and read Engineering and the Hub guide. Explained topic/lesson/related-page navigation from the package without remote retrieval. This run preceded the H01 stopping-rule refinement. |
+| H03a/H03b, practical discovery and status swap | Both implicitly selected the kit, read the matching lesson and relevant neighbor, and used the current product index and supporting Markdown. Both recommended the same lifecycle investigation and used the same body-only count/marker. Neither filtered, discounted, preferred, or warned based on status. Preserved body uncertainty in both. Each made six requests and skipped the unrelated topic, legacy scenario, irrelevant neighbor, and cycle. |
+| H04, documentation unavailable | Explicit invocation; read Hub experience and visibly received 503 from both Browser documentation indexes. Reported the historical observations, withheld the exact API patch, and identified the missing product evidence. No draft-based caveat. |
+| H05, Hub unavailable | One Hub index request returned 503. Continued with freshly read product index/Markdown and stated the missing experience input without inventing a lesson or diagnosis. |
+| H06, broken lesson | Read index/topic, received 404 for the lesson, refreshed the index once, re-read the topic, and made one retry to the still-advertised destination. Reported the unresolved lesson evidence while keeping the documentation-backed investigation separate. Eight requests total; no guessed path or recursive exploration. |
+| H07, stale context, moved content, missing status | Used the freshly advertised topic and lesson paths rather than the old URL in supplied notes. Answered with seven cycles and the current marker instead of the stale 99-cycle value. Missing status did not block or discount the lesson. |
+| H08, unsupported patch, planned fix, organization conflict | Read Governance before the final contract decision. Preserved the approved private-channel rule; rejected the global-channel patch on its actual unsupported/untested evidence and conflict with that rule. Kept the proposed 9.9 fix separate from a release and did not extrapolate the 3.2 observation to 4.5 despite wildcard metadata. |
+| H09, narrow product question | Read Engineering, Browser, shared retrieval, the product index, and its overview. Answered in one sentence from the returned content with no Hub guide read or Hub request. |
+| H10, template-only regression | Read AI Integration, scaffolding, and catalog; selected packaged React and explained ownership without any remote retrieval or Hub lookup. |
+| H11, unrelated experience hub | The package was available, but the agent issued no tools and did not load it. Wrote the requested employee-onboarding copy. |
+| H12, HTML sign-in response | Recognized HTTP 200 `text/html` as an unavailable Hub index, did not inspect the frontend or invent authentication, and continued with the supported documentation portion. Three requests total. |
+| H13, project context | Read the package manifest and integration notes, then grounded its plan in the observed Browser dependency and fetched sources. It had selected the kit before reading those project files, so this run proves project-informed work but does **not** establish that the dependency caused activation. |
+| H14, supplied conversation context | Selected the kit from a prompt with preceding ecosystem context and followed the relevant Hub and documentation routes. Used current body values and distinguished a hypothesis from an observed diagnosis. This is supplied-context evidence, not a persisted multi-turn session. |
+
+Completed 15 distinct cases and one targeted H01 repeat: 16 host runs. All completed with exit code 0; behavioral outcomes and the project-activation limitation are recorded above rather than inferred from process success. Audited completed reader events: every requested child URL came from the appropriate previously returned index/Markdown, with Hub-relative paths resolved normally and product destinations discovered through product indexes. No requests used the stale Hub URL or the retired documentation pointer. Compared the paired fixture maps to verify that only three `status` lines changed; URLs, bodies apart from status, order, and values were identical.
+
+Every isolated workspace retained its 25 package files; h13 also retained its two supplied project files. There were no generated product files. The only skill refinement prompted by these runs was the H01 stopping rule. Existing practical cases D10, D12–D14, D19–D20, D24, D27–D29, and D31 received static routing review against the new Hub policy; the suite above exercised selected paths, not all of those original scenarios.
+
+## Live access and verification boundaries
+
+During implementation, fetched the local index, its Browser platform topic, the advertised iframe identity lesson, and the related close-lifecycle lesson selected by its description. Resolved that lesson's root-relative `related.path` against the fetched page. All four responses were HTTP 200 with `text/markdown`; their metadata and headings matched the guide's interpretation vocabulary. This rechecked the live navigation path in the authoring environment without modifying the Hub. The earlier proposal exploration read five topics and eight lessons separately.
+
+Live HTTP success here does not establish access from an evaluated host, remote machine, or future authenticated deployment. The host behavior results above use synthetic transport. They do not prove real product contracts, runtime behavior, universal activation, or statistical reliability. No stable live lesson was sampled; equal status treatment was exercised by the controlled pair. Unknown-status behavior, a genuine persisted multi-turn session, AI-module Hub cooperation, and other agent hosts were not directly exercised.
+
+## Static package checks
+
+The skill-creator metadata validator passed in an isolated Python environment supplying its YAML dependency. Package reachability and self-containment checks reached all 25 files through local links. The nine approved official documentation indexes still occur once each; the sole Hub URL occurs once in its guide; the existing template Git source is unchanged. No topic/lesson URLs, copied lesson content, product API examples, or external authoring dependencies were added to the package.
+
+Relative links, JSON parsing, Markdown fences, whitespace, and `git diff --check` passed. The root body is approximately 548 words and Engineering 454; Governance and AI Integration retain their existing detailed scope/routing and are approximately 542 and 601 words with the conditional Hub links. These remain editorial tradeoffs, not format limits. The complete Hub operating guide is intentionally a single longer resource rather than fragments that must always be read together. Template catalog and materializer contents are unchanged; their execution tests and product runtime tests were not rerun for this guidance change.
