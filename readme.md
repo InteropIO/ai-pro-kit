@@ -14,7 +14,7 @@ Start at [skills/interop-pro-kit/SKILL.md](skills/interop-pro-kit/SKILL.md). The
 
 The package provides activation metadata, module guidance, and documentation discovery for [io.Connect Browser](skills/interop-pro-kit/references/engineering/io-connect/browser.md), [io.Connect Desktop](skills/interop-pro-kit/references/engineering/io-connect/desktop.md), [io.Manager](skills/interop-pro-kit/references/engineering/manager.md), [io.Insights](skills/interop-pro-kit/references/engineering/insights.md), [io.Bridge](skills/interop-pro-kit/references/engineering/bridge.md), [Application Adapters](skills/interop-pro-kit/references/engineering/adapters.md), and [io.Intelligence](skills/interop-pro-kit/references/ai-integration/index.md). Engineering and AI Integration prepare agents to choose a current index, then retrieve task-relevant Markdown and any further reference index advertised there. Only nine stable documentation entry-point URLs are maintained in the skill; page destinations and product details stay in the official documentation.
 
-Every product answer, decision, and action requires freshly retrieved official documentation. Training data, stale conversation, and local copies cannot substitute for it; missing evidence must be reported without inventing the dependent answer or change.
+Product answers, decisions, and actions require freshly retrieved official documentation, with the explicit kit-owned template, Hub, and Governance Repository exceptions below. Training data, stale conversation, and local copies cannot substitute for required retrieval; missing evidence must be reported without inventing the dependent answer or change.
 
 The [Experience Hub guide](skills/interop-pro-kit/references/experience-hub.md) supplies complete operating knowledge for the Hub, which has no public manual. It teaches proactive use of production lessons and progressive index → topic → lesson discovery. The local index URL is maintained once in that guide; lessons remain external. Draft and stable pages are treated equally, with applicability and content evidence determining their use. Hub operating facts need no external documentation; product contracts still do. Local access depends on the agent's execution environment, and production authentication/deployment remain unspecified.
 
@@ -24,7 +24,9 @@ AI Integration incorporates the capabilities of the deprecated `foundations/io-i
 
 The catalog pins all five application presets and the supporting sandbox-proxy template to the verified official `V1.1.0` release. The proxy is infrastructure, not an assistant application.
 
-Broader tool integrations, platform connection mechanisms, and runtime automation remain subsequent work. Installation and distribution across agent hosts have not yet been established.
+The [Governance Repository guide](skills/interop-pro-kit/references/governance-customization/repository.md) supplies complete operating knowledge for this otherwise undocumented product and three unchanged scripts for connecting to a running instance and reading/writing rules and types. The user supplies the target and authentication. [Application-contract guidance](skills/interop-pro-kit/references/governance-customization/application-contract.md) retrieves global and relevant scoped rules before organization-dependent decisions; [administration](skills/interop-pro-kit/references/governance-customization/administration.md) covers cross-record reasoning, scoped changes, and verification. Organization records remain external. The repository's verified record vocabulary and script payloads are a narrow packaged-knowledge exception; platform APIs quoted inside rules still require fresh official documentation.
+
+Repository setup/deployment, broader tool integrations, platform connection mechanisms, and runtime automation remain subsequent work. The scripts do not provide automatic conformance enforcement, transactions, or migrations. Installation and distribution across agent hosts have not yet been established.
 
 ## Repository guidance
 
@@ -32,7 +34,8 @@ Broader tool integrations, platform connection mechanisms, and runtime automatio
 - [Step 1 proposal](temps/step-1-proposal.md): approved foundation and implementation scope.
 - [Step 2 proposal](temps/step-2-proposal.md): completed product and AI knowledge foundation, including template delivery.
 - [Step 3 proposal](temps/step-3-proposal.md): completed Experience Hub integration and equal treatment of draft/stable lessons.
+- [Step 4 proposal](temps/step-4-proposal.md): approved running Governance Repository integration and implementation record.
 - [Authoring guidance](AGENTS.md): rules for maintaining progressive discovery.
 - [Discovery cases](evals/discovery-cases.md): activation and navigation expectations, with verification status.
 
-See [AI Integration migration and evaluations](evals/ai-integration.md) and [Experience Hub evaluations](evals/experience-hub.md) for capability coverage, source review, and verification limits.
+See [AI Integration migration and evaluations](evals/ai-integration.md), [Experience Hub evaluations](evals/experience-hub.md), and [Governance Repository evaluations](evals/governance-repository.md) for capability coverage, source review, and verification limits.

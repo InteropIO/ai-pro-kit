@@ -33,7 +33,7 @@ Follow the [shared documentation procedure](../documentation.md) before every pr
 
 Consult the [Experience Hub](../experience-hub.md) before choosing practical architecture, implementation, customization, deployment, upgrade, maintenance, or diagnostic approaches. Its lessons can reveal alternatives, pitfalls, and validation needs. Use current topic descriptions to choose what to read; the guide owns navigation, evidence interpretation, and failure handling. Narrow product definitions and exact API questions need Hub exploration only when practical experience matters.
 
-Read [Governance & Customization](../governance-customization/index.md) before schema, exchange-pattern, action-contract, or organization customization decisions. Establish the environment, build using documented mechanisms, register and launch where available, then inspect interactions against the same definitions. Use [AI Integration](../ai-integration/index.md) for AI functionality. Verify tools/templates before use; distinguish static implementation evidence from observed runtime behavior.
+Read [Governance & Customization](../governance-customization/index.md) before schema, exchange-pattern, action-contract, or organization customization decisions. Its application-contract workflow retrieves current rules/types through the supplied repository scripts; do not ask users to choose technical conventions already decided by their organization. Build using documented mechanisms, register and launch where available, then inspect interactions against those definitions. Use [AI Integration](../ai-integration/index.md) for AI functionality. Verify tools/templates before use; distinguish static implementation evidence from observed runtime behavior.
 
 ## Current availability
 
