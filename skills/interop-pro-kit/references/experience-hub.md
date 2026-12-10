@@ -50,7 +50,7 @@ Treat `docs` links and their `for` descriptions as leads. Read the owning produc
 
 Historical patches, private APIs, prototypes, and proposed fixes remain what their evidence says. Do not promote them to supported implementation. Preserve disagreements between metadata, lesson body, and documentation; check versions and context rather than silently selecting the convenient account. With missing documentation, report qualified historical experience if useful, but withhold unsupported product-contract claims and dependent changes.
 
-Use the organization's approved definitions when making and validating interoperability decisions. Experience may inform a proposal; it cannot silently replace the organization's contract. Surface conflicts and identify the specific decision or observation needed to resolve them.
+Use the organization's approved definitions when making and validating interoperability decisions. Read [Governance & Customization](governance-customization/index.md) when current rules/types must be retrieved or a lesson conflicts with them; its application and administration workflows own that procedure. Experience may inform a proposal; it cannot silently replace the organization's contract. Surface conflicts and identify the specific decision or observation needed to resolve them.
 
 ## Unavailable access or missing coverage
 

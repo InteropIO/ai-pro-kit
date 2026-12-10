@@ -1,38 +1,31 @@
 # Governance & Customization
 
-Help builders follow the organization's interoperability contract and platform choices, and help owners maintain that knowledge. The contract covers both the information exchanged and how applications exchange it. Here, compliance means conformance with interoperability definitions and conventions.
+Help builders follow the organization's interoperability contract and platform choices, and help owners maintain that knowledge. The contract covers what information applications exchange and how they exchange it. Here, compliance means conformance with interoperability definitions and conventions.
 
-## Establish the applicable contract
+## Choose the task
 
-For organization-specific work, first look for relevant definitions and configuration in the supplied context, project, and accessible Governance Repository. Establish their source, applicability, and version where available. Retrieve only the types and rules needed for the workflow.
-
-If the organization has no established strategy, help define one with clearly identified proposals and examples. Suggested defaults are starting points for agreement, not evidence of an approved organization convention. A general governance question can be answered without connecting to an organization's repository.
-
-## Capability map
-
-These areas define this module's scope; repository packages, APIs, and validation tooling are not bundled yet.
-
-| Need | Relevant knowledge | Initial action |
+| Need | Read next | Outcome |
 | --- | --- | --- |
-| Define or apply shared data | Type names, schemas, identifiers, descriptions, examples, metadata | Establish required fields and meaning from the applicable definitions. |
-| Agree how applications interact | Context, channels, methods, interoperability and FDC3 intents | Identify the workflow, participants, exchange pattern, and expected responses. |
-| Govern application behavior | Preferences, application definitions, acceptable behavior, organization conventions | Establish which rules apply to this application and operation. |
-| Customize the platform | Organization requirements for platform behavior, configuration, and interfaces | Identify intended outcomes and existing choices before technical implementation. |
-| Maintain a Governance Repository | Setup, defaults, types and rules, administration, storage and APIs | Establish ownership and available product mechanisms; verify them before proposing operations. |
-| Assess conformance | Applicable definitions, rules, and implementation/runtime evidence | Identify what can be checked and which observations each check requires. |
+| Understand the Interop Governance Repository and its value beside documentation and the Hub | [Repository operating guide](repository.md) | Explain the product and source responsibilities without connecting. |
+| Connect to an existing instance; find, read, export, or write records | [Repository operating guide](repository.md) | Use the bundled scripts with the user-established target and identity. |
+| Build, adapt, diagnose, or validate an application; choose organization schemas, exchange patterns, context, or exposed actions | [Apply the application contract](application-contract.md) | Retrieve current definitions before decisions and use them during validation. |
+| Define a strategy, answer complex repository questions, or maintain rules and types | [Administration](administration.md) | Reason across affected records, prepare clear changes, and verify authorized writes. |
+| Customize platform behavior or interfaces | [Apply the application contract](application-contract.md) | Establish relevant organization choices, then use Engineering for implementation. |
 
-## Apply, implement, and validate
+## Establish meaning before implementation
 
-Use the same definitions to guide implementation and checking. Establish the contract before choosing schemas, exchange patterns, or exposed actions. Preserve its meaning across applications built by different teams or technologies.
+Use the business task and available project context to identify applicable definitions. The user need not know which API or schema their organization chose. Retrieve that knowledge rather than asking them to choose channels, contexts, methods, or intents. Ask for the repository URL and authentication when interaction is needed, unless supplied for the current task; the operating guide owns the connection procedure.
 
-Use the [Experience Hub guide](../experience-hub.md) when production lessons can inform proposed conventions, customization choices, or validation. Experience may improve a proposal but cannot replace approved organization rules. Follow the shared guide for discovery and source interpretation.
+If the organization has no established strategy, help formulate clearly labeled proposals. Suggested examples are starting points for agreement, not approved conventions. Missing access does not prove that no strategy exists. Continue independent work and identify the specific contract decision that remains unresolved.
 
-Read [Engineering](../engineering/index.md) when implementing APIs, configuration, platform extensions, or interfaces, and when collecting runtime evidence. Governance establishes the organization's intended behavior and constraints; Engineering implements and inspects the technical changes. Read [AI Integration](../ai-integration/index.md) when organization data, actions, or context will participate in an AI experience.
+## Cooperate with the other sources
 
-For validation, identify the applicable rule, evidence gathered, result, and checks left incomplete. Static checks can support structural conformance; claims about context delivery or invoked actions require relevant runtime observations. Surface conflicts with product capabilities rather than silently changing the contract.
+The repository has no public manual: its complete operating knowledge and script interface live in this package. Current organization rules and types come from the target instance. Neither a familiar type name nor an example application's behavior substitutes for that contract.
+
+Read [Engineering](../engineering/index.md) for product APIs, configuration, interfaces, and runtime inspection; read [AI Integration](../ai-integration/index.md) when organization data, actions, or context enter an AI experience. Fresh official documentation remains mandatory for those product mechanisms, including code quoted inside a rule.
+
+Consult the [Experience Hub](../experience-hub.md) when production lessons can inform conventions, customization, diagnosis, or validation. Experience may improve a proposal but cannot silently replace approved organization rules. Surface conflicts among rules, schemas, experience, and documented capabilities; do not invent precedence.
 
 ## Current availability
 
-The Governance Repository is a planned product. Its package boundaries, schemas, deployment, APIs, CLI, and administration mechanisms remain to be defined. This package supplies no connection or automated validation engine. Broader customization storage and discovery are also unresolved; do not assume all configuration artifacts belong in the repository.
-
-If definitions cannot be retrieved, distinguish missing evidence from an absent governance strategy. Continue independent work and identify the specific contract decision that needs resolution.
+The package supplies running-instance access and rule/type administration through copied scripts. Repository setup, package deployment, user/role administration, broader configuration-artifact storage, automatic application validation, and runtime enforcement are not supplied. Structural checks and reasoned consistency review do not prove working interoperability; report observations and incomplete checks separately.

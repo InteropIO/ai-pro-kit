@@ -88,7 +88,7 @@ The **public skill** is the guidance an end user's AI agent loads to work with t
 
 The skill connects resources that have their own ownership and lifecycle. Official documentation remains maintained as documentation. The Experience Hub maintains interop.io's distilled production knowledge. Each organization maintains its Governance Repository. Tools, packages, and templates provide the supported execution mechanisms.
 
-Publishing the skill does not make the Hub's restricted content or an organization's repository public. Access to those resources remains separate from access to the skill. Hub discovery uses Markdown fetches through an index; its production authentication and deployment, and the Governance Repository connection, remain to be specified.
+Publishing the skill does not make the Hub's restricted content or an organization's repository public. Access to those resources remains separate from access to the skill. Hub discovery uses Markdown fetches through an index; its production authentication and deployment remain to be specified. Governance Repository connections use the bundled scripts with a user-supplied target and authentication; access remains subject to that instance.
 
 ### Three cooperating modules
 
@@ -147,43 +147,33 @@ The knowledge base is privately managed. Markdown discovery is established; prod
 
 ### Interop Governance Repository
 
-The Interop Governance Repository is a planned product that gives each organization a centralized, maintained home for its interoperability knowledge. Teams and agents use the same definitions while building and validating applications and platforms.
+The Interop Governance Repository is an interop.io product in development that gives each organization a centralized, maintained home for its interoperability knowledge. It defines what applications exchange and how they exchange it, so applications built by different teams and at different times can participate in the same workflows.
 
-#### Repository contents
+Official documentation establishes supported product mechanisms and the Experience Hub adds production lessons. Neither establishes the particular organization's data meanings or exchange conventions. The repository supplies that local contract; the agent retrieves it before making interoperability decisions instead of asking application builders to choose conventions already established by their organization.
 
-A data type definition can include a name, schema, description, required identifiers, examples, and relevant metadata.
+#### Repository contents and knowledge ownership
 
-A rule can describe expected behavior, its applicable context, and relevant metadata. Examples include when to publish context, which exchange pattern to use, and how to expose an action. Rule categories cover methods, context and channels, interoperability and FDC3 intents, preferences, application definitions, acceptable interoperability behavior, and other organization-specific conventions.
+A running instance holds free-text rules and type definitions. Rules express behavior, scope, conditions, and constraints. Types express shared data meaning and structure, with descriptions, aliases, JSON Schema, and supported sharing metadata. Rules may address methods, contexts, channels, intents, application behavior, preferences, and customization; these are possible subjects, not a mandatory category taxonomy or a promise of structured fields for every mechanism.
 
-These categories describe the intended breadth of the repository. They do not yet define its final schema or imply that every organization must use every category.
+The repository has no public manual. Complete operating knowledge, the verified record vocabulary, and the supplied script interface therefore live in the [repository guide](skills/interop-pro-kit/references/governance-customization/repository.md). Current organization records stay external. This is a narrow exception to the prohibition on bundling product contracts: it does not establish io.Connect or io.Intelligence APIs, compatibility, or runtime behavior. Product claims and code inside rules still require fresh official documentation.
 
-#### Setup and administration
+#### Product deliverables and current access
 
-The product will provide packages for creating a repository, suggested defaults that an organization can adapt, and an administration UI for maintaining its contents.
+Two JavaScript npm packages, one for the backend and one for the frontend, are used to create an instance. An administration UI supports managing its contents. Package names, installation/startup, deployment and storage contracts, suggested defaults, and setup CLI support remain future kit work.
 
-The planned architecture includes:
-
-- A frontend library providing interfaces for managing the knowledge.
-- A configurable backend library providing a server, storage, and APIs.
-- CLI support for initializing and managing a repository.
-- Programmatic access for retrieving, updating, and managing its contents.
-- Publication of the repository packages to npm.
-
-Package boundaries, deployment and storage models, API contracts, and CLI commands remain to be defined.
+The current kit includes three unchanged scripts for authentication/identity, type operations, and rule operations. Agents obtain the target URL and required authentication from the user; current-task details suffice. The scripts implement Basic and Auth0 login and record discovery, reads, exports, creates, edits, and deletes. Basic authentication and bounded record operations have been exercised against a local development instance; Auth0 support is established from the supplied code, not a completed provider sign-in test. Neither local reachability nor a successful login establishes universal host access or broader administrative permission.
 
 #### The kit's two roles
 
-For application and platform builders, the kit connects to the repository, retrieves the relevant definitions, applies them during development, and uses them when validating ready applications.
+For application and platform builders, the [application-contract workflow](skills/interop-pro-kit/references/governance-customization/application-contract.md) retrieves global and applicable scoped rules, full types, and relevant dependencies before choosing schemas, exchange patterns, or exposed actions. It uses those same definitions to guide implementation and validation alongside fresh product documentation and relevant Hub experience.
 
-For repository owners and administrators, the kit helps create the repository from packages and suggested defaults, maintain its types and rules, and administer it over time. Administrators also have a UI for this work.
+For repository owners, the [administration workflow](skills/interop-pro-kit/references/governance-customization/administration.md) supports complex questions, clear drafting, cross-record consistency review, authorized mutations, and read-back verification. It identifies breaking consequences and incomplete evidence. User/role administration and creating a repository from packages remain outside this running-instance capability.
 
-The same instrument definition should therefore inform both implementation and validation. Suggested defaults provide a starting point for an organization establishing its governance strategy; established organization-specific definitions guide work in an existing environment.
+Scripts replace supplied edit fields whole, type names are immutable, and deleting a type can leave scoped rules referencing it. Agents must account for dependencies; server acceptance alone does not establish semantic consistency. The scripts supply no transactions, automatic migration, rollback, application validator, or runtime enforcement. Validation combines structural checks, reasoned review, and appropriate runtime evidence rather than treating free-text rules as executable policy.
 
 #### Governance and customization
 
-The module's scope also includes the choices that shape the organization's platform behavior and experience. This connects governance to platform configuration and UI customization work.
-
-The repository stores data types and rules. How broader customization choices and their associated configuration or artifacts are represented and discovered remains an implementation decision.
+The module also establishes organization choices that shape platform behavior and experience. Those choices can appear in rule text. Broader configuration artifacts and their storage/discovery remain unresolved; the repository is not established as a general configuration-artifact store.
 
 ## Engineering and the practical development loop
 
@@ -267,10 +257,10 @@ The kit's usefulness depends on those connections staying aligned as products, t
 The following implementation decisions remain open:
 
 - **Skill structure and initial scope:** module layout, reuse of the existing AI Dev Kit, initial supported tasks, platforms, product versions, and agent hosts.
-- **Resource discovery and access:** production Hub authentication/deployment, repository discovery, connection configuration, and authorization. Documentation entry points and Hub Markdown discovery are established in the current skill.
+- **Resource discovery and access:** production Hub authentication/deployment and broader environment discovery. Documentation entry points, Hub Markdown discovery, and user-established Governance Repository connections are supplied; instance access and production deployment remain the owner's responsibility.
 - **Tool inventory:** available official CLI commands, scripts, templates, organization-template discovery, and the operations each supports.
 - **Runtime workflow:** how the agent discovers or starts a platform, registers and launches applications, inspects behavior, and manages the development environment.
-- **Governance implementation:** repository schemas, package and API boundaries, administration capabilities, suggested defaults, and representation of customization choices.
+- **Governance implementation:** repository setup/deployment and package contracts, user/role administration, suggested defaults, and broader customization-artifact storage. Running-instance rule/type operations and their verified record vocabulary are supplied.
 - **Validation:** supported rule types, automated checks, behavior that requires runtime observation, and how results and incomplete checks are reported.
 - **Unavailable resources:** how the agent proceeds when the Hub, a Governance Repository, or a runnable platform is unavailable, and which claims it can substantiate in that situation.
 - **Distribution and evaluation:** installation and update paths, release channels, and representative tasks for assessing agent performance and module cooperation.
