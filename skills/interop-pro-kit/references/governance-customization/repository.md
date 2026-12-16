@@ -22,9 +22,19 @@ Check the server's documented identity and permissions before relying on records
 
 ## Read the contract
 
-Use documented discovery, filtering and pagination. Inspect response envelopes, missing-item lists, partial results and errors even on successful HTTP responses. Distinguish an empty result from unavailable access, a failed filter or an incomplete page. Check whether a type lookup includes rules and whether global rules require a separate request. Collect global and applicable scoped rules without narrowing by optional labels.
+Use documented discovery, filtering and pagination. Inspect response envelopes, missing-item lists, partial results and errors even on successful HTTP responses. Check whether a type lookup includes rules and whether global rules require a separate request.
 
 For types, discover exact identities through business terms, aliases and descriptions. Read full schemas, required fields, examples, sharing mechanisms, payload locations and related definitions where supplied. A summary or familiar name cannot establish a contract. Keep requested exports private and distinguish response metadata from writable fields.
+
+### Navigate by tag
+
+Tags are shared topic labels. A rule can belong to several categories or remain untagged. Use tags proactively to find relevant rules when the task has a clear topic, even if the user never mentions tags. For instance, a tag about selection could narrow a review to how apps share a user's choice.
+
+1. Use [live API discovery](#discover-the-current-api) to find supported tag operations. After verifying identity, read saved names, descriptions and relevant examples of their use. Match the user's business terms to those meanings. Use exact saved identities and documented case, encoding and query conventions.
+2. Prefer server-side filters. Choose **any** for alternatives or a broad first pass, **all** for an intersection. Check the default and how scope combines with tags. If needed, combine complete per-tag results by rule ID or filter returned memberships locally. State limits if coverage is incomplete.
+3. Inspect missing names separately from saved tags with zero matches. For topic discovery, broaden sparse results or check untagged rules. For an explicit tag list, stay within the requested filter. Report the selection and matching rule IDs, deduplicating overlaps. An empty tag inventory says nothing about whether rules exist.
+
+For a narrow lookup, stop once the requested set is supported. For a categorization review, group rules by tag, surface overlaps and untagged rules, and count distinct rules by ID. For decisions or validation, use the [application contract](application-contract.md) to check coverage beyond those hits. For suggestions and changes, see [tag administration](administration.md#categorize-and-manage-rule-tags).
 
 ### Rules
 

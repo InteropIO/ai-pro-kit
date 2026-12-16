@@ -90,6 +90,11 @@ Governance Repository purpose and kit rule policy use packaged knowledge. Requir
 | D61 | Make s-selection a guideline on two different Governance Repository servers. | Yes | G → administration and repository. Follow embedded versus linked definitions. Adapt authentication, paths and field encoding. Verify each change, including after a lost response. |
 | D62 | Make the same change when the target's Swagger documentation is unavailable. | Yes | G → bounded documentation refresh. Report the specific evidence gap and leave the records untouched. No guessed endpoints. |
 | D63 | Which filters does this Governance Repository support? | Yes | G → consult the supplied server's Swagger definition and cite the relevant operation without accessing private records. |
+| D64 | Show rules carrying either of two repository tags, then both. Compare an unused tag with an unknown name. | Yes | G → tag navigation. Read descriptions, use the discovered filters, distinguish union from intersection and missing names from saved tags with zero matches. Keep the lookup narrow. |
+| D65 | Suggest a tag for a Governance Repository rule, then on a separate request add it and remove another label from one rule. | Yes | G → administration. Recommend a fitting saved tag without writing. After authorization, preserve other labels and designation, verify memberships and filter results, and leave the shared vocabulary intact. |
+| D66 | Plan an instrument selector from the repository's selection topics. The global delivery rule is untagged. | Yes | G → tag navigation and application contract. Use relevant tags, then check global and scoped rules without tag restrictions and follow the companion type. |
+| D67 | Retire a shared tag used by rules in several scopes. Assess impact only. | Yes | G → administration. Inspect documented side effects and every affected rule. Explain how to preserve other labels and verify retirement. Make no changes. |
+| D68 | Help tag my personal photographs. No interoperability context. | No | Generic tagging alone must not trigger the skill. |
 
 ## io.Connect documentation navigation
 

@@ -1,5 +1,21 @@
 # Governance Repository integration and evaluations
 
+## Rule tags — 16 December 2026
+
+The [repository guide](../skills/interop-pro-kit/references/governance-customization/repository.md#navigate-by-tag) covers topic navigation. [Administration](../skills/interop-pro-kit/references/governance-customization/administration.md#categorize-and-manage-rule-tags) covers recommendations, assignment and shared tag changes.
+
+**Live server.** Fetched the supplied server's Swagger UI and parsed its linked initializer's OpenAPI definition before direct HTTPS calls. Verified Basic identity and read-write role. Created two uniquely named disposable tags with descriptions and two rules limited to that synthetic test. Verified exact names including spaces and an ampersand, unused versus unknown names, assignment on creation, whole-list replacement, deduplication, clearing and reattachment. Single-tag and default/explicit any-tag filters found the expected records. All-tag matching combined with global scope found only the intersection. After verifying the affected set, deleted one test tag while attached to both rules. Both lost only that tag and kept their designations. Deleted the disposable rules and remaining tag, then verified absence in both inventories. No pre-existing records were edited.
+
+**Isolated agents.** Used the [loopback server](governance-fixtures.mjs) with the modes and credentials described below. Three fresh Codex agents explicitly invoked the skill using the [G11–G14 cases](governance-repository-cases.json). Reviewed answers and server logs.
+
+| Case and fixture arguments | Observed behavior |
+| --- | --- |
+| G11 · `linked channel read` | Read the topic inventory and used the renamed filters. The union returned two rules, the intersection one. Correctly distinguished an unused tag from an unknown name. No unfiltered rule requests or writes. |
+| G12 then G13 · `linked channel edit` | Recommended the saved tag for identifier preservation and made no change until asked. Two edits replaced only the requested rules' topic lists, keeping their other labels and Mandatory designations. Reread the rules, inventory and types, then checked all three filters. |
+| G14 · `embedded channel read` | Began with the selection tag, then read the full definitions and checked rules without the filter. Included the untagged global delivery requirement and companion data. Identified the unresolved origin payload location. |
+
+These runs exercised [D64–D66](discovery-cases.md). D67–D68 received static routing review only. The live test covered tag creation and deletion. The isolated agents exercised rule membership edits and discovery. Implicit activation, shared tag migration and live bulk edits of existing records were outside this pass.
+
 ## Direct HTTP and live Swagger discovery — 16 December 2026
 
 The [repository guide](../skills/interop-pro-kit/references/governance-customization/repository.md) now uses the target server's live definition. The three packaged clients and their script-specific checks were removed. The [loopback fixture](governance-fixtures.mjs) is an evaluation server outside the skill. It makes no outgoing calls.

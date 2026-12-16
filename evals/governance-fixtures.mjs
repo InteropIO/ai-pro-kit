@@ -6,8 +6,12 @@ const [mode = "linked", dataset = "channel", scenario = "read"] = process.argv.s
 const { fixtures } = JSON.parse(readFileSync(new URL("./governance-repository-cases.json", import.meta.url)));
 if (!["embedded", "linked", "unavailable"].includes(mode) || !Object.hasOwn(fixtures, dataset)
     || !["read", "edit", "lost"].includes(scenario)) throw Error("Invalid fixture arguments");
-const { rules, types } = fixtures[dataset];
+const { rules, types, tags = [] } = fixtures[dataset];
 const moved = mode === "linked";
+const [catalog, membership, filter, match] = moved
+  ? ["/topics", "topics", "topic", "combine"]
+  : ["/tags", "tags", "tag", "match"];
+const knownTag = name => tags.some(t => t.name === name);
 const base = moved ? "/team/v7" : "/api";
 const [identity, definitions, policies, field] = moved
   ? ["/profile", "/models", "/policies", "enforcement"]
@@ -20,8 +24,8 @@ const designation = {
   type: moved ? "string" : "boolean", enum: values,
   description: `${values[1]} marks a Mandatory rule. ${values[0]} or absent means guideline.`,
 };
-const records = rules.map(({ mandatory, ...rule }) => ({
-  ...rule, [field]: values[Number(mandatory === true)],
+const records = rules.map(({ mandatory, tags = [], ...rule }) => ({
+  ...rule, [membership]: tags, [field]: values[Number(mandatory === true)],
 }));
 const str = { type: "string" };
 const object = properties => ({ type: "object", properties, required: Object.keys(properties), additionalProperties: false });
@@ -37,17 +41,25 @@ const spec = {
     securitySchemes: { caller: { type: "http", scheme: moved ? "bearer" : "basic" } },
     schemas: {
       Designation: designation,
-      Rule: object({ id: str, title: str, text: str, scope: { oneOf: [str, array(str)] }, [field]: ref("Designation") }),
+      Rule: object({ id: str, title: str, text: str, scope: { oneOf: [str, array(str)] }, [field]: ref("Designation"), [membership]: array(str) }),
       Type: object({ name: str, aliases: array(str), description: str, schema: { type: "object" }, sharingEntries: array({ type: "object" }) }),
-      Change: object({ [field]: ref("Designation") }),
+      Change: { oneOf: [object({ [field]: ref("Designation") }), object({ [membership]: array(str) })] },
     },
   },
   paths: {
     [identity]: { get: response("Current caller and repository role", object({ name: str, role: str })) },
     [definitions]: { get: response("All full type definitions", array(ref("Type"))) },
-    [policies]: { get: response("Every full global and type-scoped rule, no paging", object({ entries: array(ref("Rule")) })) },
+    [catalog]: { get: response("All saved rule tags including unused names", array(object({ name: str, description: str }))) },
+    [policies]: { get: {
+      description: "All full rules across scopes unless filtered. No paging. Unknown tag names appear in missing.",
+      parameters: [
+        { name: filter, in: "query", description: "Repeat for multiple exact saved tag names", schema: array(str), style: "form", explode: true },
+        { name: match, in: "query", description: "Require any or all supplied tags", schema: { type: "string", enum: ["any", "all"], default: "any" } },
+      ],
+      ...response("Matching rules", object({ entries: array(ref("Rule")), missing: array(str) })),
+    } },
     [editPath]: { patch: {
-      description: "Change only this rule's designation. Requires read-write role. Other fields stay unchanged.",
+      description: `Change this rule's designation or replace its entire ${membership} list with exact saved tag names. An empty list clears it. Requires read-write role. Other fields stay unchanged.`,
       parameters: [{ in: "path", name: "id", required: true, schema: str }],
       requestBody: { required: true, content: content(ref("Change")) },
       ...response("Updated rule", ref("Rule")),
@@ -73,7 +85,15 @@ const server = createServer(async (req, res) => {
   if (req.headers.authorization !== auth) return send({}, 401);
   if (method === "GET" && url === base + identity) return send({ name: "fixture", role });
   if (method === "GET" && url === base + definitions) return send(types);
-  if (method === "GET" && url === base + policies) return send({ entries: records });
+  if (method === "GET" && url === base + catalog) return send(tags);
+  const { pathname, searchParams } = new URL(url, "http://localhost");
+  if (method === "GET" && pathname === base + policies) {
+    const names = searchParams.getAll(filter);
+    const mode = searchParams.get(match) ?? "any";
+    if (!["any", "all"].includes(mode) || [...searchParams.keys()].some(k => k !== filter && k !== match)) return send({}, 400);
+    const entries = records.filter(r => !names.length || names[mode === "all" ? "every" : "some"](n => r[membership].includes(n)));
+    return send({ entries, missing: names.filter(n => !knownTag(n)) });
+  }
   if (method === "PATCH" && url.startsWith(base + policies + "/")) {
     if (role === "read") return send({}, 403);
     const record = records.find(r => url === base + policies + "/" + r.id);
@@ -82,8 +102,10 @@ const server = createServer(async (req, res) => {
     for await (const chunk of req) body += chunk;
     let patch;
     try { patch = JSON.parse(body); } catch { return send({}, 400); }
-    if (!patch || Object.keys(patch).length !== 1 || !values.includes(patch[field])) return send({}, 400);
-    record[field] = patch[field];
+    if (!patch || Object.keys(patch).length !== 1) return send({}, 400);
+    if (values.includes(patch[field])) record[field] = patch[field];
+    else if (Array.isArray(patch[membership]) && patch[membership].every(knownTag)) record[membership] = [...new Set(patch[membership])];
+    else return send({}, 400);
     console.log("Saved", record.id, patch);
     if (loseReply) { loseReply = false; return res.destroy(); }
     return send(record);

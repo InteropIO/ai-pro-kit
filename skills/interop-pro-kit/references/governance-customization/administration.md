@@ -1,4 +1,4 @@
-# Administer rules and types
+# Administer rules, tags and types
 
 Start with the [repository guide](repository.md) for live Swagger discovery, identity checks and direct HTTP. Use this workflow to help owners express clear policies, assess their effects and verify authorized changes.
 
@@ -16,6 +16,18 @@ When drafting or revising policy, explain [what happens when an app departs from
 - Recommend a **guideline** when consistent behavior helps but alternatives are acceptable, such as a preferred display order. Explain the tradeoff of warning without blocking.
 
 If a rule mixes a hard constraint and a preference, propose separate rules so the flag applies precisely. Keep recommendations distinct from authorization. For new rules, state the intended designation before saving. If the choice is unclear, recommend one and ask which to save. For existing rules, preserve the designation unless the user authorizes changing it. Explain how promotion or demotion affects all covered workflows. A one-off bypass never authorizes weakening, deleting or narrowing a shared rule.
+
+## Categorize and manage rule tags
+
+When drafting or reviewing rules, use the [current tag vocabulary](repository.md#navigate-by-tag) to suggest a small set of useful labels. Explain which future searches each would help. Prefer existing tags whose descriptions and usage fit the rule's subject. Flag overlapping names, synonyms or spelling variants. For a recurring gap, propose a distinct name and a description explaining when to apply it. Avoid a fixed taxonomy. Suggestions alone authorize no writes.
+
+| Request | Action within the authorized scope |
+| --- | --- |
+| Create a tag or save a tagged rule | Check the documented prerequisites. Reuse exact saved names. If a separate tag must exist first, create it only when authorized and verify it before assigning it. If creation collides, reread and compare meanings. |
+| Add or remove tags on one rule | Reread its memberships. Where the list is replaced whole, append only missing names or remove only requested ones, preserving the others in order. Skip unchanged writes. Clear all only when requested. Leave the shared tags intact. |
+| Rename, merge or delete a shared tag | Inventory every affected rule across scopes. Explain whether deletion detaches the tag everywhere or changes audit fields. If direct rename is unavailable, propose a migration to the replacement, verify each reassignment and retire the old tag only within explicit scope. |
+
+For bulk changes, show the affected set and intended differences. After writes, check the tag inventory as relevant, reread rule memberships and verify the expected filter results. Confirm unrelated tags, text, scope and Mandatory status stayed intact. Report any partial outcome, including a tag created but never attached.
 
 ## Define a precise change
 
@@ -40,7 +52,7 @@ An explicit, sufficiently scoped edit request authorizes that edit. Do not impos
 
 Check identity constraints. If type names are immutable, treat a rename as a migration. To migrate, prepare a new identity, examine schemas/rules and known consumers referencing the old one, plan their updates, and agree when retirement is safe. Do not implement rename as an automatic delete-and-recreate shortcut. A new type requires its own valid creation record, not a response envelope or an old identity's audit fields.
 
-Deleting a type can leave scoped rules naming a nonexistent type. Check rule scopes, prose references, schema dependencies, sharing relationships, and known consumers before deletion. Include authorized reference updates and verify the resulting state. Check documented side effects, including whether deleting a tag changes associated rules. Do not assume cascading cleanup, migration or recovery. Deleting a rule can also remove a constraint applications still depend on.
+Deleting a type can leave scoped rules naming a nonexistent type. Check rule scopes, prose references, schema dependencies, sharing relationships, and known consumers before deletion. Include authorized reference updates and verify the resulting state. Do not assume cascading cleanup, migration or recovery. Deleting a rule can also remove a constraint applications still depend on.
 
 ## Execute and verify
 

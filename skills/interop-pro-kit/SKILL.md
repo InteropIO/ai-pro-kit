@@ -4,7 +4,8 @@ description: >-
   Use for application interoperability, FDC3, interop.io, io.Connect Desktop,
   io.Connect Browser, io.Manager, io.Insights, io.Intelligence, io.Bridge,
   io.Connect Application Adapters, Interop Experience Hub (Experience Center),
-  Interop Governance Repository, and apps in this ecosystem. Activate for questions,
+  Interop Governance Repository (including rule tagging and filtering),
+  and apps in this ecosystem. Activate for questions,
   explanations, research, architecture, development, configuration,
   customization, governance, troubleshooting, validation, and maintenance.
   Also use for cross-application context sharing, channels, intents, and
@@ -26,7 +27,7 @@ This table suffices for a brief kit overview. Otherwise, read the relevant modul
 | Current need | Start here | Bring in another module when… |
 | --- | --- | --- |
 | Understand products/APIs or the Hub; build, configure, run, debug, or maintain platforms/apps | [Engineering](references/engineering/index.md) | Organization contracts/customization or AI functionality matter. |
-| Understand/use the Governance Repository; define/apply types, rules, or customization; administer records; assess conformance | [Governance & Customization](references/governance-customization/index.md) | Technical implementation, runtime inspection, or AI behavior needs guidance. |
+| Use the Governance Repository; define/apply types, rules or customization; manage rule tags; assess conformance | [Governance & Customization](references/governance-customization/index.md) | Technical implementation, runtime inspection, or AI behavior needs guidance. |
 | Understand or implement io.Intelligence and AI experiences | [AI Integration](references/ai-integration/index.md) | Platform mechanics, application integration, or organization contracts matter. |
 
 Before choosing or changing interoperability schemas, exchange patterns, or exposed actions, establish the applicable organization definitions through Governance & Customization. Use those same definitions during validation.

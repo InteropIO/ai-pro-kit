@@ -6,7 +6,9 @@ Use this workflow before choosing or changing shared schemas, exchange patterns,
 
 Establish the business workflow, participants, target environment, and relevant project context. When instance access is needed, follow the [repository guide](repository.md) for Swagger discovery, identity verification, direct HTTP and record interpretation. A nontechnical user need not choose an API that their organization has already chosen; ask only about missing business intent or target/access information.
 
-Read global rules and discover relevant types through business vocabulary, descriptions, and aliases. Retrieve the selected full definitions and their scoped rules. Verify coverage across operations and pages. If search is inconclusive, broaden the vocabulary or inspect type summaries. Discovery labels can omit applicable rules.
+Use [tags](repository.md#navigate-by-tag) to focus initial reading and discover related workflows. Before making decisions or validating, retrieve global rules and the relevant full types and scoped rules **without a tag restriction**. Check untagged and differently tagged rules too. Use scope, conditions and exceptions to decide applicability. A missing tag cannot exempt an app from a Mandatory rule.
+
+Discover types through business vocabulary, descriptions and aliases. Verify coverage across operations and pages. If search is inconclusive, broaden the vocabulary or inspect type summaries.
 
 Follow concrete dependencies in rule bodies, schemas, descriptions, and sharing entries: companion data, matching identifiers, related types, or action requirements. Fetch the necessary definitions and applicable rules until the workflow's contract is supported. Avoid loading the entire corpus for a narrow app task. Resolve references through established sources; a reference is not permission to fetch arbitrary external destinations.
 

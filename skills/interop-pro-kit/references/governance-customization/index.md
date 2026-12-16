@@ -6,11 +6,11 @@ Help builders follow the organization's interoperability contract and owners mai
 
 | Need | Read next | Outcome |
 | --- | --- | --- |
-| Understand the Interop Governance Repository and its value beside documentation and the Hub | [Repository operating guide](repository.md) | Explain the product and source responsibilities without connecting. |
-| Understand the API, connect, find, read, or export records | [Repository operating guide](repository.md) | Read the target server's live Swagger definition and call its HTTP endpoints directly. |
-| Build, adapt, diagnose, or validate an application; choose organization schemas, exchange patterns, context, or exposed actions | [Apply the application contract](application-contract.md) | Retrieve current definitions before decisions and use them during validation. |
-| Define a strategy, answer cross-record questions, recommend Mandatory status, or create, edit, or delete records | [Administration](administration.md) | Assess affected records and verify authorized writes. |
-| Customize platform behavior or interfaces | [Apply the application contract](application-contract.md) | Establish relevant organization choices, then use Engineering for implementation. |
+| Explain the Interop Governance Repository | [Repository guide](repository.md) | Explain its purpose alongside documentation and the Hub without connecting. |
+| Understand the API, connect, read or export records | [Repository guide](repository.md) | Discover the live API and use direct HTTP. |
+| Explore a topic or filter rules | [Navigate by tag](repository.md#navigate-by-tag) | Focus on relevant rules while keeping scope and Mandatory status separate. |
+| Build, customize, diagnose or validate applications and platforms | [Application contract](application-contract.md) | Establish organization definitions before decisions and reuse them during validation. |
+| Define strategy, answer cross-record questions, recommend designations, categorize rules or manage records | [Administration](administration.md) | Assess effects, suggest tags and verify authorized changes. |
 
 ## Establish meaning before implementation
 
