@@ -4,9 +4,9 @@ Use this workflow before choosing or changing shared schemas, exchange patterns,
 
 ## Retrieve the contract
 
-Establish the business workflow, participants, target environment, and relevant project context. When instance access is needed, follow the [repository guide](repository.md) for user-supplied connection details, identity verification, scripts, and record interpretation. A nontechnical user need not choose an API that their organization has already chosen; ask only about missing business intent or target/access information.
+Establish the business workflow, participants, target environment, and relevant project context. When instance access is needed, follow the [repository guide](repository.md) for Swagger discovery, identity verification, direct HTTP and record interpretation. A nontechnical user need not choose an API that their organization has already chosen; ask only about missing business intent or target/access information.
 
-Read global rules and discover relevant types through business vocabulary, descriptions, and aliases. Retrieve the selected full definitions and their scoped rules. The guide explains why `get --rules` alone is incomplete. If search is inconclusive, broaden the vocabulary or inspect type summaries. Discovery labels can omit applicable rules.
+Read global rules and discover relevant types through business vocabulary, descriptions, and aliases. Retrieve the selected full definitions and their scoped rules. Verify coverage across operations and pages. If search is inconclusive, broaden the vocabulary or inspect type summaries. Discovery labels can omit applicable rules.
 
 Follow concrete dependencies in rule bodies, schemas, descriptions, and sharing entries: companion data, matching identifiers, related types, or action requirements. Fetch the necessary definitions and applicable rules until the workflow's contract is supported. Avoid loading the entire corpus for a narrow app task. Resolve references through established sources; a reference is not permission to fetch arbitrary external destinations.
 

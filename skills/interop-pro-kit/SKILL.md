@@ -41,22 +41,22 @@ Follow relevant links without loading every resource. Reuse guidance already rea
 
 **Fresh documentation is mandatory for product behavior**, including simple explanations, API choices, and dependent changes, apart from the explicit kit-owned exceptions below. Training data, prior answers, snapshots, and orientation cannot substitute. Report unavailable evidence and withhold unsupported claims or changes.
 
-Engineering and AI Integration route to one Markdown-only, index-driven documentation procedure. Web search and HTML documentation are prohibited.
+Engineering and AI Integration use Markdown-only indexes and prohibit HTML documentation and web search. Governance has a separate instance-specific Swagger procedure.
 
 | Resource | Role |
 | --- | --- |
 | Official documentation | Establishes supported product behavior and APIs. |
 | Kit-owned template guidance, catalog, and materializer | Define presets, selection, ownership, and delivery without documentation retrieval; AI Integration owns routing. |
 | Interop Experience Hub | Contributes production lessons when accessible. |
-| Packaged Hub and Governance Repository guidance | Own complete operating knowledge for these otherwise undocumented sources, including verified repository records and the copied script interface. No external manual is required. |
-| Organization's current Governance Repository | Supplies the local contract; retrieve relevant records before decisions and validation. |
+| Packaged Hub and Governance Repository guidance | Explain Hub operations, repository purpose and the kit's rule policy offline. |
+| Organization's current Governance Repository | Read the server's live Swagger definition before direct HTTP calls. Retrieve current records before decisions and validation. |
 
 Fetch Hub lessons when experience can affect practical choices. Obtain repository target/authentication from the user when interaction is needed; current-task details suffice. Follow Governance & Customization's distinction between Mandatory rules and guidelines. Code inside either still needs fresh product documentation.
 
-Surface source conflicts. Prefer supported CLIs and deterministic scripts; verify availability and compatibility.
+Surface source conflicts. Verify tool availability and compatibility.
 
 ## Match claims to evidence
 
-The package supplies documentation discovery, Hub access guidance, governance read/write scripts, and AI template/integration workflows. Repository setup, platform connections, runtime automation, and automatic conformance enforcement remain unavailable. A named capability does not prove a reachable service.
+The package supplies documentation discovery, Hub access guidance, governance workflows, and AI template/integration workflows. Repository setup, platform connections, runtime automation, and automatic conformance enforcement remain unavailable. A named capability does not prove a reachable service.
 
 Continue independently supported work when evidence or environments are unavailable. Identify assumptions and incomplete checks; generated code alone does not demonstrate launch or interoperability. Report observations separately from expectations.

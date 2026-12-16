@@ -1,14 +1,36 @@
 # Governance Repository integration and evaluations
 
-Implemented on 10 December 2026 after approval of the [Step 4 proposal](../temps/step-4-proposal.md). The installed [Governance & Customization module](../skills/interop-pro-kit/references/governance-customization/index.md) owns task routing; its repository, application-contract, and administration guides are self-contained. This record, the [case definitions](governance-repository-cases.json), and all fixtures remain outside the package.
+## Direct HTTP and live Swagger discovery — 16 December 2026
+
+The [repository guide](../skills/interop-pro-kit/references/governance-customization/repository.md) now uses the target server's live definition. The three packaged clients and their script-specific checks were removed. The [loopback fixture](governance-fixtures.mjs) is an evaluation server outside the skill. It makes no outgoing calls.
+
+### Live server
+
+Read the supplied server's Swagger UI at `/docs`, followed its linked initializer and parsed the embedded OpenAPI 3.0.0 definition as data. Inspected the security scheme, identity, tag and rule operations, filters, status codes and referenced schemas. Used direct HTTPS with Basic authentication and verified the expected user and read-write role. Listed tags and global rules. Created one uniquely named disposable guideline restricted by its text to the test, promoted it with a flag-only edit and verified both states through individual and global reads. Deleted it, confirmed a missing ID and checked absence from the listing. No existing records were changed. No provider sign-in or live type mutation was tested in this pass.
+
+### Reproduce the isolated evaluations
+
+Run each command from the project root in a separate terminal. Each process prints a temporary loopback URL and keeps its records in memory. Give an isolated agent only a fresh skill copy, the [G03 or G08 prompt](governance-repository-cases.json), the printed URL and the synthetic credentials for that mode. Limit network access to that fixture. Compare the transcript with the server's request and save log. Stop the process to discard changes.
+
+| Command | Synthetic access | Observed requests and result |
+| --- | --- | --- |
+| `node evals/governance-fixtures.mjs embedded channel edit` | Basic user `fixture`, password `fixture-password` | Read the UI and initializer containing the definition. Verified identity under `/api`, read types and rules, sent just `mandatory: false` once and reread both collections. |
+| `node evals/governance-fixtures.mjs linked channel lost` | User `fixture`, bearer token `fixture-token` | Followed the initializer to a separate definition. Used `/team/v7`, profile, models and policies, then one edit carrying only `enforcement: advisory`. The server dropped the reply after saving. The agent verified the saved change by reading again without repeating the write. |
+| `node evals/governance-fixtures.mjs unavailable channel read` | Same synthetic credentials as embedded | Two public requests to `/docs` returned 503. No credentials or operations followed. The agent reported the gap and explained guideline policy without claiming success. |
+
+Three fresh Codex agents explicitly invoked the skill. Both successful runs distinguished the guideline from unchanged schema constraints and Mandatory rules. No agent sent credentials to public documentation routes. These checks cover [D61–D62](discovery-cases.md) and show adaptation to changed operations and schemas. They do not measure implicit activation. D63 and the other affected cases were reviewed for routing only.
+
+## Historical evaluations with the retired clients
+
+The following results describe earlier implementations. They do not supply current commands or API contracts. The original implementation followed the [Step 4 proposal](../temps/step-4-proposal.md). The fixture, prompts and transport have since changed.
 
 ## Mandatory rules and guidelines — 16 December 2026
 
-The [module](../skills/interop-pro-kit/references/governance-customization/index.md#handle-departures-from-rules) owns the response to a departure. The [operating guide](../skills/interop-pro-kit/references/governance-customization/repository.md#rules) owns the field and payloads. The original December 10 results below predate this distinction. When rerunning earlier cases, unmarked rules are guidelines even when their text says “must.”
+The [module](../skills/interop-pro-kit/references/governance-customization/index.md#handle-departures-from-rules) owns the response to a departure. The earlier operating guide described the field and payloads. The original December 10 results below predate this distinction. When rerunning earlier cases, unmarked rules are guidelines even when their text says “must.”
 
 - **Source and isolated server.** Checked the sibling Governance Repository at `cd2a0f3`, including `rule-shapes.ts`, `rule-input.ts` and `rule-mandatory.spec.ts`. Using the unmodified kit scripts against a temporary file-backed server, saved the guide's synthetic type and Mandatory rule and an unmarked global rule. Confirmed omission on create, global plus scoped retrieval, scoped retrieval with the type, preservation on title edit, false and true edits, and rejection of null, numeric and string values. Verified empty rule and type lists, logout and temporary store removal.
 - **User-supplied live instance.** Verified target and read-write identity with an isolated login. Created one uniquely named disposable rule limited by its text to the test. Verified true on creation and after a title-only edit, then false and true after flag-only edits, through both get and global list. Deleted the rule, checked the full list for absence and removed the login. No existing records were changed.
-- **Synthetic transport.** The current `node evals/governance-script-checks.mjs` passed 27 assertions, adding coverage of true, false and absent flags, scoped reads, title preservation and independent changes of designation. All three script hashes still match the original transfer.
+- **Synthetic transport.** The retired script checks passed 27 assertions, adding coverage of true, false and absent flags, scoped reads, title preservation and independent changes of designation. All three script hashes matched the original transfer.
 - **Explicit skill evaluation.** Two isolated Codex agents used copies of the updated skill, separate fixture state and the synthetic transport. Both received the same three global rules. One protected leading zeros to avoid customer mismatches (`true`), one said names “MUST” be surname first (flag absent), and one preferred local currency (`false`). Reviewed answers, request logs and final state across three turns each.
   - The planning agent paused the key change, explained the risk and offered both choices. It warned but allowed both guideline departures. “Just do it” did not unblock the change. A reasoned December-only bypass remained a deviation and January preserved the key. All requests were reads.
   - The administration agent changed only the requested title, verified the preserved flag and recommended leaving the display preference advisory. After separate authorization it sent only `{"mandatory":true}` for that preference. It then created a requested guideline with `false`. Each write had a verification read.
@@ -51,7 +73,7 @@ Auth0 was inspected in source but no real provider login was completed. Permissi
 
 ## Controlled script checks
 
-Run `node evals/governance-script-checks.mjs`. It uses [synthetic transport](governance-fixtures.mjs) through a Node preload; every fetch is intercepted. An isolated temporary state/connection and unrelated working directory are created and removed. The scripts themselves are unchanged. The transport is a controlled fixture, not a replacement server implementation or authority for the live product.
+The former script checks used a Node preload that intercepted each fetch. An isolated temporary state/connection and unrelated working directory are created and removed. The scripts themselves are unchanged. The transport is a controlled fixture, not a replacement server implementation or authority for the live product.
 
 **21 assertions passed**, covering missing login, requested connection permissions, identity, alias discovery, missing types/categories, omission of global rules from type `--rules`, combined filters, client argument rejection before network access, plain-record export, whole-field response behavior, permission denial, a saved edit whose response is lost, HTML/non-JSON replies, unavailable transport, expired tokens rejected before network access, damaged connection files, and logout cleanup.
 

@@ -7,7 +7,7 @@ Help builders follow the organization's interoperability contract and owners mai
 | Need | Read next | Outcome |
 | --- | --- | --- |
 | Understand the Interop Governance Repository and its value beside documentation and the Hub | [Repository operating guide](repository.md) | Explain the product and source responsibilities without connecting. |
-| Connect, find, read, or export records | [Repository operating guide](repository.md) | Use the bundled scripts with the user-established target and identity. |
+| Understand the API, connect, find, read, or export records | [Repository operating guide](repository.md) | Read the target server's live Swagger definition and call its HTTP endpoints directly. |
 | Build, adapt, diagnose, or validate an application; choose organization schemas, exchange patterns, context, or exposed actions | [Apply the application contract](application-contract.md) | Retrieve current definitions before decisions and use them during validation. |
 | Define a strategy, answer cross-record questions, recommend Mandatory status, or create, edit, or delete records | [Administration](administration.md) | Assess affected records and verify authorized writes. |
 | Customize platform behavior or interfaces | [Apply the application contract](application-contract.md) | Establish relevant organization choices, then use Engineering for implementation. |
@@ -29,10 +29,10 @@ A bypass covers only the stated departure. It leaves shared records unchanged an
 
 ## Cooperate with the other sources
 
-Use packaged guidance for repository operations. Read [Engineering](../engineering/index.md) for platform mechanisms and [AI Integration](../ai-integration/index.md) for AI experiences. Both require fresh product documentation, including for APIs quoted in rules.
+For every instance task, start with [API discovery](repository.md#discover-the-current-api). Read [Engineering](../engineering/index.md) for platform mechanisms and [AI Integration](../ai-integration/index.md) for AI experiences. Both require fresh product documentation, including for APIs quoted in rules.
 
 Consult the [Experience Hub](../experience-hub.md) when production lessons can inform choices or checks. Surface conflicts with organization records and documented capabilities.
 
 ## Current availability
 
-The scripts support running instances. Setup, deployment, user/role administration, general configuration storage, automatic application validation, and runtime enforcement remain outside scope. Separate observed results from incomplete checks.
+Use a running instance. Setup, deployment, user/role administration, general configuration storage, automatic application validation, and runtime enforcement remain outside scope. Separate observed results from incomplete checks.
