@@ -1,42 +1,43 @@
-# Administer rules and types
+# Administer rules, tags and types
 
-Use the [repository guide](repository.md) for purpose, connection and identity, record fields, exact script commands, edit semantics, and operational failures. This workflow adds cross-record reasoning and change management. The product UI is another management surface; the agent helps owners express clear policies, assess their effects, and verify authorized changes through the scripts.
+For general advice, use the relevant section below. For organization-specific work, [verify access](repository.md#authenticate-and-verify) and inspect current targets and affected records before drafting. For policy or dependency questions, [establish contract coverage](repository.md#establish-contract-coverage) at the requested scope.
 
-## Answer questions from current evidence
+## Review a proposal or answer a question
 
-Retrieve records for the question's actual scope. Include global rules and relevant full types and scoped rules; follow dependencies in the bodies as well as structured scope. For a repository-wide consistency question, inspect the full rule set and the relevant full type definitions. A search result or category slice cannot support an exhaustive conclusion.
+Establish the intended outcome. Cite exact type names, rule IDs or titles, [saved designations](repository.md#rules), relevant clauses and limits of coverage. Avoid invented UI links. When the organization has no established strategy, label suggestions as proposals until adopted. Missing access cannot establish that no strategy exists.
 
-Explain findings using exact type names, rule IDs/titles, applicable clauses, and limitations. Do not invent UI permalinks. Separate genuine contradictions from different workflows or explicit conditions. Read missing-item responses and distinguish absent records, incomplete coverage, and unavailable access. Record metadata or a write-capable login does not prove formal approval or semantic consistency.
+- **Types.** Search names, descriptions and aliases before proposing a new concept. Check identifiers, units, schema constraints, optionality, nullability, enumerations, examples and related definitions.
+- **Rules.** Specify actors, triggers, data, exchange behavior, scope, conditions and exceptions. Compare global and scoped clauses with schemas and sharing entries. Distinguish incompatible obligations from differences in workflow.
+- **Impact.** Identify affected producers and consumers from available evidence. Highlight breaking changes such as new requirements, narrower values or moved payloads. Server acceptance cannot establish business coherence, exhaustive dependency coverage or runtime conformance.
 
-## Define a precise change
+For product claims or practical design choices, consult the [relevant sources](index.md#bring-in-other-sources-when-needed). Missing product evidence need not block an independent wording correction. For application checks, use [the application contract](application-contract.md).
 
-Understand the intended business outcome, retrieve the current target record, and inspect affected definitions before drafting. For new types, search existing names, descriptions, and aliases to avoid duplicate concepts. For new rules, compare global and related scoped policies. When defining a new strategy, present examples as proposals until the organization adopts them.
+## Recommend a designation
 
-Review the relationships that matter to the change:
+Explain the [consequences of a departure](index.md#handle-departures-from-rules) across affected workflows. Recommend **Mandatory** when every departure warrants stopping for an explanation, such as an identifier change that could make apps act on different items. Describe what the rule protects and any legitimate exceptions. Recommend a **guideline** for a useful preference with acceptable alternatives, such as display order.
 
-- Data meaning, identifiers, units, required fields, optionality, nullability, enumerations, examples, and related type definitions.
-- Rule clarity: actors, triggers, data, agreed exchange behavior, scope, conditions, and exceptions.
-- Contradictions among global rules, scoped rules, schemas, sharing entries, and cross-type requirements. Scope, record order, and recency do not automatically resolve conflicts.
-- Impact on existing producers and consumers: new required fields, narrower values, moved payload locations, changed exchange conventions, removed definitions, or changed identities.
+Propose separate rules for mixed obligations and preferences. State the intended designation on creation. If unclear, recommend one and ask which to save. Preserve existing status unless the user authorizes changing it.
 
-Use available repository and project evidence to identify affected consumers, without claiming an estate-wide dependency graph. Semantic review is reasoned assistance, not proof that no conflict exists. Server acceptance validates record constraints; it does not establish business coherence or runtime conformance.
+## Categorize and manage rule tags
 
-For platform API or configuration claims, read [Engineering](../engineering/index.md) and fresh official documentation. Consult the [Hub](../experience-hub.md) when production lessons help assess the proposal. Missing product evidence blocks the dependent technical claim, not an independently supported wording correction or repository explanation.
+When drafting or reviewing rules, use the [current tag vocabulary](repository.md#navigate-by-tag) to suggest a few labels and explain which searches they help. Reuse tags with matching descriptions and usage. Flag synonyms and spelling variants. For recurring gaps, propose a distinct name and a description of when to apply it.
 
-Prepare the concrete JSON payload and explain the intended before/after behavior. Preserve unrelated fields. For nested objects and arrays, build complete replacement values using the guide's whole-field edit semantics. Prefer the smallest edit that expresses the requested change; do not silently alter related policies merely to make it fit.
+| Request | What to check |
+| --- | --- |
+| Create a tag or save a tagged rule | Check prerequisites. If the tag must exist first, create it only when authorized and verify it before assignment. On a name collision, reread and compare meanings. |
+| Add or remove labels on one rule | For whole-list replacement, append only missing names or remove only requested ones, preserving the others in order. Skip unchanged writes. Clear all only when requested. Leave shared tags intact. |
+| Rename, merge or delete a shared tag | Inventory affected rules across scopes. Explain detachment and audit effects. If direct rename is unavailable, propose reassignment, verify each change and retire the original only within explicit scope. |
 
-An explicit, sufficiently scoped edit request authorizes that edit. Do not impose a second generic confirmation for every routine authorized write. A request to explain or propose does not authorize saving repository records. Read-only repository work may still require establishing a local login; honor any separate restriction on local file writes. If meaning, authority, destructive scope, or breaking consequences remain unresolved, present the concrete change and ask the specific question needed before the dependent mutation.
+Include the tag inventory, saved memberships and expected filter results in verification. Report partial outcomes such as a tag created but never attached.
 
 ## Handle identity and dependency changes
 
-Type names cannot change through edit. A rename is a migration: prepare a new identity, examine schemas/rules and known consumers referencing the old one, plan their updates, and agree when retirement is safe. Do not implement rename as an automatic delete-and-recreate shortcut. A new type requires its own valid creation record, not a response envelope or an old identity's audit fields.
+Check documented identity constraints and deletion effects. If type names are immutable, plan a migration. Prepare a valid new record, identify references to the original, agree on consumer updates and plan retirement separately. Never silently delete and recreate a type.
 
-Deleting a type can leave scoped rules naming a nonexistent type. Check rule scopes, prose references, schema dependencies, sharing relationships, and known consumers before deletion. Include authorized reference updates and verify the resulting state. The repository does not establish automatic cascading cleanup, consumer migration, or recovery. Deleting a rule can also remove a constraint applications still depend on.
+Deleting a type can leave dangling scoped rules. Inspect scope, prose, schema dependencies, sharing relationships and known consumers. A rule deletion can also remove a constraint applications depend on. Include only authorized reference updates.
 
-## Execute and verify
+## Authorize the change
 
-Check the user-established instance and identity, and reread the affected current records before writing. Reconcile any changes since preparation. This is not a lock or compare-and-swap guarantee. For dependent operations, explain their order and intermediate effects; there is no atomic multi-record transaction or automatic rollback.
+Advice or a proposal grants no write permission. An explicit, sufficiently scoped edit request authorizes that edit without a second generic confirmation. Explain intended effects, including affected records and operation order for bulk or dependent changes. Resolve unclear meaning, authority, destructive scope or breaking consequences with a specific question before the affected mutation.
 
-Use only the bundled create/edit/delete commands with the prepared JSON. Read back saved records and recheck affected relationships. After deletion, verify absence and remaining references. Inspect current state after an ambiguous response before considering a retry. Authentication or permission refusal does not authorize identity switching or access escalation.
-
-Report what changed, the identities affected, the checks actually performed, and any remaining consumer migration or incomplete operation. Keep task-local exports private; do not claim they provide server revision history or guaranteed restoration. For application checks, use [the application-contract workflow](application-contract.md) and distinguish structural review from observed interoperability.
+For authorized changes, follow [write and verification steps](repository.md#write-and-verify) plus the relevant checks above.

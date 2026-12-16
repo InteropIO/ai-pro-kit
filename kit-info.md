@@ -86,9 +86,17 @@ The **kit** is the overall combination of agent guidance, cooperating modules, t
 
 The **public skill** is the guidance an end user's AI agent loads to work with that kit. It tells the agent how to understand the task, discover the relevant environment and rules, consult the right sources, use supported tools, and verify what it builds. It can include supporting scripts for repeatable operations.
 
+### First use and session context
+
+Organizations prepare an **Interop Kit Config** Markdown file and distribute it privately to authorized users. The [example](example-config.md) illustrates optional project context and a section per service. Pilot users can supply a Basic username and password directly in the file. Browser sign-in stays with the provider.
+
+On first use each session, the agent [asks for the file](skills/interop-pro-kit/references/session.md) or explicitly confirms previously known service destinations before access. This matters when one globally installed skill serves several projects. The agent reuses the session choice across modules, requests only relevant missing details and revisits changed targets. It can answer independent questions while waiting.
+
+### Sources and access
+
 The skill connects resources that have their own ownership and lifecycle. Official documentation remains maintained as documentation. The Experience Hub maintains interop.io's distilled production knowledge. Each organization maintains its Governance Repository. Tools, packages, and templates provide the supported execution mechanisms.
 
-Publishing the skill does not make the Hub's restricted content or an organization's repository public. Access to those resources remains separate from access to the skill. Hub discovery uses Markdown fetches through an index; its production authentication and deployment remain to be specified. Governance Repository connections use the bundled scripts with a user-supplied target and authentication; access remains subject to that instance.
+Publishing the skill does not make the Hub's restricted content or an organization's repository public. Access to those resources remains separate from access to the skill. Hub discovery uses Markdown fetches through an index. Production authentication and deployment remain to be specified. Agents use the user-established Governance Repository server's Swagger documentation and call its HTTP endpoints directly with authorized access.
 
 ### Three cooperating modules
 
@@ -155,13 +163,17 @@ Official documentation establishes supported product mechanisms and the Experien
 
 A running instance holds free-text rules and type definitions. Rules express behavior, scope, conditions, and constraints. Types express shared data meaning and structure, with descriptions, aliases, JSON Schema, and supported sharing metadata. Rules may address methods, contexts, channels, intents, application behavior, preferences, and customization; these are possible subjects, not a mandatory category taxonomy or a promise of structured fields for every mechanism.
 
-The repository has no public manual. Complete operating knowledge, the verified record vocabulary, and the supplied script interface therefore live in the [repository guide](skills/interop-pro-kit/references/governance-customization/repository.md). Current organization records stay external. This is a narrow exception to the prohibition on bundling product contracts: it does not establish io.Connect or io.Intelligence APIs, compatibility, or runtime behavior. Product claims and code inside rules still require fresh official documentation.
+Organizations can categorize rules with shared [tags](skills/interop-pro-kit/references/governance-customization/repository.md#navigate-by-tag). Agents use their names and descriptions to navigate by topic, combine filters and suggest useful labels. Rule scope determines applicability and the Mandatory designation governs departures. Contract decisions still account for relevant rules outside the selected tags. [Tag administration](skills/interop-pro-kit/references/governance-customization/administration.md#categorize-and-manage-rule-tags) distinguishes editing a rule's labels from changing the shared vocabulary.
+
+The agent follows the [rule departure procedure](skills/interop-pro-kit/references/governance-customization/index.md#handle-departures-from-rules). A conflict with a Mandatory rule stops the affected work until the user chooses compliance or explains a specific bypass. Unmarked rules are guidelines. The agent recommends following them and warns about departures without requiring justification. Owners can ask for advice on which designation fits a rule. A bypass leaves the saved policy unchanged.
+
+The [repository guide](skills/interop-pro-kit/references/governance-customization/repository.md) explains the kit's governance policy and how to discover the current interface. Each instance publishes Swagger documentation at `/docs`. The live definition owns its API contract, while current organization records supply the policies and definitions. Platform APIs quoted in rules still require fresh official product documentation.
 
 #### Product deliverables and current access
 
 Two JavaScript npm packages, one for the backend and one for the frontend, are used to create an instance. An administration UI supports managing its contents. Package names, installation/startup, deployment and storage contracts, suggested defaults, and setup CLI support remain future kit work.
 
-The current kit includes three unchanged scripts for authentication/identity, type operations, and rule operations. Agents obtain the target URL and required authentication from the user; current-task details suffice. The scripts implement Basic and Auth0 login and record discovery, reads, exports, creates, edits, and deletes. Basic authentication and bounded record operations have been exercised against a local development instance; Auth0 support is established from the supplied code, not a completed provider sign-in test. Neither local reachability nor a successful login establishes universal host access or broader administrative permission.
+Use the server URL and authentication established for the session. Before calling the server, read its live Swagger definition and derive authentication, identity verification, operations and record formats from it. Use direct HTTP for discovery, reads, exports and authorized changes. No repository client ships with the kit.
 
 #### The kit's two roles
 
@@ -169,7 +181,7 @@ For application and platform builders, the [application-contract workflow](skill
 
 For repository owners, the [administration workflow](skills/interop-pro-kit/references/governance-customization/administration.md) supports complex questions, clear drafting, cross-record consistency review, authorized mutations, and read-back verification. It identifies breaking consequences and incomplete evidence. User/role administration and creating a repository from packages remain outside this running-instance capability.
 
-Scripts replace supplied edit fields whole, type names are immutable, and deleting a type can leave scoped rules referencing it. Agents must account for dependencies; server acceptance alone does not establish semantic consistency. The scripts supply no transactions, automatic migration, rollback, application validator, or runtime enforcement. Validation combines structural checks, reasoned review, and appropriate runtime evidence rather than treating free-text rules as executable policy.
+Check the documented effects of each operation, particularly whole-field replacement, immutable identities and dangling references after deletion. Verify results against current records. Server acceptance alone cannot establish semantic consistency or runtime conformance. The kit supplies no automatic rollback, migration or enforcement.
 
 #### Governance and customization
 
@@ -260,7 +272,7 @@ The following implementation decisions remain open:
 - **Resource discovery and access:** production Hub authentication/deployment and broader environment discovery. Documentation entry points, Hub Markdown discovery, and user-established Governance Repository connections are supplied; instance access and production deployment remain the owner's responsibility.
 - **Tool inventory:** available official CLI commands, scripts, templates, organization-template discovery, and the operations each supports.
 - **Runtime workflow:** how the agent discovers or starts a platform, registers and launches applications, inspects behavior, and manages the development environment.
-- **Governance implementation:** repository setup/deployment and package contracts, user/role administration, suggested defaults, and broader customization-artifact storage. Running-instance rule/type operations and their verified record vocabulary are supplied.
+- **Governance implementation:** repository setup/deployment and package contracts, user/role administration, suggested defaults, and broader customization-artifact storage. Running-instance operations use the current server's Swagger definition.
 - **Validation:** supported rule types, automated checks, behavior that requires runtime observation, and how results and incomplete checks are reported.
 - **Unavailable resources:** how the agent proceeds when the Hub, a Governance Repository, or a runnable platform is unavailable, and which claims it can substantiate in that situation.
 - **Distribution and evaluation:** installation and update paths, release channels, and representative tasks for assessing agent performance and module cooperation.
