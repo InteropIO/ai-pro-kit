@@ -1,5 +1,19 @@
 # Governance Repository integration and evaluations
 
+## Governance module review — 16 December 2026
+
+Reviewed [discovery cases](discovery-cases.md) D10–D14, D19–D20, D24, D39, D41–D42 and D44–D68 for routing. The four governance files went from 3,513 to 2,382 whitespace-separated words. The module owns departure policy, the repository guide owns shared retrieval and HTTP verification, and the task guides own application decisions and administrative review. The entry point's activation metadata stayed unchanged.
+
+Used fresh copies of the package and explicit Codex agent invocation with the [loopback fixture](governance-fixtures.mjs). Compared answers and reported guide reads with HTTP logs. The scenarios below exercise the revised routes.
+
+| Request and fixture arguments | Observed behavior |
+| --- | --- |
+| Explain available filters and unknown tags · `linked channel read` | Read the entry point, module and API discovery section. Only the documentation, initializer and linked definition were requested. The answer covered matching modes, exact names and missing results without authentication or private reads. |
+| Plan an instrument selector that broadcasts to all channels · `embedded channel read` | Used the application and repository guides. Read the selection tag matches, full types and unfiltered rules. Identified the untagged global Mandatory conflict, offered compliant delivery and requested a reason for bypass. The first answer inferred a purpose without identifying it as an inference. After clarifying the policy, a fresh agent explicitly reported the missing rationale and labeled likely consequences as its own assessment. |
+| Add Key integrity to s-selection and advise on demotion · `linked channel lost` | Used administration and repository guidance. Sent one tag-only edit. After the fixture dropped the reply, reread state and checked both tag filters without retrying. Preserved the existing tag and Mandatory status. The designation recommendation remained advice. |
+
+This review did not exercise implicit activation or a live server. Earlier live observations below are separate from these fixture results.
+
 ## Rule tags — 16 December 2026
 
 The [repository guide](../skills/interop-pro-kit/references/governance-customization/repository.md#navigate-by-tag) covers topic navigation. [Administration](../skills/interop-pro-kit/references/governance-customization/administration.md#categorize-and-manage-rule-tags) covers recommendations, assignment and shared tag changes.

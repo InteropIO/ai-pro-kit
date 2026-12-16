@@ -4,35 +4,27 @@ Help builders follow the organization's interoperability contract and owners mai
 
 ## Choose the task
 
-| Need | Read next | Outcome |
-| --- | --- | --- |
-| Explain the Interop Governance Repository | [Repository guide](repository.md) | Explain its purpose alongside documentation and the Hub without connecting. |
-| Understand the API, connect, read or export records | [Repository guide](repository.md) | Discover the live API and use direct HTTP. |
-| Explore a topic or filter rules | [Navigate by tag](repository.md#navigate-by-tag) | Focus on relevant rules while keeping scope and Mandatory status separate. |
-| Build, customize, diagnose or validate applications and platforms | [Application contract](application-contract.md) | Establish organization definitions before decisions and reuse them during validation. |
-| Define strategy, answer cross-record questions, recommend designations, categorize rules or manage records | [Administration](administration.md) | Assess effects, suggest tags and verify authorized changes. |
+Read only the sections needed for the decision. For any server-specific work, follow [API discovery](repository.md#discover-the-current-api) before calls or claims.
 
-## Establish meaning before implementation
-
-Derive applicable definitions from the business task, project context, and current records. Ask for the target URL and authentication when needed unless already supplied for this task. Avoid asking users to choose mechanisms their organization has defined.
-
-Missing access leaves the contract unknown. Name blocked decisions and continue independent work. Label suggested conventions as proposals until adopted.
+| Need | Read next |
+| --- | --- |
+| Explain the Interop Governance Repository or compare sources | [Purpose](repository.md#purpose). For the kit's rule policy alone, use the section below. Neither needs a connection. |
+| Explain this server's API or filters | Stop after discovery if the supporting operations answer the question. |
+| Connect, read, export or filter records | [Authenticate and verify](repository.md#authenticate-and-verify), then the relevant reads, including [tag navigation](repository.md#navigate-by-tag) for topic searches. |
+| Build, customize, diagnose or validate an app or platform | [Application contract](application-contract.md) before choosing schemas, exchange patterns, context or exposed actions. |
+| Review policy, propose a strategy or manage records | [Administration](administration.md). For specific advice, jump to [designations](administration.md#recommend-a-designation) or [rule tags](administration.md#categorize-and-manage-rule-tags). |
 
 ## Handle departures from rules
 
-Check each applicable [rule and its saved designation](repository.md#rules), including conditions and exceptions. Follow both kinds by default.
+Follow both kinds by default. Check each [saved designation](repository.md#rules), scope, trigger and explicit exception. An applicable exception needs no bypass. Never infer precedence from scope, order or recency.
 
-- **Mandatory** — Stop before taking or recommending a conflicting action, even if the user seems unaware or asks to skip checks. Name the rule and explain in plain language what conflicts, why the organization requires it and what could go wrong. Say when the rationale is unknown. Offer a concrete compliant option or a bypass with the user's explanation. Wait for their choice. Follow the compliant option if chosen. Proceed with a bypass only when the user explicitly chooses it and explains why for each affected Mandatory rule. Silence, “just do it,” or an agent-supplied reason cannot authorize it.
-- **Guideline** — Give a brief, friendly warning about the tradeoff and recommend following it. Proceed with a conflicting request without requiring confirmation or a reason.
+- **Mandatory** — Stop before recommending or taking a conflicting action, even if the user seems unaware or asks to skip checks. Name the rule and explain the conflict and the organization's stated reason in plain language. If the records give no reason, say so and describe likely risks as your assessment. Offer a concrete compliant option or a bypass with the user's explanation. Wait for their choice. A bypass requires the user's explicit decision and reason for each affected Mandatory rule. Silence, “just do it” or an agent-supplied reason cannot authorize it.
+- **Guideline** — Recommend following it and give a brief, friendly warning about the tradeoff. Allow the requested departure without confirmation or justification.
 
-A bypass covers only the stated departure. It leaves shared records unchanged and must remain visible as a deviation during validation.
+A bypass covers only the stated departure. It leaves shared records unchanged and remains a deviation during validation.
 
-## Cooperate with the other sources
+## Bring in other sources when needed
 
-For every instance task, start with [API discovery](repository.md#discover-the-current-api). Read [Engineering](../engineering/index.md) for platform mechanisms and [AI Integration](../ai-integration/index.md) for AI experiences. Both require fresh product documentation, including for APIs quoted in rules.
+For product mechanisms, including code quoted in records, use [Engineering](../engineering/index.md) or [AI Integration](../ai-integration/index.md) for AI experiences. Both require fresh official documentation. Consult the [Experience Hub](../experience-hub.md) when production lessons can affect a practical choice or check. Surface conflicts with organization definitions or documented capabilities.
 
-Consult the [Experience Hub](../experience-hub.md) when production lessons can inform choices or checks. Surface conflicts with organization records and documented capabilities.
-
-## Current availability
-
-Use a running instance. Setup, deployment, user/role administration, general configuration storage, automatic application validation, and runtime enforcement remain outside scope. Separate observed results from incomplete checks.
+This module covers running instances. Setup, deployment, user/role administration, general configuration storage, automatic application validation and runtime enforcement remain outside scope.

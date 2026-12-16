@@ -52,7 +52,7 @@ Engineering and AI Integration use Markdown-only indexes and prohibit HTML docum
 | Packaged Hub and Governance Repository guidance | Explain Hub operations, repository purpose and the kit's rule policy offline. |
 | Organization's current Governance Repository | Read the server's live Swagger definition before direct HTTP calls. Retrieve current records before decisions and validation. |
 
-Fetch Hub lessons when experience can affect practical choices. Obtain repository target/authentication from the user when interaction is needed; current-task details suffice. Follow Governance & Customization's distinction between Mandatory rules and guidelines. Code inside either still needs fresh product documentation.
+Fetch Hub lessons when experience can affect practical choices. Follow Governance & Customization for repository access and for handling Mandatory rules and guidelines. Code in records still needs fresh product documentation.
 
 Surface source conflicts. Verify tool availability and compatibility.
 

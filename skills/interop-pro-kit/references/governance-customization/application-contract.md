@@ -1,35 +1,27 @@
 # Apply the organization's application contract
 
-Use this workflow before choosing or changing shared schemas, exchange patterns, context selection, exposed actions, or organization customization. It also applies when diagnosing or validating an existing application. An app's current implementation is evidence of behavior, not proof of the approved contract.
+Use this workflow for app and platform design, customization, diagnosis and validation. Start with the business outcome, participants, target environment and project evidence. Retrieve decisions the organization has already made instead of asking the user to select an API.
 
-## Retrieve the contract
+## Establish the expected behavior
 
-Establish the business workflow, participants, target environment, and relevant project context. When instance access is needed, follow the [repository guide](repository.md) for Swagger discovery, identity verification, direct HTTP and record interpretation. A nontechnical user need not choose an API that their organization has already chosen; ask only about missing business intent or target/access information.
+After [verifying access](repository.md#authenticate-and-verify), use [tags](repository.md#navigate-by-tag) to focus initial reading when a topic is clear. Then [establish contract coverage](repository.md#establish-contract-coverage) for the workflow, including dependencies outside the tag matches.
 
-Use [tags](repository.md#navigate-by-tag) to focus initial reading and discover related workflows. Before making decisions or validating, retrieve global rules and the relevant full types and scoped rules **without a tag restriction**. Check untagged and differently tagged rules too. Use scope, conditions and exceptions to decide applicability. A missing tag cannot exempt an app from a Mandatory rule.
+Translate current records into decisions.
 
-Discover types through business vocabulary, descriptions and aliases. Verify coverage across operations and pages. If search is inconclusive, broaden the vocabulary or inspect type summaries.
+| Question | Evidence to inspect |
+| --- | --- |
+| What identifies the data? | Exact type, schema, required fields, identifiers, examples and business descriptions. A familiar name cannot establish a standard's exact shape. |
+| How does it travel? | Sharing entries, payload location, exchange mechanism, participants, triggers, companion data and expected responses. |
+| Which behavior or customization applies? | Relevant clauses and exceptions across global and scoped rules. Existing code shows what the app does, which may differ from the approved contract. |
 
-Follow concrete dependencies in rule bodies, schemas, descriptions, and sharing entries: companion data, matching identifiers, related types, or action requirements. Fetch the necessary definitions and applicable rules until the workflow's contract is supported. Avoid loading the entire corpus for a narrow app task. Resolve references through established sources; a reference is not permission to fetch arbitrary external destinations.
+Apply the [departure policy](index.md#handle-departures-from-rules) before committing to a conflicting design or change. A guideline cannot relax a Mandatory rule or schema constraint. For incompatible requirements, identify the clauses, unaffected decisions and business choice needed.
 
-## Turn records into decisions
+Keep task-local evidence of the instance, exact type names, rule IDs, timestamps when available, designations and clauses used. Include the scope and user's reason for each Mandatory bypass. Keep this evidence out of shared records and the public skill.
 
-Establish the relevant data meaning, required identifiers and fields, payload location, exchange mechanism, participants, triggers, expected responses, and customization constraints where specified. Read the schema itself, including examples and qualifications. A familiar standard-looking name does not establish the public standard's exact shape, and a field description may carry business meaning beyond structural validation.
+## Implement and validate
 
-Combine global and scoped rules with the type's schema and sharing metadata. Check scope, triggers and stated exceptions before classifying a departure. Apply the [departure procedure](index.md#handle-departures-from-rules) before committing to a design or change. A guideline cannot relax a Mandatory rule or a schema constraint. Surface incompatible clauses, including conflicts between Mandatory rules. Never resolve them by scope, order or recency. Explain the business decision needed if no compliant route exists.
+Use the [relevant product and experience sources](index.md#bring-in-other-sources-when-needed) for implementation and runtime checks. Surface unsupported mechanisms. Missing governance leaves the affected decision open. Name the gap and continue independent work without inventing defaults or changing shared policy to fit one app. Route requested policy changes to [administration](administration.md).
 
-Keep task-local evidence of the instance, exact type names, rule IDs, timestamps, each rule's designation, and the clauses used. Include the scope and user's reason for any Mandatory bypass. Keep this evidence out of shared records and the public skill. Audit fields establish neither formal approval nor semantic versioning.
+Check the same definitions used for implementation. Refresh records after relevant repository changes and identify drift before claiming current compliance. An audit can report an existing violation without asking for a bypass. Distinguish Mandatory violations, explained bypasses, guideline departures and incomplete checks.
 
-## Implement with the other sources
-
-Use [Engineering](../engineering/index.md) to retrieve fresh official documentation for product mechanisms and implement the selected contract. Use [AI Integration](../ai-integration/index.md) when data, context, or actions enter an AI experience. A rule's API spelling or embedded code does not establish support or bypass documentation retrieval.
-
-Consult the [Experience Hub](../experience-hub.md) when practical experience can change the approach or checks. Keep its lessons distinct from the organization's requirements and current product support. If an organization rule requires an unsupported mechanism, surface that incompatibility; do not silently replace the rule or present an unsupported implementation as compliant.
-
-## Validate and handle gaps
-
-Check the same definitions used for implementation. Report existing violations during a review without requiring a bypass just to describe them. Distinguish Mandatory violations, explained bypasses, guideline departures and incomplete checks. A bypass never counts as compliance. Cite evidence for each finding, including schema checks, static review or runtime observations. Context delivery, subscriptions, invocation and interactions need runtime evidence.
-
-Refresh definitions on resumed work, changed environment, or relevant repository updates. Identify drift between the implementation's reference contract and the current one before claiming current compliance. Broader customization requirements can appear in rules, but a general configuration-artifact store is not established.
-
-If access or a definition is missing, continue independent UI/business work where possible and name the blocked contract decision. Do not treat unavailability as no governance, fill the gap with generic defaults, or change shared rules to accommodate one app. If the user wants a new strategy or a contract change, use [administration](administration.md), label proposals clearly, and distinguish proposing from persisting them.
+Cite the evidence for each finding. Schema checks and static review support structural findings. Delivery, subscription, invocation and interaction claims need runtime observations. State what remains unverified.
