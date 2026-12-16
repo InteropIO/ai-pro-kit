@@ -5,7 +5,7 @@ description: >-
   io.Connect Browser, io.Manager, io.Insights, io.Intelligence, io.Bridge,
   io.Connect Application Adapters, Interop Experience Hub (Experience Center),
   Interop Governance Repository (including rule tagging and filtering),
-  and apps in this ecosystem. Activate for questions,
+  Interop Kit Config, and apps in this ecosystem. Activate for questions,
   explanations, research, architecture, development, configuration,
   customization, governance, troubleshooting, validation, and maintenance.
   Also use for cross-application context sharing, channels, intents, and
@@ -18,11 +18,15 @@ description: >-
 
 # Interop Pro Kit
 
-Understand, build, configure, govern, and maintain interoperability environments through three cooperating modules.
+## Start the session
+
+On **first use in every session**, including a simple question, follow [session onboarding](references/session.md). Ask for the organization's **Interop Kit Config** Markdown file unless supplied for this session. Explicitly confirm all previously known services before access, especially for global installations. Never display credentials.
+
+Reuse the session's choices across modules. Revisit onboarding only for new or changed details. Continue independent work while awaiting input. For config-only questions, stop at the session guide.
 
 ## Choose the next module
 
-This table suffices for a brief kit overview. Otherwise, read the relevant module before consulting sources or answering.
+For a brief overview, this table suffices. Otherwise read the relevant module first.
 
 | Current need | Start here | Bring in another module when… |
 | --- | --- | --- |
@@ -34,9 +38,7 @@ Before choosing or changing interoperability schemas, exchange patterns, or expo
 
 ## Read incrementally
 
-Use request, conversation, and project context. For unbranded interoperability work, establish the platform without assuming io.Connect. Ask only for information affecting the next decision.
-
-Follow relevant links without loading every resource. Reuse guidance already read; stop when the decision is supported. Conceptual questions do not require platform setup or organization onboarding.
+Use request, conversation and project context. Establish the platform without assuming io.Connect. Follow only relevant links and stop when the decision is supported. Conceptual questions need no platform setup.
 
 ## Use the right sources
 
@@ -52,12 +54,10 @@ Engineering and AI Integration use Markdown-only indexes and prohibit HTML docum
 | Packaged Hub and Governance Repository guidance | Explain Hub operations, repository purpose and the kit's rule policy offline. |
 | Organization's current Governance Repository | Read the server's live Swagger definition before direct HTTP calls. Retrieve current records before decisions and validation. |
 
-Fetch Hub lessons when experience can affect practical choices. Follow Governance & Customization for repository access and for handling Mandatory rules and guidelines. Code in records still needs fresh product documentation.
-
-Surface source conflicts. Verify tool availability and compatibility.
+Fetch Hub lessons when experience can affect practical choices. Follow Governance & Customization for Mandatory rules and guidelines. Code in records still needs fresh product documentation. Surface source conflicts.
 
 ## Match claims to evidence
 
-The package supplies documentation discovery, Hub access guidance, governance workflows, and AI template/integration workflows. Repository setup, platform connections, runtime automation, and automatic conformance enforcement remain unavailable. A named capability does not prove a reachable service.
+Verify tool availability and compatibility. Configuration cannot establish reachability. Repository setup, platform connections, runtime automation and automatic conformance enforcement remain unavailable.
 
 Continue independently supported work when evidence or environments are unavailable. Identify assumptions and incomplete checks; generated code alone does not demonstrate launch or interoperability. Report observations separately from expectations.

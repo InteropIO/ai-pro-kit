@@ -86,6 +86,14 @@ The **kit** is the overall combination of agent guidance, cooperating modules, t
 
 The **public skill** is the guidance an end user's AI agent loads to work with that kit. It tells the agent how to understand the task, discover the relevant environment and rules, consult the right sources, use supported tools, and verify what it builds. It can include supporting scripts for repeatable operations.
 
+### First use and session context
+
+Organizations prepare an **Interop Kit Config** Markdown file and distribute it privately to authorized users. The [example](example-config.md) illustrates optional project context and a section per service. Pilot users can supply a Basic username and password directly in the file. Browser sign-in stays with the provider.
+
+On first use each session, the agent [asks for the file](skills/interop-pro-kit/references/session.md) or explicitly confirms previously known service destinations before access. This matters when one globally installed skill serves several projects. The agent reuses the session choice across modules, requests only relevant missing details and revisits changed targets. It can answer independent questions while waiting.
+
+### Sources and access
+
 The skill connects resources that have their own ownership and lifecycle. Official documentation remains maintained as documentation. The Experience Hub maintains interop.io's distilled production knowledge. Each organization maintains its Governance Repository. Tools, packages, and templates provide the supported execution mechanisms.
 
 Publishing the skill does not make the Hub's restricted content or an organization's repository public. Access to those resources remains separate from access to the skill. Hub discovery uses Markdown fetches through an index. Production authentication and deployment remain to be specified. Agents use the user-established Governance Repository server's Swagger documentation and call its HTTP endpoints directly with authorized access.
@@ -165,7 +173,7 @@ The [repository guide](skills/interop-pro-kit/references/governance-customizatio
 
 Two JavaScript npm packages, one for the backend and one for the frontend, are used to create an instance. An administration UI supports managing its contents. Package names, installation/startup, deployment and storage contracts, suggested defaults, and setup CLI support remain future kit work.
 
-Agents obtain the target URL and required authentication from the user. Details supplied for the current task suffice. Before calling the server, read its live Swagger definition and derive authentication, identity verification, operations and record formats from it. Use direct HTTP for discovery, reads, exports and authorized changes. No repository client ships with the kit.
+Use the server URL and authentication established for the session. Before calling the server, read its live Swagger definition and derive authentication, identity verification, operations and record formats from it. Use direct HTTP for discovery, reads, exports and authorized changes. No repository client ships with the kit.
 
 #### The kit's two roles
 

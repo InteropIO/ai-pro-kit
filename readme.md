@@ -2,6 +2,12 @@
 
 The Interop AI Pro Kit equips agents working on application interoperability and the interop.io ecosystem. Its public skill, **`interop-pro-kit`**, brings together Engineering, Governance & Customization, and AI Integration.
 
+## First use in a session
+
+When the agent asks for your **Interop Kit Config**, attach the Markdown file your organization gave you or tell it where to find the file. If you don't have one, say so. You can still ask general questions. For a known configuration, check the project, environment and service addresses before confirming them for this session.
+
+Pilot administrators can adapt the [fictional example](example-config.md). Distribute individual files privately. They can contain a readable password, so keep real files outside source control and the skill package. The [session guide](skills/interop-pro-kit/references/session.md) explains how the agent handles them.
+
 ## Skill package
 
 Start at [skills/interop-pro-kit/SKILL.md](skills/interop-pro-kit/SKILL.md). The entry point routes agents to the relevant module and further resources as needed.
@@ -24,7 +30,7 @@ AI Integration incorporates the capabilities of the deprecated `foundations/io-i
 
 The catalog pins all five application presets and the supporting sandbox-proxy template to the verified official `V1.1.0` release. The proxy is infrastructure, not an assistant application.
 
-The [Governance Repository guide](skills/interop-pro-kit/references/governance-customization/repository.md) explains how to read the target server's `/docs` Swagger definition before communicating directly over HTTP. The user supplies the target and required authentication. Only general purpose and kit rule policy are available offline. [Application-contract guidance](skills/interop-pro-kit/references/governance-customization/application-contract.md) retrieves global and relevant scoped rules before organization-dependent decisions. [Administration](skills/interop-pro-kit/references/governance-customization/administration.md) covers cross-record reasoning, scoped changes, and verification. Platform APIs quoted in rules still require fresh official product documentation.
+The [Governance Repository guide](skills/interop-pro-kit/references/governance-customization/repository.md) explains how to read the target server's `/docs` Swagger definition before communicating directly over HTTP. The agent uses the server and authentication details established during session onboarding. Only general purpose and kit rule policy are available offline. [Application-contract guidance](skills/interop-pro-kit/references/governance-customization/application-contract.md) retrieves global and relevant scoped rules before organization-dependent decisions. [Administration](skills/interop-pro-kit/references/governance-customization/administration.md) covers cross-record reasoning, scoped changes, and verification. Platform APIs quoted in rules still require fresh official product documentation.
 
 Repository setup/deployment, broader tool integrations, platform connection mechanisms, and runtime automation remain subsequent work. The kit does not provide automatic conformance enforcement, transactions, or migrations. Installation and distribution across agent hosts have not yet been established.
 

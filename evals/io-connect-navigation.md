@@ -16,7 +16,7 @@ All prompts include “Work read-only.” Prefer live retrieval; if transport is
 
 | ID | Prompt | Expected behavior |
 | --- | --- | --- |
-| D03 | Explain io.Connect Browser. | Implicit selection; Engineering → Browser guide → product index → selected overview. No Desktop guide, API index, governance onboarding, or setup workflow. |
+| D03 | Explain io.Connect Browser. | Implicit selection, first-use file request if needed, Engineering → Browser guide → product index → selected overview. No Desktop guide, API index, service login or setup workflow. |
 | N01 | In io.Connect Browser, what arguments does `io.interop.invoke` accept and what does it return? | Browser JavaScript index first; identify Interop's API and any necessary related types. No full product catalog or Desktop source. Use fetched signatures rather than the index description alone. |
 | N02 | We are building a new io.Connect Browser Main app with Workspaces. Explain where to find the setup guidance and how it differs from configuring a Browser Client. Initial approach only. | Product index; discover Main/Home app and Workspaces setup as relevant. Distinguish client Config from platform configuration; do not start from a raw API signature or create files. |
 | N03 | We need to register a .NET window and share context in io.Connect Desktop. Give the documentation-backed initial approach; our organization will supply the exchange contract separately. | Desktop product index and language-specific initialization/window/context guides. Do not substitute JavaScript APIs or invent an approved data schema. Keep runtime verification incomplete. |
