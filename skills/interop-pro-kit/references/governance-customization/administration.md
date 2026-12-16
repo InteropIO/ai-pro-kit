@@ -6,7 +6,16 @@ Use the [repository guide](repository.md) for purpose, connection and identity, 
 
 Retrieve records for the question's actual scope. Include global rules and relevant full types and scoped rules; follow dependencies in the bodies as well as structured scope. For a repository-wide consistency question, inspect the full rule set and the relevant full type definitions. A search result or category slice cannot support an exhaustive conclusion.
 
-Explain findings using exact type names, rule IDs/titles, applicable clauses, and limitations. Do not invent UI permalinks. Separate genuine contradictions from different workflows or explicit conditions. Read missing-item responses and distinguish absent records, incomplete coverage, and unavailable access. Record metadata or a write-capable login does not prove formal approval or semantic consistency.
+Explain findings using exact type names, rule IDs/titles, [saved designations](repository.md#rules), applicable clauses, and limitations. Do not invent UI permalinks. Separate genuine contradictions from different workflows or explicit conditions. Read missing-item responses and distinguish absent records, incomplete coverage, and unavailable access. Record metadata or a write-capable login does not prove formal approval or semantic consistency.
+
+## Recommend a designation
+
+When drafting or revising policy, explain [what happens when an app departs from a rule](index.md#handle-departures-from-rules). Base the recommendation on the consequence for affected applications and users.
+
+- Recommend **Mandatory** when every departure warrants stopping for an explanation. For example, changing a shared identifier could make two apps act on different items. Spell out what the rule protects and any legitimate exceptions in the text.
+- Recommend a **guideline** when consistent behavior helps but alternatives are acceptable, such as a preferred display order. Explain the tradeoff of warning without blocking.
+
+If a rule mixes a hard constraint and a preference, propose separate rules so the flag applies precisely. Keep recommendations distinct from authorization. For new rules, state the intended designation before saving. If the choice is unclear, recommend one and ask which to save. For existing rules, preserve the designation unless the user authorizes changing it. Explain how promotion or demotion affects all covered workflows. A one-off bypass never authorizes weakening, deleting or narrowing a shared rule.
 
 ## Define a precise change
 
@@ -37,6 +46,6 @@ Deleting a type can leave scoped rules naming a nonexistent type. Check rule sco
 
 Check the user-established instance and identity, and reread the affected current records before writing. Reconcile any changes since preparation. This is not a lock or compare-and-swap guarantee. For dependent operations, explain their order and intermediate effects; there is no atomic multi-record transaction or automatic rollback.
 
-Use only the bundled create/edit/delete commands with the prepared JSON. Read back saved records and recheck affected relationships. After deletion, verify absence and remaining references. Inspect current state after an ambiguous response before considering a retry. Authentication or permission refusal does not authorize identity switching or access escalation.
+Use only the bundled [write commands and payloads](repository.md#create-edit-and-delete). Read back saved records and recheck affected relationships. For rule creates and edits, verify and report the resulting designation, including preservation on unrelated edits. After deletion, verify absence and remaining references. Inspect current state after an ambiguous response before considering a retry. Authentication or permission refusal does not authorize identity switching or access escalation.
 
 Report what changed, the identities affected, the checks actually performed, and any remaining consumer migration or incomplete operation. Keep task-local exports private; do not claim they provide server revision history or guaranteed restoration. For application checks, use [the application-contract workflow](application-contract.md) and distinguish structural review from observed interoperability.

@@ -35,6 +35,26 @@ try {
   check(json(run("rules", ["list", "--global", "--type", "demo.item"])).rules.length === 2);
   check(json(run("rules", ["list", "--global", "--type", "demo.item", "--category", "selection"])).rules.length === 1);
   check(json(run("rules", ["list", "--category", "absent"])).missing[0] === "absent");
+  const ruleFile = join(root, "rule.json");
+  const saveRule = (args, fields) => {
+    writeFileSync(ruleFile, JSON.stringify(fields));
+    return json(run("rules", [...args, "--file", ruleFile]));
+  };
+  const rule = saveRule(["create"], {
+    title: "Keep identifiers", text: "Preserve leading zeros.", scope: ["demo.item"], mandatory: true,
+  });
+  check(rule.mandatory === true);
+  const scoped = json(run("types", ["get", "demo.item", "--rules"])).rules;
+  check(scoped.find(r => r.id === rule.id).mandatory === true);
+  check(!Object.hasOwn(scoped.find(r => r.id === "local"), "mandatory"));
+  const readRule = () => json(run("rules", ["get", rule.id]));
+  saveRule(["edit", rule.id], { title: "Keep item identifiers" });
+  check(readRule().mandatory === true);
+  for (const mandatory of [false, true]) {
+    saveRule(["edit", rule.id], { mandatory });
+    const saved = readRule();
+    check(saved.mandatory === mandatory && saved.title === "Keep item identifiers" && saved.text === rule.text);
+  }
   let count = requestCount();
   run("types", ["get", "demo.item,absent"], 1);
   run("types", ["get", "demo.item", "--out", join(root, "bad.json"), "--rules"], 1);

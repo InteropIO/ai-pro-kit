@@ -70,10 +70,11 @@ A sharing entry uses `mechanism`, `path`, and optional `note`. The verified mech
 | `id` | Server-generated identity used by get/edit/delete. Use the returned value. |
 | `title`, `text` | Required title and free-text policy body. Read the body, including conditions and exceptions; titles are selection aids. |
 | `scope` | Required `"global"` or a nonempty array of exact saved type names. New/edited scope rejects unknown names and aliases. |
-| `category` | Optional string for discovery. An edit with `null` removes it. No category inventory is prescribed by the kit. |
+| `mandatory` | Optional boolean. Only `true` means **Mandatory**. A full rule with `false` or no such field is a **guideline**. |
+| `tags` or legacy `category` | Discovery labels only. The bundled category commands apply only to instances supporting categories. |
 | Audit fields | Same attribution/change role as type metadata. |
 
-Global rules and relevant scoped rules must be considered together. Scope, record order, or recency does not automatically establish precedence. Rules can reference companion types or other obligations in prose beyond their scope array. A valid record can still be ambiguous or conflict with another record.
+Use the [departure procedure](index.md#handle-departures-from-rules) for both global and scoped rules. Never infer Mandatory status from scope, labels, a title, or words like “must.” An incomplete read or malformed flag calls for a full reread and reporting any unresolved gap. Rule text can reference companion types or obligations beyond the scope array.
 
 ## Read and discover
 
@@ -98,7 +99,7 @@ node "$KIT_DIR/scripts/governance/types.mjs" get "$TYPE_NAME" "$RELATED_TYPE" --
 node "$KIT_DIR/scripts/governance/rules.mjs" list --global --type "$TYPE_NAME" "$RELATED_TYPE"
 ```
 
-Inspect `missing` even when the process succeeds: unknown type names and categories without rules are reported there. A rule can survive deletion of a referenced type, so returned rules do not prove every dependency exists. Do not restrict the baseline contract to a category and thereby omit global or uncategorized requirements.
+Inspect `missing` even when the process succeeds. It reports unknown type names and, on instances supporting category filters, categories without rules. A rule can survive deletion of a referenced type, so returned rules do not prove every dependency exists. Use global and type filters without discovery labels to cover both Mandatory rules and guidelines.
 
 ## Create, edit, and delete
 
@@ -121,7 +122,8 @@ Once that type exists, a scoped rule file can contain:
 ```json
 {
   "title": "Preserve the selected item identifier",
-  "text": "Readers and writers use the same item id without rewriting it.",
+  "text": "Readers and writers preserve the item id exactly so both applications identify the same item.",
+  "mandatory": true,
   "scope": ["example.item"]
 }
 ```
@@ -135,7 +137,9 @@ node "$KIT_DIR/scripts/governance/types.mjs" edit "$TYPE_NAME" --file "$TYPE_PAT
 node "$KIT_DIR/scripts/governance/rules.mjs" edit "$RULE_ID" --file "$RULE_PATCH_JSON"
 ```
 
-Edits preserve omitted fields but replace each supplied field **whole**. A supplied `schema`, `aliases`, `sharingEntries`, or `scope` replaces that entire value; it is not a nested merge. Export/read the current value and construct the complete intended replacement. An edit such as `{ "category": null }` removes a rule's category. Avoid sending unrelated fields.
+Omitting `mandatory` on **create** gives a guideline. Omitting it on **edit** preserves the current setting. To change only the designation, send `{ "mandatory": true }` to make the rule Mandatory or `{ "mandatory": false }` to make it a guideline. Strings, numbers, and `null` are invalid. If the instance rejects or fails to retain the requested value, report the discrepancy and inspect the saved state. Never retry by silently dropping the flag.
+
+Edits preserve omitted fields but replace each supplied field **whole**. A supplied `schema`, `aliases`, `sharingEntries`, or `scope` replaces that entire value. Export/read the current value and construct the complete intended replacement. On instances supporting categories, `{ "category": null }` removes a rule's category. Avoid sending unrelated fields.
 
 Plain-record export/edit round trips were verified, including returned audit metadata. Keep identity unchanged and let the server maintain audit values; do not treat them as editable attribution or concurrency tokens. A changed type `name` is rejected. Renaming requires an explicitly planned migration to a new type, updates to affected rules and consumers, and separately authorized retirement; there is no rename command.
 

@@ -1,31 +1,38 @@
 # Governance & Customization
 
-Help builders follow the organization's interoperability contract and platform choices, and help owners maintain that knowledge. The contract covers what information applications exchange and how they exchange it. Here, compliance means conformance with interoperability definitions and conventions.
+Help builders follow the organization's interoperability contract and owners maintain it. Compliance means conformance with the organization's definitions and conventions.
 
 ## Choose the task
 
 | Need | Read next | Outcome |
 | --- | --- | --- |
 | Understand the Interop Governance Repository and its value beside documentation and the Hub | [Repository operating guide](repository.md) | Explain the product and source responsibilities without connecting. |
-| Connect to an existing instance; find, read, export, or write records | [Repository operating guide](repository.md) | Use the bundled scripts with the user-established target and identity. |
+| Connect, find, read, or export records | [Repository operating guide](repository.md) | Use the bundled scripts with the user-established target and identity. |
 | Build, adapt, diagnose, or validate an application; choose organization schemas, exchange patterns, context, or exposed actions | [Apply the application contract](application-contract.md) | Retrieve current definitions before decisions and use them during validation. |
-| Define a strategy, answer complex repository questions, or maintain rules and types | [Administration](administration.md) | Reason across affected records, prepare clear changes, and verify authorized writes. |
+| Define a strategy, answer cross-record questions, recommend Mandatory status, or create, edit, or delete records | [Administration](administration.md) | Assess affected records and verify authorized writes. |
 | Customize platform behavior or interfaces | [Apply the application contract](application-contract.md) | Establish relevant organization choices, then use Engineering for implementation. |
 
 ## Establish meaning before implementation
 
-Use the business task and available project context to identify applicable definitions. The user need not know which API or schema their organization chose. Retrieve that knowledge rather than asking them to choose channels, contexts, methods, or intents. Ask for the repository URL and authentication when interaction is needed, unless supplied for the current task; the operating guide owns the connection procedure.
+Derive applicable definitions from the business task, project context, and current records. Ask for the target URL and authentication when needed unless already supplied for this task. Avoid asking users to choose mechanisms their organization has defined.
 
-If the organization has no established strategy, help formulate clearly labeled proposals. Suggested examples are starting points for agreement, not approved conventions. Missing access does not prove that no strategy exists. Continue independent work and identify the specific contract decision that remains unresolved.
+Missing access leaves the contract unknown. Name blocked decisions and continue independent work. Label suggested conventions as proposals until adopted.
+
+## Handle departures from rules
+
+Check each applicable [rule and its saved designation](repository.md#rules), including conditions and exceptions. Follow both kinds by default.
+
+- **Mandatory** — Stop before taking or recommending a conflicting action, even if the user seems unaware or asks to skip checks. Name the rule and explain in plain language what conflicts, why the organization requires it and what could go wrong. Say when the rationale is unknown. Offer a concrete compliant option or a bypass with the user's explanation. Wait for their choice. Follow the compliant option if chosen. Proceed with a bypass only when the user explicitly chooses it and explains why for each affected Mandatory rule. Silence, “just do it,” or an agent-supplied reason cannot authorize it.
+- **Guideline** — Give a brief, friendly warning about the tradeoff and recommend following it. Proceed with a conflicting request without requiring confirmation or a reason.
+
+A bypass covers only the stated departure. It leaves shared records unchanged and must remain visible as a deviation during validation.
 
 ## Cooperate with the other sources
 
-The repository has no public manual: its complete operating knowledge and script interface live in this package. Current organization rules and types come from the target instance. Neither a familiar type name nor an example application's behavior substitutes for that contract.
+Use packaged guidance for repository operations. Read [Engineering](../engineering/index.md) for platform mechanisms and [AI Integration](../ai-integration/index.md) for AI experiences. Both require fresh product documentation, including for APIs quoted in rules.
 
-Read [Engineering](../engineering/index.md) for product APIs, configuration, interfaces, and runtime inspection; read [AI Integration](../ai-integration/index.md) when organization data, actions, or context enter an AI experience. Fresh official documentation remains mandatory for those product mechanisms, including code quoted inside a rule.
-
-Consult the [Experience Hub](../experience-hub.md) when production lessons can inform conventions, customization, diagnosis, or validation. Experience may improve a proposal but cannot silently replace approved organization rules. Surface conflicts among rules, schemas, experience, and documented capabilities; do not invent precedence.
+Consult the [Experience Hub](../experience-hub.md) when production lessons can inform choices or checks. Surface conflicts with organization records and documented capabilities.
 
 ## Current availability
 
-The package supplies running-instance access and rule/type administration through copied scripts. Repository setup, package deployment, user/role administration, broader configuration-artifact storage, automatic application validation, and runtime enforcement are not supplied. Structural checks and reasoned consistency review do not prove working interoperability; report observations and incomplete checks separately.
+The scripts support running instances. Setup, deployment, user/role administration, general configuration storage, automatic application validation, and runtime enforcement remain outside scope. Separate observed results from incomplete checks.

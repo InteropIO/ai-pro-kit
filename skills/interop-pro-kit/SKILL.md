@@ -51,7 +51,7 @@ Engineering and AI Integration route to one Markdown-only, index-driven document
 | Packaged Hub and Governance Repository guidance | Own complete operating knowledge for these otherwise undocumented sources, including verified repository records and the copied script interface. No external manual is required. |
 | Organization's current Governance Repository | Supplies the local contract; retrieve relevant records before decisions and validation. |
 
-Fetch Hub lessons when experience can affect practical choices. Obtain repository target/authentication from the user when interaction is needed; current-task details suffice. Rules establish local requirements, not product API support—even code inside a rule still needs fresh documentation.
+Fetch Hub lessons when experience can affect practical choices. Obtain repository target/authentication from the user when interaction is needed; current-task details suffice. Follow Governance & Customization's distinction between Mandatory rules and guidelines. Code inside either still needs fresh product documentation.
 
 Surface source conflicts. Prefer supported CLIs and deterministic scripts; verify availability and compatibility.
 

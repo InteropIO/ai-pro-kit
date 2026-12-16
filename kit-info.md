@@ -155,6 +155,8 @@ Official documentation establishes supported product mechanisms and the Experien
 
 A running instance holds free-text rules and type definitions. Rules express behavior, scope, conditions, and constraints. Types express shared data meaning and structure, with descriptions, aliases, JSON Schema, and supported sharing metadata. Rules may address methods, contexts, channels, intents, application behavior, preferences, and customization; these are possible subjects, not a mandatory category taxonomy or a promise of structured fields for every mechanism.
 
+The agent follows the [rule departure procedure](skills/interop-pro-kit/references/governance-customization/index.md#handle-departures-from-rules). A conflict with a Mandatory rule stops the affected work until the user chooses compliance or explains a specific bypass. Unmarked rules are guidelines. The agent recommends following them and warns about departures without requiring justification. Owners can ask for advice on which designation fits a rule. A bypass leaves the saved policy unchanged.
+
 The repository has no public manual. Complete operating knowledge, the verified record vocabulary, and the supplied script interface therefore live in the [repository guide](skills/interop-pro-kit/references/governance-customization/repository.md). Current organization records stay external. This is a narrow exception to the prohibition on bundling product contracts: it does not establish io.Connect or io.Intelligence APIs, compatibility, or runtime behavior. Product claims and code inside rules still require fresh official documentation.
 
 #### Product deliverables and current access
