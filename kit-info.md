@@ -92,6 +92,12 @@ Organizations prepare an **Interop Kit Config** Markdown file and distribute it 
 
 On first use each session, the agent [asks for the file](skills/interop-pro-kit/references/session.md) or explicitly confirms previously known service destinations before access. This matters when one globally installed skill serves several projects. The agent reuses the session choice across modules, requests only relevant missing details and revisits changed targets. It can answer independent questions while waiting.
 
+### Platform definitions
+
+The organization can describe its platforms in free text in the Interop Kit Config (Pro Config), in the Governance Repository, or in both. The [repository convention](skills/interop-pro-kit/references/governance-customization/repository.md#identify-platform-definitions) identifies a Mandatory rule whose only tag is `Platform Definition`. Its body describes the environments and their configurations. This convention requires no special rule title or structured configuration format.
+
+The agent reads platform details at startup and checks a connected repository before environment-dependent decisions. It [matches definitions to the target](skills/interop-pro-kit/references/session.md#establish-the-platform), communicates relevant products, versions, services and constraints, and uses them throughout development, deployment planning and validation. A Mandatory rule establishes the organization's requirements. Disagreement about what is installed needs clarification. Actual availability requires runtime evidence.
+
 ### Sources and access
 
 The skill connects resources that have their own ownership and lifecycle. Official documentation remains maintained as documentation. The Experience Hub maintains interop.io's distilled production knowledge. Each organization maintains its Governance Repository. Tools, packages, and templates provide the supported execution mechanisms.
@@ -199,9 +205,15 @@ Engineering must carry knowledge through to observable behavior in the target en
 6. **Inspect and debug.** Observe interactions with other applications: whether the expected context arrives, actions invoke the appropriate capabilities, and the application responds correctly.
 7. **Validate and iterate.** Check the result against the relevant repository definitions and rules, address issues, and repeat the necessary parts of the loop.
 
-This is the intended capability, rather than a specification of an existing automation interface. The mechanisms for platform discovery, registration, launch, inspection, and validation still need to be identified and implemented.
+The kit can identify declared environments and install local Desktop definitions. Live platform detection, io.Manager uploads and built-in launch, inspection and validation automation remain future work.
 
 The skill must distinguish an observed result from an unverified expectation. Generated code alone does not demonstrate that the application launches in the platform or interoperates correctly. Validation needs both the relevant definitions and evidence appropriate to the behavior being checked.
+
+### Deploy an app to io.Connect
+
+For an io.Connect application, “deploy to my system” means making the app available in the user's io.Connect environment. Server hosting supplies the web app's address and is a separate task. An organization can specify the exact Desktop environment and region key and enabled app stores in either source of platform definitions.
+
+[Local Desktop registration](skills/interop-pro-kit/references/engineering/io-connect/registration.md) covers creating and checking a definition against fresh documentation and placing it in the selected Windows or macOS user's monitored folder. The [file helper](skills/interop-pro-kit/scripts/install-desktop-definition.mjs) previews the destination, guards against collisions and verifies the installed bytes. The agent checks visibility and launch through Desktop when the task and available tools permit. A per-user installation does not publish to other users. Browser and managed-only deployments cannot use this local route.
 
 ## AI Integration
 
@@ -269,9 +281,9 @@ The kit's usefulness depends on those connections staying aligned as products, t
 The following implementation decisions remain open:
 
 - **Skill structure and initial scope:** module layout, reuse of the existing AI Dev Kit, initial supported tasks, platforms, product versions, and agent hosts.
-- **Resource discovery and access:** production Hub authentication/deployment and broader environment discovery. Documentation entry points, Hub Markdown discovery, and user-established Governance Repository connections are supplied; instance access and production deployment remain the owner's responsibility.
+- **Resource discovery and access:** production Hub authentication/deployment and environment discovery beyond declared platform definitions. Documentation entry points, Hub Markdown discovery, and user-established Governance Repository connections are supplied; instance access and production deployment remain the owner's responsibility.
 - **Tool inventory:** available official CLI commands, scripts, templates, organization-template discovery, and the operations each supports.
-- **Runtime workflow:** how the agent discovers or starts a platform, registers and launches applications, inspects behavior, and manages the development environment.
+- **Runtime workflow:** how the agent discovers or starts a platform, registers apps beyond local Desktop stores, launches applications, inspects behavior, and manages the development environment.
 - **Governance implementation:** repository setup/deployment and package contracts, user/role administration, suggested defaults, and broader customization-artifact storage. Running-instance operations use the current server's Swagger definition.
 - **Validation:** supported rule types, automated checks, behavior that requires runtime observation, and how results and incomplete checks are reported.
 - **Unavailable resources:** how the agent proceeds when the Hub, a Governance Repository, or a runnable platform is unavailable, and which claims it can substantiate in that situation.

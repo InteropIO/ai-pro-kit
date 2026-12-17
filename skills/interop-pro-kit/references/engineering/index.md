@@ -6,7 +6,9 @@ For questions about the Interop Experience Hub, start with the [Hub guide](../ex
 
 ## Identify the work
 
-Use available context to identify the platform, application or platform responsibility, technology, workflow, and relevant versions. Ask only when an unresolved distinction changes the approach; do not assume io.Connect for unbranded interoperability work.
+For target-specific work, use the [session's platform definitions](../session.md#establish-the-platform) to identify the host, services, versions and deployment constraints before selecting guides. Check project evidence against that target. Ask only when an unresolved distinction changes the approach.
+
+In an io.Connect app project, “deploy to io.Connect” or “deploy to my system” means register the app so it appears in the user's platform. Follow [Desktop app registration](io-connect/registration.md) for definition creation and local delivery. Hosting the app on a server is a separate request. Clarify only if intent remains ambiguous.
 
 Read the guide for the responsibility being investigated before retrieving documentation:
 
@@ -37,4 +39,4 @@ Read [Governance & Customization](../governance-customization/index.md) before s
 
 ## Current availability
 
-Documentation discovery and guidance for fetching the local Hub's Markdown are supplied; actual Hub reachability depends on the host. Platform/service discovery, registration, deployment, launch, inspection, and validation automation remain unavailable. Report unavailable execution and unverified outcomes.
+Hub reachability depends on the host. Local definition installation covers Desktop only. io.Manager uploads and built-in runtime automation remain unavailable. Report unavailable execution and unverified outcomes.

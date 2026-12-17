@@ -48,6 +48,17 @@ For contract decisions, validation or cross-record review, go beyond search resu
 2. Retrieve global and applicable scoped rules **without a tag restriction**. Check what a type lookup includes. Global rules may require a separate call.
 3. Follow concrete dependencies in rule bodies, schemas and sharing entries, including companion types, matching identifiers and action requirements. Retrieve their definitions and applicable rules. Stop when the requested workflow is covered. For a repository-wide consistency review, inspect all rules and relevant full types.
 
+### Identify platform definitions
+
+Use the [tag lookup](#navigate-by-tag) across scopes for the exact saved name `Platform Definition`. If filtering is unavailable, inspect complete rule memberships locally. A tag match can include extra tags even with an **all** filter. Read each candidate's full record and require **both** conditions.
+
+- The [saved designation](#rules) is Mandatory.
+- The entire tag list consists of the single tag `Platform Definition`.
+
+Titles, body wording, similar labels and multi-tag matches cannot qualify a rule. Other rules still retain their ordinary policy effect. If a response omits designation or membership details through projection, retrieve them before classifying it.
+
+Read each qualifying rule's text for the environments it describes. Apply scope and exceptions, retain rule IDs and return relevant facts to the [session workflow](../session.md#establish-the-platform). Never select the first match by default. Report incomplete coverage separately from a completed lookup with no qualifying rule.
+
 ## Write and verify
 
 After [administration review](administration.md#authorize-the-change), recheck identity and reread affected records. Reconcile drift and use documented concurrency controls. Derive the smallest authorized request from the current operation's schema. Check required fields, read-only metadata, allowed values, omission versus clearing and replacement versus merge. Build complete replacement values from fresh records. Verify how omission affects Mandatory status separately for creates and edits.

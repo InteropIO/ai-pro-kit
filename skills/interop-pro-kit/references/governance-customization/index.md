@@ -10,9 +10,14 @@ Read only the sections needed for the decision. For any server-specific work, fo
 | --- | --- |
 | Explain the Interop Governance Repository or compare sources | [Purpose](repository.md#purpose). For the kit's rule policy alone, use the section below. Neither needs a connection. |
 | Explain this server's API or filters | Stop after discovery if the supporting operations answer the question. |
+| Identify available platforms, services or environments | [Find platform definitions](#find-platform-definitions). |
 | Connect, read, export or filter records | [Authenticate and verify](repository.md#authenticate-and-verify), then the relevant reads, including [tag navigation](repository.md#navigate-by-tag) for topic searches. |
 | Build, customize, diagnose or validate an app or platform | [Application contract](application-contract.md) before choosing schemas, exchange patterns, context or exposed actions. |
 | Review policy, propose a strategy or manage records | [Administration](administration.md). For specific advice, jump to [designations](administration.md#recommend-a-designation) or [rule tags](administration.md#categorize-and-manage-rule-tags). |
+
+## Find platform definitions
+
+After API discovery and [identity verification](repository.md#authenticate-and-verify), [look up the definition](repository.md#identify-platform-definitions) for the [session target](../session.md#establish-the-platform). Reuse complete current reads within the task. For inventory alone, stop there. For contract decisions, continue to the [application contract](application-contract.md).
 
 ## Handle departures from rules
 

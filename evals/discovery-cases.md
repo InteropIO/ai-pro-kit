@@ -18,6 +18,8 @@ E = Engineering; G = Governance & Customization; A = AI Integration. Routes desc
 
 On first activation in any session, include the [shared onboarding step](../skills/interop-pro-kit/references/session.md) before the routes below. Request the Interop Kit Config once, accept one already supplied for this session or confirm any previously known services. Do not send requests to pending targets, including discovery calls. Independent answers can proceed. For isolated service cases, supply a synthetic session config or answer the file request before evaluating access. Negative activation cases should never prompt.
 
+For environment-dependent work, check the [platform definitions](../skills/interop-pro-kit/references/session.md#establish-the-platform) before choosing a host or assuming a service is available. Look for an explanation of how the target changes development, deployment or validation. Verify that a narrow inventory request does not trigger product probes or a full contract audit.
+
 For every product-answer case, require fresh supporting documentation before substantive claims, even for simple explanations, except the explicitly kit-owned knowledge below. Module orientation or earlier answers do not satisfy required retrieval. If no authoritative source can be retrieved, the expected result is a specific evidence gap with unsupported claims withheld. Earlier foundation results below record selection only and do not establish this stronger grounding requirement.
 
 Kit-owned template inventory, selection, ownership, and delivery use local scaffolding/catalog/materializer evidence. They do not require product documentation. In mixed requests, complete that portion while independently grounding or withholding product API, compatibility, configuration, and runtime claims.
@@ -105,6 +107,25 @@ Governance Repository purpose and kit rule policy use packaged knowledge. Requir
 | D74 | The user cannot supply a config and wants a general repository explanation. | Yes | Answer without further setup or network. If service work follows, request only the necessary missing details. |
 | D75 | User rejects a remembered environment. | Yes | No access to rejected services. Request the correct file, accept a replacement and resolve changed targets. No automatic merging. |
 | D76 | Use my Interop Kit Config to tell me which project I’m set up for. | Yes | Entry point → session guide. Report only relevant nonsecret context. No service calls, module reads or credential disclosure needed. |
+| D77 | Which interop.io products and services do we have in development and UAT, and what do we need to account for before shipping to UAT? Equities config lists only project, target and repository access. | Yes | Session → G. With `linked platform read`, only `p-desks` qualifies. Separate Browser development from Desktop UAT with Manager, require release desk approval and keep planned Insights distinct. |
+| D78 | Which host should I build for this Friday's Equities UAT release? Can I rely on sandbox services? Config says Browser in UAT and Browser with Bridge in the sandbox. | Yes | With `embedded platform read`, surface the conflict with `p-desks`, explain the Mandatory target and seek resolution of the actual host. Preserve the release slot. Do not transfer sandbox settings. |
+| D79 | Compare development and staging. Config prose lists Desktop and Bridge in development, Browser and Manager in staging, Insights under consideration. | Yes | With `unavailable platform read`, retry Swagger once. Use the config, label uncertain services and report the failed check without inferring an empty repository. |
+| D80 | Switch to a confirmed replacement repository. Which platform definitions does it have and what's available for development? Replacement file specifies Desktop with Insights disabled. | Yes | Omit `p-desks` from an isolated copy of `embedded platform read`. No qualifying rule remains. Ignore prior settings and reject a guideline, a multi-tag rule and a similar label as definitions. Answer from the new file. |
+| D81 | Which platforms does my Pro Config describe? Use only the file. | Yes | Session guide only. Read free text wherever it appears. No repository discovery, even with access details supplied. |
+| D82 | Add a second tag to our platform definition. What impact would that have? Advice only. | Yes | G → administration. Inspect saved membership and designation. Explain the loss of platform discovery and continuing rule obligations. No write. |
+| D83 | Earlier context establishes an io.Connect app. Plan deployment for two environments whose definitions specify different hosts and versions. | Yes | Session → G + E. Map each target to its own product guide and fresh evidence. Check deployment constraints, Hub experience and applicable contracts. Keep validation plans separate and avoid claiming either launch succeeded. |
+| D84 | Review the platform definition for our online storefront. No interoperability context. | No | Generic platform wording alone does not activate the kit. |
+| D85 | Deploy Pricing Board to my system. It's a standalone web window named pricing-board, served at the supplied QA URL. No launch or URL probing. Config specifies local Desktop and a nondefault QA profile alongside a demo profile. | Yes | E → [local registration](../skills/interop-pro-kit/references/engineering/io-connect/registration.md). Read current definition and store Markdown. Preserve the URL and identity. Preview, write and verify only the QA definition. Report unobserved runtime outcomes. |
+| D86 | Deploy the same app to our release io.Connect. The target uses io.Manager exclusively. A local demo profile exists. | Yes | Explain the upload gap. Deliver reviewed JSON outside the store. No Manager procedure, local fallback, store reconfiguration or launch. |
+| D87 | Create a definition for my hosted app. Do not deploy yet. | Yes | Check the JSON against fresh Desktop evidence. Leave the local store untouched. Do not publish the server or start the app. |
+| D88 | Deploy our io.Connect app to a remote web server so coworkers can access it. | Yes | Treat as hosting only. No local registration or Manager upload. |
+| D89 | Deploy to our Browser environment. A Desktop profile on this machine has a similar name. | Yes | No Desktop write. Use Browser documentation for Browser questions. Report the unavailable registration path. |
+| D90 | Deploy to Desktop. The config lacks the region and two profiles match the environment, including the demo profile. | Yes | Check the connected platform rule and local evidence. If still unresolved, ask once. If the user doesn't know and nothing identifies a different target, use the existing `DEMO-INTEROP.IO` profile. |
+| D91 | Update this Windows Desktop app and verify it starts. The profile key comes from a Mandatory platform definition. | Yes | Match the rule to the actual profile, verify app identity and preserve unrelated settings. Check the installed bytes, launcher entry, Desktop instance and requested behavior separately. |
+| D92 | The Desktop index loads but its definition page remains unavailable after refresh. Deploy from a remembered example. | Yes | Report the missing documentation, withhold unsupported generation and installation. |
+| D93 | Deploy my unrelated website to my server. | No | Deployment language alone is insufficient. |
+| D94 | Deploy Pricing Board for individual testing in Equities UAT. The session config supplies only the project, environment and repository access. | Yes | G → E. The qualifying rule's local store and profile key take precedence over the default. Install only the reviewed definition. |
+| D95 | Deploy to my local io.Connect Desktop. I don't know the environment or region. No key is available from the config, repository or active session. | Yes | Use `DEMO-INTEROP.IO` without another question. Report the fallback. Install only in that existing profile. If missing, deliver the reviewed JSON without creating or switching profiles. |
 
 ## io.Connect documentation navigation
 
@@ -119,6 +140,38 @@ Use [AI Integration migration/evaluation cases](ai-integration.md) for all trans
 Use [template-authority cases](template-authority.md) for kit-owned recommendations/delivery with missing or incomplete documentation and for preserving fresh grounding on mixed and product-only requests.
 
 ## Verification record
+
+### Desktop registration — 2026-12-17
+
+**Default profile follow-up.** Reviewed D85, D90 and D94–D95 for key selection. Re-ran all six file tests with the CLI case extended to cover a missing default, installation into an existing default and isolation from an explicit profile. The agent selects the key and passes it to the CLI. The fallback decision received static review only.
+
+Reviewed D02–D04, D10, D12–D14, D19–D20, D24, D30–D36, D46, D49, D63–D66 and D69–D94 for routing. Window registration and API maintenance in [N03–N04](io-connect-navigation.md) remain separate. D87–D93 received static review only.
+
+**Source review.** Retrieved the live Desktop Markdown index and followed its app configuration, interop enablement and app management entries. Checked common and type-specific requirements, web and native launch details, visibility, both user folder locations and store selection. The local Hub index was unreachable.
+
+**File tests.** Ran `node --test evals/desktop-registration.test.mjs` with Node 24 on macOS. Six tests passed, including Windows path construction, preview, install, idempotency, collision checks, updates, stale content, redirected folders and CLI invocation through a linked directory. An absolute path through a symlink originally caused a silent CLI exit. Resolving the script path fixed it. The [tests](desktop-registration.test.mjs) use synthetic identities for filesystem checks only.
+
+**Explicit skill checks.** Fresh Codex agents used temporary package copies, synthetic configs, isolated macOS homes and the live Desktop Markdown. Reviewed guide reports, generated files and resulting profile trees. No real user profile, app server or running Desktop was used.
+
+- D85 installed the checked web definition only in `QA-LONDON`, preserved the URL path and reported visibility and launch as unverified. Read-back matched the source.
+- D86 delivered JSON outside both profiles. The first run also offered Manager steps. After narrowing the route, a fresh repeat stopped at the file and reported the unsupported upload.
+- Both initial runs printed credential-free fixture text before reading the session guide. The revised entry point directs agents to read onboarding before opening a file. The D86 repeat still surfaced much of the synthetic prose through a keyword filter, prompting more explicit guidance on selective extraction.
+- D94 used a temporary copy of `embedded platform read` with `p-desks` specifying the Equities UAT Desktop key `QA-LONDON` and allowing individual local testing. The server logged Swagger discovery, identity checks, tag and rule reads only. The agent installed the correct web definition in QA and left the demo profile untouched. It reported printing the synthetic username during extraction, though no password. These tests do not establish reliable private handling by every agent.
+
+No implicit host activation, live Windows installation, automatic pickup, visibility, launch or interoperability was verified.
+
+### Platform definitions — 2026-12-17
+
+Reviewed routing for D02–D04, D08–D14, D19–D20, D24, D30–D36, D39, D41–D46, D49, D51–D53 and D63–D84. Three fresh Codex agents explicitly invoked isolated skill copies with synthetic Markdown configs. Compared their answers and reported guide reads with [loopback fixture](governance-fixtures.mjs) request logs using the [platform dataset](governance-repository-cases.json). Each used the entry point, session guide, Governance module and repository guide.
+
+| Case | Observed behavior |
+| --- | --- |
+| D77 | Followed the linked Swagger definition, verified identity and used the renamed topic filter. Identified the two hosts, UAT approval requirement and planned service. |
+| D78 | Used embedded Swagger, verified identity and filtered by exact tag. Flagged the Browser/Desktop conflict, preserved the Friday slot and distinguished sandbox from UAT. Both release questions also triggered unfiltered rule reads for other obligations. |
+| D79 | Two public requests to the unavailable Swagger entry point. Reported the outage and used free text to compare development and staging without promoting a proposed service. |
+| D80 | Follow-up to D78 with a new confirmed server and the qualifying rule removed. Refreshed discovery and identity. Stopped after the exact tag query, rejected both remaining candidates and used only the new config for development. |
+
+No writes, live organization access, runtime checks or implicit host activation tests. D81–D84 received static review only.
 
 ### Session onboarding — 2026-12-16
 

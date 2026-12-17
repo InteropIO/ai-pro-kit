@@ -28,7 +28,7 @@ Read only the relevant workflow below. Its search terms help select current docu
 
 ## Work from the actual integration
 
-For practical work, inspect the framework, packages/lockfile, platform, frontend/backend processes, MCP server/client owners, identity/auth flow, and requested capabilities. Locate imports, factories, providers, registrations, routes, and runtime evidence without assuming source directories or flattened dependencies. Preserve project conventions and user choices. Conceptual questions need no project inspection.
+For target-specific integrations, check the [declared environment](../session.md#establish-the-platform) against the framework, packages/lockfile, frontend/backend processes, MCP server/client owners and identity flow. Locate imports, factories, providers, registrations, routes and runtime evidence without assuming source directories or flattened dependencies. Preserve project conventions and user choices. Conceptual questions need no project inspection.
 
 Consult the [Experience Hub guide](../experience-hub.md) when production experience can inform integration choices or diagnosis. Discover relevant coverage from its current index, including platform dependencies; do not assume an AI-specific topic exists. Template-only selection and unchanged-source delivery remain independent.
 
