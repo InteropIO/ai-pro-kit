@@ -4,41 +4,44 @@ description: >-
   Use for application interoperability, FDC3, interop.io, io.Connect Desktop,
   io.Connect Browser, io.Manager, io.Insights, io.Intelligence, io.Bridge,
   io.Connect Application Adapters, Interop Experience Hub (Experience Center),
-  Interop Governance Repository (including rule tagging and filtering),
-  Interop Kit Config, and apps in this ecosystem. Activate for questions,
-  explanations, research, architecture, development, configuration,
+  Interop Governance Repository (rule tags and filters), Interop Kit Config
+  (Pro Config), interop.io environments, platform definitions, app definitions
+  and io.Connect registration.
+  Use for questions, explanations, research, architecture, development, deployment, configuration,
   customization, governance, troubleshooting, validation, and maintenance.
   Also use for cross-application context sharing, channels, intents, and
   methods; io.Assist; AI Web, MCP Core, MCP Web, MCP HTTP, Working
   Context, Code Mode, MCP Apps, Workspace Widget, sandbox proxy, sampling,
   elicitation, AI Mastra Bridge, Agent Protocol, io.Assist Anywhere / ACME
-  Banking, and official AI Dev Kit templates. Use when request, conversation, or
-  project context establishes this scope, even without a product name or kit request.
+  Banking, and official AI Dev Kit templates. Use when the request, conversation
+  or project implies this scope, even without a product name or kit request.
 ---
 
 # Interop Pro Kit
 
 ## Start the session
 
-On **first use in every session**, including a simple question, follow [session onboarding](references/session.md). Ask for the organization's **Interop Kit Config** Markdown file unless supplied for this session. Explicitly confirm all previously known services before access, especially for global installations. Never display credentials.
+On **first use in every session**, even for simple questions, read [session onboarding](references/session.md) **before opening any config**. Request the organization's **Interop Kit Config** Markdown file unless supplied this session. Never print the config or credentials, including in tool output. Explicitly confirm all previously known services before access.
 
-Reuse the session's choices across modules. Revisit onboarding only for new or changed details. Continue independent work while awaiting input. For config-only questions, stop at the session guide.
+Continue independent work while awaiting input. For config-only questions, stop at the session guide.
+
+For environment questions and before target-dependent development, deployment or maintenance, [establish the platform](references/session.md#establish-the-platform) from config prose and any connected Governance Repository. Carry the findings across modules.
 
 ## Choose the next module
 
-For a brief overview, this table suffices. Otherwise read the relevant module first.
+For a brief overview, use this table. Otherwise read the relevant module.
 
 | Current need | Start here | Bring in another module when… |
 | --- | --- | --- |
-| Understand products/APIs or the Hub; build, configure, run, debug, or maintain platforms/apps | [Engineering](references/engineering/index.md) | Organization contracts/customization or AI functionality matter. |
-| Use the Governance Repository; define/apply types, rules or customization; manage rule tags; assess conformance | [Governance & Customization](references/governance-customization/index.md) | Technical implementation, runtime inspection, or AI behavior needs guidance. |
+| Understand products/APIs or the Hub, build, configure, run, debug or maintain apps/platforms, deploy to io.Connect | [Engineering](references/engineering/index.md) | Organization contracts/customization or AI functionality matter. |
+| Find platform definitions, use the Governance Repository, manage types, rules, tags or customization, assess conformance | [Governance & Customization](references/governance-customization/index.md) | Technical implementation, runtime inspection, or AI behavior needs guidance. |
 | Understand or implement io.Intelligence and AI experiences | [AI Integration](references/ai-integration/index.md) | Platform mechanics, application integration, or organization contracts matter. |
 
 Before choosing or changing interoperability schemas, exchange patterns, or exposed actions, establish the applicable organization definitions through Governance & Customization. Use those same definitions during validation.
 
 ## Read incrementally
 
-Use request, conversation and project context. Establish the platform without assuming io.Connect. Follow only relevant links and stop when the decision is supported. Conceptual questions need no platform setup.
+Use context without assuming io.Connect. Follow only relevant links. Conceptual questions need no platform setup.
 
 ## Use the right sources
 

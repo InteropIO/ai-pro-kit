@@ -22,6 +22,8 @@ Propose separate rules for mixed obligations and preferences. State the intended
 
 When drafting or reviewing rules, use the [current tag vocabulary](repository.md#navigate-by-tag) to suggest a few labels and explain which searches they help. Reuse tags with matching descriptions and usage. Flag synonyms and spelling variants. For recurring gaps, propose a distinct name and a description of when to apply it.
 
+Check whether a tag or designation change would introduce or remove a [platform definition](repository.md#identify-platform-definitions). Explain that effect before editing. Avoid suggesting extra labels for these rules.
+
 | Request | What to check |
 | --- | --- |
 | Create a tag or save a tagged rule | Check prerequisites. If the tag must exist first, create it only when authorized and verify it before assignment. On a name collision, reread and compare meanings. |

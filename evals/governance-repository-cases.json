@@ -3,6 +3,48 @@
   "host": "Isolated agent with HTTP access to the loopback fixture only",
   "transport": "governance-fixtures.mjs",
   "fixtures": {
+    "platform": {
+      "types": [],
+      "tags": [
+        { "name": "Platform Definition", "description": "Environments for application teams." },
+        { "name": "Migration", "description": "Proposed changes." },
+        { "name": "Platform Definitions", "description": "Historical inventories." }
+      ],
+      "rules": [
+        {
+          "id": "p-draft",
+          "title": "Platform Definition",
+          "text": "Recommended for next year's UAT environment: io.Connect Browser with io.Bridge.",
+          "scope": "global",
+          "mandatory": false,
+          "tags": ["Platform Definition"]
+        },
+        {
+          "id": "p-lab",
+          "title": "Platform Definition",
+          "text": "The migration lab runs io.Connect Browser with io.Insights. Use synthetic data there.",
+          "scope": "global",
+          "mandatory": true,
+          "tags": ["Platform Definition", "Migration"]
+        },
+        {
+          "id": "p-archive",
+          "title": "Retired environments",
+          "text": "Keep the former UAT io.Bridge deployment offline.",
+          "scope": "global",
+          "mandatory": true,
+          "tags": ["Platform Definitions"]
+        },
+        {
+          "id": "p-desks",
+          "title": "Equities workstations",
+          "text": "Equities uses io.Connect Browser in development. UAT runs io.Connect Desktop with io.Manager. The release desk must approve UAT app changes. io.Insights is planned for UAT only.",
+          "scope": "global",
+          "mandatory": true,
+          "tags": ["Platform Definition"]
+        }
+      ]
+    },
     "channel": {
       "types": [
         {

@@ -8,6 +8,20 @@ When the agent asks for your **Interop Kit Config**, attach the Markdown file yo
 
 Pilot administrators can adapt the [fictional example](example-config.md). Distribute individual files privately. They can contain a readable password, so keep real files outside source control and the skill package. The [session guide](skills/interop-pro-kit/references/session.md) explains how the agent handles them.
 
+## Describe your environments
+
+In the Interop Kit Config (Pro Config), describe each environment in your own words. Include the platform, versions, enabled services, relevant settings and how apps get deployed. No special heading is required. You can also publish the description in the Governance Repository as a **Mandatory** rule with exactly one tag, `Platform Definition`.
+
+The agent [checks both sources when available](skills/interop-pro-kit/references/session.md#establish-the-platform) for work that depends on your environment. It explains which details affect its recommendations and flags conflicts or gaps. A definition alone cannot establish that a service is running.
+
+## Deploy an app to io.Connect Desktop
+
+Include the Desktop environment and region key if known, along with whether local app definitions are enabled. If the agent can't determine the key and you don't know it, it uses `DEMO-INTEROP.IO` and checks that the profile exists before installing.
+
+For a hosted web app, give the agent the URL your Desktop can open. For example, “Deploy Pricing Board at `https://apps.example/pricing/` to my UAT io.Connect and check that it appears.”
+
+The [Desktop registration guide](skills/interop-pro-kit/references/engineering/io-connect/registration.md) covers creating the JSON definition and installing it for the current Windows or macOS user. Ask for the definition alone to review it before installation. Server hosting is separate. io.Manager uploads and Browser registration are outside this workflow.
+
 ## Skill package
 
 Start at [skills/interop-pro-kit/SKILL.md](skills/interop-pro-kit/SKILL.md). The entry point routes agents to the relevant module and further resources as needed.
