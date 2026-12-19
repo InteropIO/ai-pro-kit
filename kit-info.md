@@ -90,7 +90,9 @@ The **public skill** is the guidance an end user's AI agent loads to work with t
 
 Organizations prepare an **Interop Kit Config** Markdown file and distribute it privately to authorized users. The [example](example-config.md) illustrates optional project context and a section per service. Pilot users can supply a Basic username and password directly in the file. Browser sign-in stays with the provider.
 
-On first use each session, the agent [asks for the file](skills/interop-pro-kit/references/session.md) or explicitly confirms previously known service destinations before access. This matters when one globally installed skill serves several projects. The agent reuses the session choice across modules, requests only relevant missing details and revisits changed targets. It can answer independent questions while waiting.
+The [session guide](skills/interop-pro-kit/references/session.md) directs agents to save the confirmed file privately inside the project for a project installation or in the agent's persistent global configuration directory for a global installation. Persistence depends on host capabilities. Agents check for a saved file before requesting one and ask for an update if it goes missing or becomes outdated.
+
+On first use each session, the agent asks the user to confirm the config details and every service destination, even for a newly supplied file. It can answer independent questions while waiting. Confirmation applies across modules for that session only. A change of project or target requires fresh confirmation before access.
 
 ### Platform definitions
 

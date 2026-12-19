@@ -5,25 +5,25 @@ description: >-
   io.Connect Browser, io.Manager, io.Insights, io.Intelligence, io.Bridge,
   io.Connect Application Adapters, Interop Experience Hub (Experience Center),
   Interop Governance Repository (rule tags and filters), Interop Kit Config
-  (Pro Config), interop.io environments, platform definitions, app definitions
-  and io.Connect registration.
-  Use for questions, explanations, research, architecture, development, deployment, configuration,
-  customization, governance, troubleshooting, validation, and maintenance.
-  Also use for cross-application context sharing, channels, intents, and
+  (Pro Config), interop.io environments, platform and app definitions, io.Connect registration.
+  Covers questions, research, architecture, development, deployment,
+  configuration, customization, governance, troubleshooting, validation and maintenance.
+  Includes cross-application context sharing, channels, intents and
   methods; io.Assist; AI Web, MCP Core, MCP Web, MCP HTTP, Working
   Context, Code Mode, MCP Apps, Workspace Widget, sandbox proxy, sampling,
   elicitation, AI Mastra Bridge, Agent Protocol, io.Assist Anywhere / ACME
-  Banking, and official AI Dev Kit templates. Use when the request, conversation
-  or project implies this scope, even without a product name or kit request.
+  Banking, and official AI Dev Kit templates. Infer scope from requests,
+  conversation or project context.
+  Read references/session.md before opening any kit config. Never print it.
 ---
 
 # Interop Pro Kit
 
 ## Start the session
 
-On **first use in every session**, even for simple questions, read [session onboarding](references/session.md) **before opening any config**. Request the organization's **Interop Kit Config** Markdown file unless supplied this session. Never print the config or credentials, including in tool output. Explicitly confirm all previously known services before access.
+On **first use each session**, even for simple questions, read [session onboarding](references/session.md) **before opening any config**. Never print configs or credentials, even in tools. Check for a saved **Interop Kit Config** before requesting one. Ask the user to confirm details and all services before access. Save confirmed files privately for reuse.
 
-Continue independent work while awaiting input. For config-only questions, stop at the session guide.
+Continue independent work. Config-only questions need just the session guide.
 
 For environment questions and before target-dependent development, deployment or maintenance, [establish the platform](references/session.md#establish-the-platform) from config prose and any connected Governance Repository. Carry the findings across modules.
 

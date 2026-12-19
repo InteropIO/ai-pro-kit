@@ -13,8 +13,8 @@ Use [kit-info.md](kit-info.md) as the product reference when changing scope or r
 
 ## Preserve session onboarding
 
-- Keep the first-use prompt before module selection in `SKILL.md`. Maintain the shared procedure in `references/session.md`. Request the organization's Interop Kit Config once per session, including for simple questions. Continue independent work. Ask only for missing details relevant to the next step.
-- Explicitly confirm previously known services before access in each new session, especially across projects with a global installation. Cover every configured service, protect credentials and repeat confirmation for changed destinations. Session selection never authorizes mutations.
+- Keep first-use onboarding before module selection in `SKILL.md` and the shared procedure in `references/session.md`. Persist and reuse the organization's Interop Kit Config privately in the project for project installations or in the agent's global configuration directory for global installations. Check for a saved file before requesting one. Ask for updates when missing or outdated.
+- Explicitly confirm config details and every configured service in each new session, including for simple questions and newly supplied files. Continue independent work while waiting. Protect credentials, keep projects separate and repeat confirmation for changed destinations. Ask only for relevant gaps. Session selection never authorizes service mutations.
 - Keep [example-config.md](example-config.md) fictional and outside the installable skill. Pilot files may contain inline passwords. Never commit actual user files, copy credentials into fixtures or require an environment variable. Use isolated synthetic data for onboarding tests.
 
 ## Preserve index-driven documentation discovery

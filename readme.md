@@ -2,9 +2,13 @@
 
 The Interop AI Pro Kit equips agents working on application interoperability and the interop.io ecosystem. Its public skill, **`interop-pro-kit`**, brings together Engineering, Governance & Customization, and AI Integration.
 
-## First use in a session
+## Set up your Interop Kit Config
 
-When the agent asks for your **Interop Kit Config**, attach the Markdown file your organization gave you or tell it where to find the file. If you don't have one, say so. You can still ask general questions. For a known configuration, check the project, environment and service addresses before confirming them for this session.
+The first time the agent asks for your **Interop Kit Config**, attach your organization's Markdown file or tell it where to find it. If you don't have one, say so. You can still ask general questions.
+
+On hosts that support private storage, the agent saves the confirmed file inside your project for a project installation or in the agent's private configuration directory for a global installation. The agent tells you where to update it.
+
+Each new session, check the project, environment and service addresses before confirming them. You can reuse the saved file without attaching it again. If it goes missing or becomes outdated, the agent asks you to restore it, update it or point to a replacement.
 
 Pilot administrators can adapt the [fictional example](example-config.md). Distribute individual files privately. They can contain a readable password, so keep real files outside source control and the skill package. The [session guide](skills/interop-pro-kit/references/session.md) explains how the agent handles them.
 
