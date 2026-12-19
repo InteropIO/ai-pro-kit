@@ -213,7 +213,7 @@ The skill must distinguish an observed result from an unverified expectation. Ge
 
 For an io.Connect application, “deploy to my system” means making the app available in the user's io.Connect environment. Server hosting supplies the web app's address and is a separate task. An organization can specify the exact Desktop environment and region key and enabled app stores in either source of platform definitions.
 
-[Local Desktop registration](skills/interop-pro-kit/references/engineering/io-connect/registration.md) covers creating and checking a definition against fresh documentation and placing it in the selected Windows or macOS user's monitored folder. The [file helper](skills/interop-pro-kit/scripts/install-desktop-definition.mjs) previews the destination, guards against collisions and verifies the installed bytes. The agent checks visibility and launch through Desktop when the task and available tools permit. A per-user installation does not publish to other users. Browser and managed-only deployments cannot use this local route.
+[Local Desktop registration](skills/interop-pro-kit/references/engineering/io-connect/registration.md) is a direct file-editing task. The agent follows the guide without a deployment script. It checks the definition against fresh documentation, locates the user's Windows or macOS folder, then creates a new file or edits the existing definition in place. If permissions block the edit, it supplies the file or specific changes and walks the user through the steps. Verification ends at the saved file. Checking visibility and launch awaits a supported connection to io.Connect. A per-user registration does not publish to other users. Browser and managed-only deployments cannot use this local route.
 
 ## AI Integration
 

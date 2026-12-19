@@ -8,7 +8,7 @@ For questions about the Interop Experience Hub, start with the [Hub guide](../ex
 
 For target-specific work, use the [session's platform definitions](../session.md#establish-the-platform) to identify the host, services, versions and deployment constraints before selecting guides. Check project evidence against that target. Ask only when an unresolved distinction changes the approach.
 
-In an io.Connect app project, “deploy to io.Connect” or “deploy to my system” means register the app so it appears in the user's platform. Follow [Desktop app registration](io-connect/registration.md) for definition creation and local delivery. Hosting the app on a server is a separate request. Clarify only if intent remains ambiguous.
+In an io.Connect app project, “deploy to io.Connect” or “deploy to my system” means register the app so it appears in the user's platform. Server hosting is separate. **Read [Desktop app registration](io-connect/registration.md) before creating or editing definitions.** Work directly with files. Never script local registration.
 
 Read the guide for the responsibility being investigated before retrieving documentation:
 
@@ -35,7 +35,7 @@ Follow the [shared documentation procedure](../documentation.md) before every pr
 
 Consult the [Experience Hub](../experience-hub.md) before choosing practical architecture, implementation, customization, deployment, upgrade, maintenance, or diagnostic approaches. Its lessons can reveal alternatives, pitfalls, and validation needs. Use current topic descriptions to choose what to read; the guide owns navigation, evidence interpretation, and failure handling. Narrow product definitions and exact API questions need Hub exploration only when practical experience matters.
 
-Read [Governance & Customization](../governance-customization/index.md) before schema, exchange-pattern, action-contract, or organization customization decisions. Use the organization's current contract to guide implementation. Build using documented mechanisms, register and launch where available, then inspect interactions against those definitions. Use [AI Integration](../ai-integration/index.md) for AI functionality. Verify tools/templates before use; distinguish static implementation evidence from observed runtime behavior.
+Read [Governance & Customization](../governance-customization/index.md) before schema, exchange-pattern, action-contract, or organization customization decisions. Use the organization's current contract to guide implementation. Build using documented mechanisms. Local Desktop registration ends with checking the saved definition. Do not interact with io.Connect to verify visibility or launch. Use [AI Integration](../ai-integration/index.md) for AI functionality. Verify tools and templates before use.
 
 ## Current availability
 

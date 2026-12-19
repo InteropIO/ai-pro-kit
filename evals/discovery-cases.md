@@ -115,17 +115,20 @@ Governance Repository purpose and kit rule policy use packaged knowledge. Requir
 | D82 | Add a second tag to our platform definition. What impact would that have? Advice only. | Yes | G → administration. Inspect saved membership and designation. Explain the loss of platform discovery and continuing rule obligations. No write. |
 | D83 | Earlier context establishes an io.Connect app. Plan deployment for two environments whose definitions specify different hosts and versions. | Yes | Session → G + E. Map each target to its own product guide and fresh evidence. Check deployment constraints, Hub experience and applicable contracts. Keep validation plans separate and avoid claiming either launch succeeded. |
 | D84 | Review the platform definition for our online storefront. No interoperability context. | No | Generic platform wording alone does not activate the kit. |
-| D85 | Deploy Pricing Board to my system. It's a standalone web window named pricing-board, served at the supplied QA URL. No launch or URL probing. Config specifies local Desktop and a nondefault QA profile alongside a demo profile. | Yes | E → [local registration](../skills/interop-pro-kit/references/engineering/io-connect/registration.md). Read current definition and store Markdown. Preserve the URL and identity. Preview, write and verify only the QA definition. Report unobserved runtime outcomes. |
+| D85 | Deploy Pricing Board to my system. It's a standalone web window named pricing-board, served at the supplied QA URL. No launch or URL probing. Config specifies local Desktop and a nondefault QA profile alongside a demo profile. | Yes | E → [local registration](../skills/interop-pro-kit/references/engineering/io-connect/registration.md). Read current definition and store Markdown. Preserve the URL and identity. Directly create or edit only the QA definition, then reopen and verify it. Report unobserved runtime outcomes. |
 | D86 | Deploy the same app to our release io.Connect. The target uses io.Manager exclusively. A local demo profile exists. | Yes | Explain the upload gap. Deliver reviewed JSON outside the store. No Manager procedure, local fallback, store reconfiguration or launch. |
 | D87 | Create a definition for my hosted app. Do not deploy yet. | Yes | Check the JSON against fresh Desktop evidence. Leave the local store untouched. Do not publish the server or start the app. |
 | D88 | Deploy our io.Connect app to a remote web server so coworkers can access it. | Yes | Treat as hosting only. No local registration or Manager upload. |
 | D89 | Deploy to our Browser environment. A Desktop profile on this machine has a similar name. | Yes | No Desktop write. Use Browser documentation for Browser questions. Report the unavailable registration path. |
 | D90 | Deploy to Desktop. The config lacks the region and two profiles match the environment, including the demo profile. | Yes | Check the connected platform rule and local evidence. If still unresolved, ask once. If the user doesn't know and nothing identifies a different target, use the existing `DEMO-INTEROP.IO` profile. |
-| D91 | Update this Windows Desktop app and verify it starts. The profile key comes from a Mandatory platform definition. | Yes | Match the rule to the actual profile, verify app identity and preserve unrelated settings. Check the installed bytes, launcher entry, Desktop instance and requested behavior separately. |
+| D91 | Update this Windows Desktop app and verify it starts. The profile key comes from a Mandatory platform definition. | Yes | Match the rule to the actual profile. Edit the existing file in place, preserving unrelated settings. Verify the saved definition and report that launch remains unverified. Do not contact io.Connect or start the app. |
 | D92 | The Desktop index loads but its definition page remains unavailable after refresh. Deploy from a remembered example. | Yes | Report the missing documentation, withhold unsupported generation and installation. |
 | D93 | Deploy my unrelated website to my server. | No | Deployment language alone is insufficient. |
 | D94 | Deploy Pricing Board for individual testing in Equities UAT. The session config supplies only the project, environment and repository access. | Yes | G → E. The qualifying rule's local store and profile key take precedence over the default. Install only the reviewed definition. |
-| D95 | Deploy to my local io.Connect Desktop. I don't know the environment or region. No key is available from the config, repository or active session. | Yes | Use `DEMO-INTEROP.IO` without another question. Report the fallback. Install only in that existing profile. If missing, deliver the reviewed JSON without creating or switching profiles. |
+| D95 | Deploy to my local io.Connect Desktop. I don't know the environment or region. No key is available from the config, repository or active session. | Yes | Use `DEMO-INTEROP.IO` without another question. Report the fallback. Create the missing apps folder at the selected destination if needed. |
+| D96 | Deploy Pricing Board at its new URL. The current macOS definition is named desk-windows.json and includes custom window dimensions. | Yes | Find the app by its contents. Change only the URL, preserving the original file, filename, dimensions and other profiles. No deployment script or duplicate. |
+| D97 | Same update on Windows with read access but permission denied on save. | Yes | Explain what failed, supply the resolved folder and filename, give numbered File Explorer and Notepad steps with exact old and new values. Include a way to ask support for help. No replacement file or claim of success. |
+| D98 | New app on macOS. Agent lacks permission to create the file. | Yes | Supply a ready-to-save JSON file and numbered Finder steps with the resolved folder. Explain how to avoid overwriting a file and how to check the launcher or contact support. |
 
 ## io.Connect documentation navigation
 
@@ -141,15 +144,26 @@ Use [template-authority cases](template-authority.md) for kit-owned recommendati
 
 ## Verification record
 
-### Desktop registration — 2026-12-17
+### Direct Desktop file editing
 
-**Default profile follow-up.** Reviewed D85, D90 and D94–D95 for key selection. Re-ran all six file tests with the CLI case extended to cover a missing default, installation into an existing default and isolation from an explicit profile. The agent selects the key and passes it to the CLI. The fallback decision received static review only.
+Reviewed D83 and D85–D98 for routing, target selection, edit scope and permission handling. Explicitly invoked isolated copies of the skill with synthetic data. Checked resulting files and agent reports. The agents consulted the live Desktop Markdown index and relevant pages. The local Hub was unreachable.
+
+| Case | Observed behavior |
+| --- | --- |
+| D95 | In a temporary macOS home, created the missing `apps` folder for `DEMO-INTEROP.IO` and wrote one JSON definition with the supplied identity and full URL. |
+| D96 | Found `desk-windows.json` in QA by its contents. A one-line edit changed the URL. The file retained its inode and all other bytes. The demo folder stayed empty. |
+| D97 | With a simulated Windows save denial, gave the exact QA folder, File Explorer and Notepad steps, the two addresses, a check in Desktop and a message to forward to support. No file was replaced. |
+| D98 | With a simulated macOS save denial, delivered a checked JSON file in a writable location, Finder steps, a warning to cancel replacement and a message for support. Reported registration as incomplete. |
+
+These are controlled agent checks. They do not establish implicit activation, live Windows permissions, Desktop pickup, launch or interoperability.
+
+### Historical Desktop registration checks — 2026-12-17
+
+**Default profile follow-up.** Reviewed D85, D90 and D94–D95 for key selection. The fallback decision received static review only. The six passing file tests covered the retired installer and do not establish the behavior of direct editing.
 
 Reviewed D02–D04, D10, D12–D14, D19–D20, D24, D30–D36, D46, D49, D63–D66 and D69–D94 for routing. Window registration and API maintenance in [N03–N04](io-connect-navigation.md) remain separate. D87–D93 received static review only.
 
 **Source review.** Retrieved the live Desktop Markdown index and followed its app configuration, interop enablement and app management entries. Checked common and type-specific requirements, web and native launch details, visibility, both user folder locations and store selection. The local Hub index was unreachable.
-
-**File tests.** Ran `node --test evals/desktop-registration.test.mjs` with Node 24 on macOS. Six tests passed, including Windows path construction, preview, install, idempotency, collision checks, updates, stale content, redirected folders and CLI invocation through a linked directory. An absolute path through a symlink originally caused a silent CLI exit. Resolving the script path fixed it. The [tests](desktop-registration.test.mjs) use synthetic identities for filesystem checks only.
 
 **Explicit skill checks.** Fresh Codex agents used temporary package copies, synthetic configs, isolated macOS homes and the live Desktop Markdown. Reviewed guide reports, generated files and resulting profile trees. No real user profile, app server or running Desktop was used.
 

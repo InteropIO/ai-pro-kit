@@ -8,7 +8,7 @@ Distinguish the installed **Desktop platform**, its **Gateway**, **app definitio
 
 System settings, app definitions, client initialization, customized system apps, and seed-project modifications are different change surfaces. Establish which owns the requested behavior. Identify the actual language/framework, operating system, and deployed platform/library versions when they affect the operation; shared API names alone do not establish compatibility.
 
-For app definition JSON, deployment to the user's Desktop, or a missing launcher entry, follow [local registration](registration.md). Distinguish this from packaging the Desktop platform or registering a running window.
+For app definition JSON, deployment to the user's Desktop, or a missing launcher entry, **follow [local registration](registration.md) before touching files**. Distinguish this from packaging the Desktop platform or registering a running window.
 
 ## Choose the index
 

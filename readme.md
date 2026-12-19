@@ -16,11 +16,11 @@ The agent [checks both sources when available](skills/interop-pro-kit/references
 
 ## Deploy an app to io.Connect Desktop
 
-Include the Desktop environment and region key if known, along with whether local app definitions are enabled. If the agent can't determine the key and you don't know it, it uses `DEMO-INTEROP.IO` and checks that the profile exists before installing.
+Include the Desktop environment and region key if known, along with whether local app definitions are enabled. If the agent can't determine the key and you don't know it, it uses `DEMO-INTEROP.IO`.
 
-For a hosted web app, give the agent the URL your Desktop can open. For example, “Deploy Pricing Board at `https://apps.example/pricing/` to my UAT io.Connect and check that it appears.”
+For a hosted web app, give the agent the URL your Desktop can open. For example, “Deploy Pricing Board at `https://apps.example/pricing/` to my UAT io.Connect.”
 
-The [Desktop registration guide](skills/interop-pro-kit/references/engineering/io-connect/registration.md) covers creating the JSON definition and installing it for the current Windows or macOS user. Ask for the definition alone to review it before installation. Server hosting is separate. io.Manager uploads and Browser registration are outside this workflow.
+The agent follows the [Desktop registration guide](skills/interop-pro-kit/references/engineering/io-connect/registration.md) to create the app's JSON file or edit it in place. You don't need to run a script. If the agent can't save the change, it gives you the file or exact edits and steps for Windows or macOS. You can also ask for just the definition to review first. Server hosting, io.Manager uploads and Browser registration are separate.
 
 ## Skill package
 
