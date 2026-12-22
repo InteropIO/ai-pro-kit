@@ -141,7 +141,7 @@ The complete tool inventory and the commands and templates available for each pr
 
 ### Interop Experience Hub
 
-The Interop Experience Hub is an interop.io product in development that brings together lessons from more than fifteen years of interoperability in production at major financial enterprises. A local instance is available for developing and evaluating the kit's access guidance.
+The Interop Experience Hub is an interop.io product in development that brings together lessons from more than fifteen years of interoperability in production at major financial enterprises. The local pilot supports user-delegated Auth0 sign-in through the kit's read-only Markdown helper. The Hub owner manages account permissions separately.
 
 Its knowledge is distilled from Jira issue histories, implementation methodologies, internal documentation and guides, maturity models, and support discussions, including Microsoft Teams support channels. A lesson synthesizes learning from these sources and can be created or updated by multiple sources over time; it is not simply a summary of one ticket or discussion.
 

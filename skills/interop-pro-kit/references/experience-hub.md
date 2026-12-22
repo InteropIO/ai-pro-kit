@@ -8,9 +8,20 @@ Official documentation establishes product capabilities and contracts. The Hub a
 
 This guide contains the complete operating knowledge for using the Hub. No public Hub manual, training knowledge, or web search can supply it. For questions only about its purpose, value, or navigation, answer from this guide and stop; do not fetch remote sources or add availability caveats. Fetch live pages when the task depends on lessons, current coverage, or an access check. The evolving lessons remain in the privately managed Hub, outside this public skill.
 
-## Access and navigate
+## Access the local pilot
 
-Start at the [Hub Markdown index](http://localhost:5173/index.md). The current local index is titled “Interop Experience Center”; it is the same resource. Use available HTTP-fetch tools for Markdown. There is no remote search/query API; searching within already fetched text is useful, but do not invent endpoints, browse the HTML frontend, or use web/site search.
+Start at the [Hub Markdown index](http://localhost:5173/index.md). The current local index is titled “Interop Experience Center”; it is the same resource. Complete [session onboarding](session.md) first. Confirm the trusted local Hub and intended account before using saved access or opening Auth0. The browser, agent and Hub must share the same machine for this pilot. Never send a token to a different host, port or service.
+
+Use the [Hub helper](../scripts/experience-hub.mjs) with Node.js 22+ from the project root. Resolve the script relative to the installed skill. On macOS, run `node <script> get` for the index and `node <script> get "<page>"` for each selected Markdown URL. Pass the URL as one literal argument without shell evaluation. For a connection check alone use `status`, which checks the live index without printing it. With only ordinary HTTP tools, fetch Markdown without credentials and report any authentication gap.
+
+- On HTTP 401 or expiry, run `node <script> login` once. Tell the user to finish sign-in in their browser within five minutes. Continue independent work. The helper uses Auth0 authorization code with PKCE and a temporary loopback callback. It requests only `read:pages` and verifies the index. Retry the original read after success. Never ask for passwords, codes, cookies or tokens.
+- macOS commands reuse the access token in Keychain for this project directory until expiration. Run `node <script> logout` to clear it when requested or before switching accounts. This leaves browser sign-in intact and does not revoke a token at Auth0.
+- For memory-only access, including on Windows or Linux, start `node <script> session` with interactive stdin. Send the same commands one per line to that process. Logout or closing stdin ends the session. If the host cannot maintain a session or open a local browser, explain the limitation.
+- On HTTP 403, report missing access and ask the owner to check the application grant and user permission. On denial, timeout, repeated 401 or a failed exchange, stop sign-in attempts. Never assign roles, use internal APIs or fall back to another identity.
+
+## Navigate
+
+There is no remote search/query API. Search within already fetched text when useful. Do not invent endpoints, browse the HTML frontend, or use web/site search.
 
 1. Frame the next decision using the task, product, technology, environment, known versions, and symptom or intended outcome. Establish applicable organization definitions before contract decisions; ask only for missing context that affects the next step.
 2. Freshly fetch the index. It lists topics with descriptions and URLs, grouped by product. Reason from the descriptions to the strongest topic matches: feature, lifecycle, configuration owner, environment, or likely failure mechanism. Do not depend on fixed titles, order, product groups, or a copied inventory.
@@ -56,6 +67,6 @@ Use the organization's approved definitions when making and validating interoper
 
 The current endpoint is local: `localhost` refers to the fetcher's machine, so a remote host may not reach it. Production authentication, authorization, and deployment are not specified. Do not invent credentials, start a replacement service, or imply that access to the skill grants access to the Hub.
 
-Check response status and content; an HTML shell/login page is not Markdown evidence. Report only observed results, without turning a tool error into an invented HTTP status. For a failed topic/lesson, refresh the index once, reselect the relevant topic if needed, and make one bounded retry through currently advertised links. If the root is unavailable or access remains blocked, stop that branch and state the specific gap.
+Check response status and content; an HTML shell/login page is not Markdown evidence. Report only observed results, without turning a tool error into an invented HTTP status. For a missing or moved topic/lesson, refresh the index once, reselect the relevant topic if needed, and make one bounded retry through currently advertised links. If the root is unavailable or access remains blocked, stop that branch and state the specific gap.
 
 If task-directed exploration finds no relevant lesson, state what was checked; missing coverage proves neither product absence nor a safe approach. Continue independently supported work using documentation and organization definitions. Mark the missing experience input without claiming a completed Hub review. Follow the live Hub's supplied links; changing its deployment must not cause guessed host rewrites.
